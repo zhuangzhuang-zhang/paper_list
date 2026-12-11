@@ -1,5 +1,5 @@
 window.PAPERS_SITE_DATA = {
-  "generatedAt": "2026-12-10T12:32:38.473192+00:00",
+  "generatedAt": "2026-12-11T13:14:11.603622+00:00",
   "description": "按北京时间每天 08:00 的固定批次归档，保留左侧历史日期归档，并使用 DeepSeek 生成精简中文摘要。",
   "dateWindowDays": 1,
   "categories": [
@@ -34,29 +34,82 @@ window.PAPERS_SITE_DATA = {
   "selectionMethod": "rule_based",
   "modelInfo": null,
   "batchWindow": {
-    "start": "2026-12-09T08:00:00+08:00",
-    "end": "2026-12-10T08:00:00+08:00"
+    "start": "2026-12-10T08:00:00+08:00",
+    "end": "2026-12-11T08:00:00+08:00"
   },
-  "currentDateKey": "20261210",
+  "currentDateKey": "20261211",
   "papers": [
     {
-      "id": "2612.14847v1",
-      "title": "FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models",
-      "summary": "Vision-Language-Action (VLA) models are commonly built on pretrained vision-language models (VLMs). However, the impact of robotics-specific adaptation on demographic fairness remains poorly understood.",
-      "summaryRaw": "Vision-Language-Action (VLA) models are commonly built on pretrained vision-language models (VLMs). However, the impact of robotics-specific adaptation on demographic fairness remains poorly understood. As robots move toward general-purpose operation in the real world, their alignment must be assessed not only through what they say, but also through what they do. Evaluating a VLM backbone through textual responses alone is insufficient to characterize the behavior of a VLA model, whose robotics-specific adaptation modules and action-generation components determine its interactions with the physical world. Thus, we introduce FairACT, a benchmarking protocol for evaluating demographic fairness directly in VLA-generated actions. Using our framework, we probe gender and ethnic associations through 200 attribute questions spanning 7 thematic categories. We evaluate VLMs on simulator environment frames by predicting an answer from the observation, while VLAs are additionally executed in the environment, with their resulting actions interpreted as the model's answer. Using FairACT, we identify large demographic disparities in both state-of-the-art VLA actions and their corresponding VLM backbones. Overall, this work establishes a practical protocol for studying embodied alignment and supports the development of fairer general-purpose robots for real-world deployment. All code and data are made publicly available at https://github.com/emb-ai/FairACT.",
-      "link": "https://arxiv.org/abs/2612.14847v1",
-      "pdfLink": "https://arxiv.org/pdf/2612.14847v1",
-      "published": "2026-12-09T11:58:50Z",
-      "updated": "2026-12-09T11:58:50Z",
+      "id": "2612.16143v1",
+      "title": "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures",
+      "summary": "Vision-Language-Action (VLA) models may enable general-purpose robotic manipulation, yet current state of the arts are often trapped in loops of ineffective actions, repeating similar actions from nearly unchanged observations until the execution budget runs out, leading to task failure. Existing approaches to detect or recover from fail…",
+      "summaryRaw": "Vision-Language-Action (VLA) models may enable general-purpose robotic manipulation, yet current state of the arts are often trapped in loops of ineffective actions, repeating similar actions from nearly unchanged observations until the execution budget runs out, leading to task failure. Existing approaches to detect or recover from failures typically rely on auxiliary models, labeled failure data, or repeated policy forward passes, limiting their practicality at deployment. In such loops, we instead look inside the policy and observe that its visual state and action-related visual attention jointly change little across decisions, a phenomenon we coin Visual State-Attention Stagnation (VSAS). Building on this, we propose a training-free failure detector that accumulates a per-decision VSAS score over time and raises a failure alarm when VSAS persists. To break these loops, we further propose AVS (Amplified Visual State), a training-free method that amplifies the small differences in the visual state, gated by the stagnation score, aiming to make the outcome of the policy's attempts stand out and shift its attention and, with it, its action. Experiments with four VLA policies show that our detector outperforms existing failure detectors, including training-based ones, and that AVS improves task success in in-distribution and out-of-distribution settings and on a real robot, rivaling training-based mitigation methods, both with a single forward pass per decision.",
+      "link": "https://arxiv.org/abs/2612.16143v1",
+      "pdfLink": "https://arxiv.org/pdf/2612.16143v1",
+      "published": "2026-12-10T05:19:56Z",
+      "updated": "2026-12-10T05:19:56Z",
       "authors": [
-        "Andrey Moskalenko",
-        "Nazarii Karpov",
-        "Roman Tarasov",
-        "Nikita Kachaev",
-        "Albina Burlova",
-        "Egor Cherepanov",
-        "Aleksandr I. Panov",
-        "Elena Tutubalina"
+        "Hyeonbeom Choi",
+        "Daechul Ahn",
+        "Taewook Kang",
+        "Jonghyun Choi"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "score": 100,
+      "importanceLevel": "S",
+      "lane": "VLA",
+      "dimensionScores": {
+        "relevance": 80,
+        "novelty": 6,
+        "impact": 23,
+        "practicality": 12,
+        "coreAlignment": 39
+      },
+      "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+      "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models may enable general-purpose robotic manipulation, yet current state of the arts are often trappe…",
+      "whyImportant": "命中VLA、机器人、通用框架、真实实验主题，分类覆盖cs.RO / cs.CV，并体现较强的新颖性与影响潜力。",
+      "reasonTags": [
+        "VLA",
+        "机器人",
+        "通用框架",
+        "真实实验"
+      ],
+      "innovationPoints": [
+        "提供真实场景实验验证"
+      ],
+      "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+      "duplicateRisk": "low",
+      "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+      "retrievalGroups": [
+        "vla_core"
+      ],
+      "mergedCount": 1,
+      "mergedTitles": [
+        "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures"
+      ]
+    },
+    {
+      "id": "2612.16918v1",
+      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+      "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling.",
+      "summaryRaw": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2) scale-specific constraints can reshape this distribution, and the coarsest scale is the only placement with no upstream path for action leakage, which yields the clearest localization. MiDiVLA therefore applies a degeneration constraint to concentrate temporally critical dynamics at the coarsest scale, where compression suppresses appearance-specific information while preserving action-relevant transitions. A temporal composition branch further promotes reusable transition dynamics over frame-specific artifacts. The resulting latent actions provide pseudo-labels for VLA pretraining on Internet videos, followed by adaptation with limited robot data. We evaluate MiDiVLA on LARY, SimplerEnv, and four real-world Franka manipulation tasks. MiDiVLA achieves competitive average representation quality on LARY, with particular strength on robot-centric splits. With EgoDex pretraining, it improves average success from 52.1\\% to 64.6\\% in SimplerEnv and from 38.7\\% to 61.7\\% on the Franka tasks.",
+      "link": "https://arxiv.org/abs/2612.16918v1",
+      "pdfLink": "https://arxiv.org/pdf/2612.16918v1",
+      "published": "2026-12-10T15:22:19Z",
+      "updated": "2026-12-10T15:22:19Z",
+      "authors": [
+        "Weiyu Zhao",
+        "Haozhe Xie",
+        "Shuo Yang",
+        "Sizhe Zhao",
+        "Huan Wang",
+        "Shuigen Wang",
+        "Qinglin Liu",
+        "Chenyang Wang"
       ],
       "categories": [
         "cs.CV",
@@ -66,75 +119,19 @@ window.PAPERS_SITE_DATA = {
       "importanceLevel": "S",
       "lane": "VLA",
       "dimensionScores": {
-        "relevance": 83,
-        "novelty": 11,
-        "impact": 28,
-        "practicality": 8,
-        "coreAlignment": 37
-      },
-      "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
-      "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models are commonly built on pretrained vision-language models (VLMs).",
-      "whyImportant": "命中VLA、机器人、新基准、通用框架主题，分类覆盖cs.CV / cs.RO，并体现较强的新颖性与影响潜力。",
-      "reasonTags": [
-        "VLA",
-        "机器人",
-        "新基准",
-        "通用框架"
-      ],
-      "innovationPoints": [
-        "包含新基准或新数据评测",
-        "提供真实场景实验验证"
-      ],
-      "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
-      "duplicateRisk": "low",
-      "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-      "retrievalGroups": [
-        "robotics"
-      ],
-      "mergedCount": 1,
-      "mergedTitles": [
-        "FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models"
-      ]
-    },
-    {
-      "id": "2612.15277v1",
-      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
-      "summary": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise.",
-      "summaryRaw": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise. World-action models (WAMs) and vision-language-action models (VLAs) execute manipulation efficiently through learned action priors, yet struggle to generalize to novel tasks. We introduce Steer-S1, a steerable WAM that combines these strengths by using an external VLM to specify what to do, which object to interact with, and how to move. Steer-S1 translates this guidance into precise actions while retaining the efficiency of learned action priors. We enable this capability through Steerability Pretraining on our 6,500-hour SteerData corpus, which aligns heterogeneous robot demonstrations with subtask instructions, target boxes, and 2D end-effector trajectories. We further propose Guidance Progress Modeling (GPM), which jointly predicts actions and future visual states to capture scene dynamics and progress toward the guided objective. As pretraining data scales, downstream success rises by 55 percentage points with our approach versus 11 points with standard WAM pretraining. In simulation, Steer-S1 achieves 80.1% overall success on RoboTwin 2.0 (+13.8 points in randomized scenes via VLM guidance) and leads on RoboDojo while using over 96% fewer VLM tokens and up to $22\\times$ less wall-clock time per episode than direct VLM control. In real-world experiments, it performs fine manipulation independently and achieves over 85% success on complex reasoning and in-context learning tasks with VLM guidance.",
-      "link": "https://arxiv.org/abs/2612.15277v1",
-      "pdfLink": "https://arxiv.org/pdf/2612.15277v1",
-      "published": "2026-12-09T16:40:52Z",
-      "updated": "2026-12-09T16:40:52Z",
-      "authors": [
-        "Hanyang Yu",
-        "Haitao Lin",
-        "Qijin She",
-        "Wun Lam Yeung",
-        "Yu Liu",
-        "Yutong Wang",
-        "Jingbo Zhang",
-        "Zeyu Huang"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.RO"
-      ],
-      "score": 96,
-      "importanceLevel": "S",
-      "lane": "VLA",
-      "dimensionScores": {
         "relevance": 74,
         "novelty": 12,
-        "impact": 15,
-        "practicality": 4,
+        "impact": 25,
+        "practicality": 0,
         "coreAlignment": 37
       },
       "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
-      "summaryCn": "论文核心内容是：Robotic manipulation requires both task-level reasoning and precise, efficient action execution.",
-      "whyImportant": "命中VLA、机器人、真实实验主题，分类覆盖cs.CV / cs.RO，并体现较强的新颖性与影响潜力。",
+      "summaryCn": "论文核心内容是：Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleo…",
+      "whyImportant": "命中VLA、机器人、通用框架、真实实验主题，分类覆盖cs.CV / cs.RO，并体现较强的新颖性与影响潜力。",
       "reasonTags": [
         "VLA",
         "机器人",
+        "通用框架",
         "真实实验"
       ],
       "innovationPoints": [
@@ -145,369 +142,100 @@ window.PAPERS_SITE_DATA = {
       "duplicateRisk": "low",
       "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
       "retrievalGroups": [
-        "robotics",
-        "wam_core"
+        "vla_core"
       ],
       "mergedCount": 1,
       "mergedTitles": [
-        "Steer-S1: Scaling World-Action Models via Steerability Pretraining"
+        "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos"
       ]
     },
     {
-      "id": "2612.15199v1",
-      "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
-      "summary": "Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each setup. The same numerical command can produce different visual consequences across embodiments, camera configurations, and control conventions, complicating both learning from heterogeneous robot data and adaptation to u…",
-      "summaryRaw": "Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each setup. The same numerical command can produce different visual consequences across embodiments, camera configurations, and control conventions, complicating both learning from heterogeneous robot data and adaptation to unfamiliar setups. We introduce DejaWorld, a framework for training and adapting action-conditioned video world models through in-context dynamics grounding. During training, DejaWorld learns to select relevant video-action examples from each query's setup and use them as context for prediction, enabling a shared model to learn across heterogeneous robot data. At inference time, the same mechanism enables in-context adaptation to unseen setups without parameter updates or dedicated calibration. Experiments show that prediction quality improves as experience accumulates during deployment. Policy experiments further show that DejaWorld improves task success by enabling a GPT-based vision-language policy to preview the visual consequences of candidate actions before deciding which to execute. DejaWorld thus extends world-model scaling beyond training, turning accumulated experience into more accurate predictions and better robot decisions.",
-      "link": "https://arxiv.org/abs/2612.15199v1",
-      "pdfLink": "https://arxiv.org/pdf/2612.15199v1",
-      "published": "2026-12-09T15:55:27Z",
-      "updated": "2026-12-09T15:55:27Z",
+      "id": "2612.16278v1",
+      "title": "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery",
+      "summary": "Recent advances in vision-language-action (VLA) models have demonstrated strong generalization in robotic manipulation, yet long-horizon execution remains vulnerable to perception and control disturbances. Existing monitors detect anomalies but lack physical attribution, while rollback recovery can discard valid progress.",
+      "summaryRaw": "Recent advances in vision-language-action (VLA) models have demonstrated strong generalization in robotic manipulation, yet long-horizon execution remains vulnerable to perception and control disturbances. Existing monitors detect anomalies but lack physical attribution, while rollback recovery can discard valid progress. Moreover, failure annotations remain costly despite the availability of successful demonstrations. To address these challenges, we propose a runtime diagnosis-to-recovery framework, that leverages successful executions as both priors for learning execution consistency and references for corrective recovery. We construct pseudo-inconsistent samples from successful trajectories to learn joint execution consistency, while independently modeling factor-wise marginal deviations. At runtime, joint consistency scoring detects execution anomalies, while calibrated marginal evidence identifies the affected physical factors. The resulting diagnosis guides recovery target selection from successful execution experience, enabling targeted local corrections while preserving valid task progress. Extensive experiments on LIBERO-10, SimplerEnv, and real-world manipulation tasks demonstrate that SAVER achieves 92.70\\% ROC-AUC on LIBERO-10, outperforming the strongest reported baseline by 12.50 percentage points, and 84.13\\% factor-level attribution accuracy, while improving end-to-end task success from 85.46\\% to 92.24\\% without retraining the underlying VLA policy.",
+      "link": "https://arxiv.org/abs/2612.16278v1",
+      "pdfLink": "https://arxiv.org/pdf/2612.16278v1",
+      "published": "2026-12-10T07:42:23Z",
+      "updated": "2026-12-10T07:42:23Z",
       "authors": [
-        "Zheng Cao",
-        "Yuncong Yang",
-        "Jiaben Chen",
-        "Kushaan Naskar",
-        "Haoyu Zhen",
-        "Chuang Gan"
+        "Boxiang Wang",
+        "Huizhi Chen",
+        "Zhiquan Wang",
+        "Zhaolin Yuan",
+        "Chao Yao"
       ],
       "categories": [
-        "cs.CV",
-        "cs.RO"
-      ],
-      "score": 88,
-      "importanceLevel": "S",
-      "lane": "WAM",
-      "dimensionScores": {
-        "relevance": 76,
-        "novelty": 7,
-        "impact": 9,
-        "practicality": 5,
-        "coreAlignment": 44
-      },
-      "oneSentenceSummary": "该论文是偏WAM的重点候选，值得优先阅读。",
-      "summaryCn": "论文核心内容是：Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each setup.",
-      "whyImportant": "命中WAM、机器人主题，分类覆盖cs.CV / cs.RO，并体现较强的新颖性与影响潜力。",
-      "reasonTags": [
-        "WAM",
-        "机器人"
-      ],
-      "innovationPoints": [
-        "提出具有跟踪价值的方法设计"
-      ],
-      "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
-      "duplicateRisk": "low",
-      "dedupeNote": "该论文在WAM方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-      "retrievalGroups": [
-        "robotics",
-        "wam_core"
-      ],
-      "mergedCount": 1,
-      "mergedTitles": [
-        "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding"
-      ]
-    },
-    {
-      "id": "2612.15210v1",
-      "title": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs",
-      "summary": "Vision-Language-Action (VLA) models bring the world knowledge of vision-language models (VLMs) to end-to-end autonomous driving, but they are pre-trained on 2D image-text alignment and encode little metric 3D structure. Existing methods provide geometry to the VLM either at the input level, as LiDAR or estimated depth, or at the feature…",
-      "summaryRaw": "Vision-Language-Action (VLA) models bring the world knowledge of vision-language models (VLMs) to end-to-end autonomous driving, but they are pre-trained on 2D image-text alignment and encode little metric 3D structure. Existing methods provide geometry to the VLM either at the input level, as LiDAR or estimated depth, or at the feature level, as the features of a frozen 3D foundation model. However, they share two drawbacks: the VLM receives geometry instead of learning it, and the external geometry source remains in the inference loop. GeoAuto instead supervises geometry at the output level: the VLM predicts a metric point map from its own visual tokens, and an occupancy expert predicts class-agnostic occupancy and its scene flow. The targets are built offline from LiDAR and 3D boxes, and all geometry heads are removed after training, so GeoAuto remains a camera-only VLA with the inputs and latency of its base model. In our ablation studies, output-level supervision improves planning at no inference cost, whereas input- and feature-level injection fail to improve planning despite adding 37-62% latency and nearly doubling memory usage. Moreover, output-level supervision is effective only when the target is class-agnostic and its gradients reach a fully trained vision encoder. GeoAuto achieves the best planning results among compared methods on nuScenes without ego status, the highest driving score on Bench2Drive, and the highest PDMS on NAVSIM.",
-      "link": "https://arxiv.org/abs/2612.15210v1",
-      "pdfLink": "https://arxiv.org/pdf/2612.15210v1",
-      "published": "2026-12-09T16:01:04Z",
-      "updated": "2026-12-09T16:01:04Z",
-      "authors": [
-        "Feng Qiao",
-        "Wei Liu",
-        "Mingdian Liu",
-        "Chongruo Wu",
-        "Chenxi Lin",
-        "Qirui Wu",
-        "Jinyun Zhou",
-        "Yikai Wang"
-      ],
-      "categories": [
+        "cs.RO",
         "cs.AI",
-        "cs.CV",
-        "cs.RO"
+        "cs.CV"
       ],
-      "score": 86,
+      "score": 97,
       "importanceLevel": "S",
       "lane": "VLA",
       "dimensionScores": {
-        "relevance": 68,
-        "novelty": 12,
-        "impact": 15,
-        "practicality": 3,
+        "relevance": 81,
+        "novelty": 10,
+        "impact": 18,
+        "practicality": 0,
         "coreAlignment": 40
       },
       "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
-      "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models bring the world knowledge of vision-language models (VLMs) to end-to-end autonomous driving, bu…",
-      "whyImportant": "命中VLA、自动驾驶、通用框架主题，分类覆盖cs.AI / cs.CV，并体现较强的新颖性与影响潜力。",
+      "summaryCn": "论文核心内容是：Recent advances in vision-language-action (VLA) models have demonstrated strong generalization in robotic manipulation, yet long-ho…",
+      "whyImportant": "命中VLA、机器人、真实实验主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
       "reasonTags": [
         "VLA",
-        "自动驾驶",
-        "通用框架"
-      ],
-      "innovationPoints": [
-        "提出具有跟踪价值的方法设计"
-      ],
-      "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
-      "duplicateRisk": "low",
-      "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-      "retrievalGroups": [
-        "category",
-        "general",
-        "robotics"
-      ],
-      "mergedCount": 1,
-      "mergedTitles": [
-        "GeoAuto: Output-Level Geometry Supervision for Driving VLAs"
-      ]
-    },
-    {
-      "id": "2612.15177v1",
-      "title": "Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data",
-      "summary": "World action models jointly learn visual dynamics and robot actions, providing a foundation for robotic manipulation. As human and robot datasets expand, incorporating new interaction experience requires addressing differences in data quality and supervision.",
-      "summaryRaw": "World action models jointly learn visual dynamics and robot actions, providing a foundation for robotic manipulation. As human and robot datasets expand, incorporating new interaction experience requires addressing differences in data quality and supervision. We present Atom-0.5, a world action model developed through two stages of continual pretraining on human and robot data. Our Atom-Cur pipeline screens visual quality, motion consistency across modalities, and videoand instruction alignment. The two stages use approximately 6,100 hours of data in total from 14 datasets spanning human egocentric videos, real robot data, and simulation data, with historical data accounting for 15% of the duration in each stage. Video and action experts interact through joint attention and learn visual dynamics and continuous control using flow matching. For tasks where current observations do not reveal completed interactions, we introduce a Memory Module that stores subtask descriptions paired with key observations, allowing the planner to predict the current subtask using interaction history. An auxiliary Progress Head estimates normalized demonstration progress and provides progress supervision to the history representation shared with the actionbranch. Temporal rewind augmentation assigns decreasing progress targets to reversed segments to reduce reliance on sequence position for progress prediction.Evaluations on four simulation benchmarks and real robotic platforms demonstrate strong performance across diverse manipulation tasks.",
-      "link": "https://arxiv.org/abs/2612.15177v1",
-      "pdfLink": "https://arxiv.org/pdf/2612.15177v1",
-      "published": "2026-12-09T15:44:33Z",
-      "updated": "2026-12-09T15:44:33Z",
-      "authors": [
-        "Xiaoquan Sun",
-        "Dongchen Zheng",
-        "Junyang Zheng",
-        "Xinyu Tong",
-        "Can Chen",
-        "Jiayu Chen"
-      ],
-      "categories": [
-        "cs.RO"
-      ],
-      "score": 96,
-      "importanceLevel": "S",
-      "lane": "WAM",
-      "dimensionScores": {
-        "relevance": 55,
-        "novelty": 27,
-        "impact": 13,
-        "practicality": 7,
-        "coreAlignment": 26
-      },
-      "oneSentenceSummary": "该论文是偏WAM的重点候选，值得优先阅读。",
-      "summaryCn": "论文核心内容是：World action models jointly learn visual dynamics and robot actions, providing a foundation for robotic manipulation.",
-      "whyImportant": "命中WAM、机器人、新基准、通用框架主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
-      "reasonTags": [
-        "WAM",
         "机器人",
-        "新基准",
-        "通用框架"
+        "真实实验"
       ],
       "innovationPoints": [
-        "包含新基准或新数据评测",
-        "涉及新的训练或预训练范式",
         "提供真实场景实验验证"
       ],
-      "noveltyVerdict": "创新信号强，像是带新范式或新基准的工作。",
-      "duplicateRisk": "low",
-      "dedupeNote": "该论文在WAM方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-      "retrievalGroups": [
-        "robotics",
-        "wam_core"
-      ],
-      "mergedCount": 1,
-      "mergedTitles": [
-        "Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data"
-      ]
-    },
-    {
-      "id": "2612.14682v1",
-      "title": "Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners",
-      "summary": "Vision-language-action (VLA) policies must keep learning after deployment, yet continual fine-tuning erases skills in ways that training signals do not reveal: the loss falls while the robot reaches for the wrong object. Coding agents that rewrite training loops promise to automate continual learning, but what should such an agent look a…",
-      "summaryRaw": "Vision-language-action (VLA) policies must keep learning after deployment, yet continual fine-tuning erases skills in ways that training signals do not reveal: the loss falls while the robot reaches for the wrong object. Coding agents that rewrite training loops promise to automate continual learning, but what should such an agent look at to decide what a robot must not forget? We formalize agentic embodied continual learning as a sequential decision problem and argue that its success hinges on the agent's observation interface. We present PACE (Prior-guided Agentic Continual Embodied learning), which hands a coding agent three embodied priors as executable tools: the phase structure of manipulation, an ordered chain of counterfactual probes, and paired verification. On a $π_{0.5}$ policy learning four LIBERO-Spatial tasks, an agent limited to training telemetry selects adapter channels no better than random ones, and its weight patches lower the loss without completing a single new-task episode. PACE's probes instead reveal that each old task is forgotten at its own phase and that apparent instruction following can be a spatial habit. A replay rule derived from this diagnosis learns the new task while keeping 53 of 68 old-task episodes that naive fine-tuning forgets.",
-      "link": "https://arxiv.org/abs/2612.14682v1",
-      "pdfLink": "https://arxiv.org/pdf/2612.14682v1",
-      "published": "2026-12-09T09:55:32Z",
-      "updated": "2026-12-09T09:55:32Z",
-      "authors": [
-        "Zirui Li",
-        "Zhiqi Mao",
-        "Kuiyu Chen",
-        "Zhi Hou",
-        "Yangang Ren",
-        "Dongming Wu",
-        "Qihang Huang",
-        "Ziwei Liu"
-      ],
-      "categories": [
-        "cs.RO"
-      ],
-      "score": 88,
-      "importanceLevel": "S",
-      "lane": "VLA",
-      "dimensionScores": {
-        "relevance": 73,
-        "novelty": 10,
-        "impact": 6,
-        "practicality": 5,
-        "coreAlignment": 34
-      },
-      "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
-      "summaryCn": "论文核心内容是：Vision-language-action (VLA) policies must keep learning after deployment, yet continual fine-tuning erases skills in ways that tra…",
-      "whyImportant": "命中VLA、机器人主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
-      "reasonTags": [
-        "VLA",
-        "机器人"
-      ],
-      "innovationPoints": [
-        "提出具有跟踪价值的方法设计"
-      ],
       "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
       "duplicateRisk": "low",
       "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
       "retrievalGroups": [
-        "robotics"
+        "vla_core"
       ],
       "mergedCount": 1,
       "mergedTitles": [
-        "Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners"
+        "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery"
       ]
     },
     {
-      "id": "2612.14717v1",
-      "title": "FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation",
-      "summary": "Vision-Language-Action (VLA) models built on 10-30 Hz RGB cameras suffer severe motion blur, sensing-and-inference lag, and low-light signal-to-noise ratio (SNR) collapse during dynamic robotic manipulation. Conversely, synchronous event-frame VLA adapters lack physical reliability gating, causing dark-scene RGB noise contamination and g…",
-      "summaryRaw": "Vision-Language-Action (VLA) models built on 10-30 Hz RGB cameras suffer severe motion blur, sensing-and-inference lag, and low-light signal-to-noise ratio (SNR) collapse during dynamic robotic manipulation. Conversely, synchronous event-frame VLA adapters lack physical reliability gating, causing dark-scene RGB noise contamination and global flicker flooding under illumination shocks. We present FlashVLA, an asynchronous Event-VLA that anchors a pretrained Vision-Language backbone onto a 50 Hz 5-bin event voxel stream via Event-Anchored Residual Fusion. We derive a scene-threshold-free, linear-radiance Wiener reliability estimator that self-calibrates a spatial-global RGB gate $g_{\\mathrm{rgb}} \\in [0,1]$ without privileged labels or scene-dependent thresholds, eliminate proprioceptive causal confusion in flow-matching action experts, enable 10 Hz-VLM / 50 Hz-Event asynchronous control, and introduce 3-line Action-Chunk Glide common-mode rejection (TG-CMR) against lighting strobes. Across four 500 Hz-subframe manipulation benchmarks, FlashVLA achieves 92.4 +/- 7.3% 3-seed grasp success on high-speed/dark interception (77.8 +/- 7.7% at 0.70 m/s vs. 4.4 +/- 3.8% for PUMA), 93.3% catching (100.0% semantic accuracy) on identical moving objects, 92.0% zero-shot 6.25 Hz strobe catching (100.0% dark-to-flash), and 66.7 +/- 9.9% on 3D gravity-accelerated ramps (6.4x PUMA).",
-      "link": "https://arxiv.org/abs/2612.14717v1",
-      "pdfLink": "https://arxiv.org/pdf/2612.14717v1",
-      "published": "2026-12-09T10:16:18Z",
-      "updated": "2026-12-09T10:16:18Z",
+      "id": "2612.16123v1",
+      "title": "How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies",
+      "summary": "In vision-language-action (VLA) models, action chunking is a key technique for improving robotic manipulation capabilities. However, longer action chunks slow the model's response to new information, whereas shorter chunks are more prone to motion discontinuities due to mode switching.",
+      "summaryRaw": "In vision-language-action (VLA) models, action chunking is a key technique for improving robotic manipulation capabilities. However, longer action chunks slow the model's response to new information, whereas shorter chunks are more prone to motion discontinuities due to mode switching. Therefore, selecting the optimal chunk length remains a major challenge. Existing methods based on empirically selected chunk lengths constrain the performance and scalability of VLA models across different manipulation tasks during inference. To address this issue, we propose Interaction-Guided Action Chunking (IGAC), an adaptive action chunking strategy. This strategy determines the initial execution horizon based on the degree of disagreement among candidate actions and uses gripper feedback and wrist-view visual observations to drive a hidden semi-Markov model that adaptively adjusts the execution horizon. Results across multiple simulation environments and real robots demonstrate that our method significantly outperforms existing state-of-the-art methods. The source code and pretrained models will be publicly released upon acceptance.",
+      "link": "https://arxiv.org/abs/2612.16123v1",
+      "pdfLink": "https://arxiv.org/pdf/2612.16123v1",
+      "published": "2026-12-10T04:53:33Z",
+      "updated": "2026-12-10T04:53:33Z",
       "authors": [
-        "Zizhe Wang",
-        "Yi Huang",
-        "Jia Deng",
-        "Jianing Li"
+        "Ruoyu Wang",
+        "Mingyu Ma",
+        "Xintong Liu",
+        "Shengyao Zhou",
+        "Ying Wang",
+        "Rui Qian",
+        "Dawen Tian",
+        "Wenqi Ren"
       ],
       "categories": [
         "cs.RO"
       ],
-      "score": 87,
+      "score": 100,
       "importanceLevel": "S",
       "lane": "VLA",
       "dimensionScores": {
         "relevance": 71,
-        "novelty": 11,
-        "impact": 11,
-        "practicality": 0,
+        "novelty": 6,
+        "impact": 21,
+        "practicality": 10,
         "coreAlignment": 34
       },
       "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
-      "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models built on 10-30 Hz RGB cameras suffer severe motion blur, sensing-and-inference lag, and low-lig…",
-      "whyImportant": "命中VLA、机器人、新基准主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
-      "reasonTags": [
-        "VLA",
-        "机器人",
-        "新基准"
-      ],
-      "innovationPoints": [
-        "包含新基准或新数据评测"
-      ],
-      "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
-      "duplicateRisk": "low",
-      "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-      "retrievalGroups": [
-        "robotics"
-      ],
-      "mergedCount": 1,
-      "mergedTitles": [
-        "FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation"
-      ]
-    },
-    {
-      "id": "2612.15228v1",
-      "title": "RoboExam: A Shared-Task Benchmark for Robotic Components and Systems",
-      "summary": "Robotic agents increasingly integrate vision-language reasoning, action-outcome prediction, and robot control into interactive control loops. However, vision-language models (VLMs), action-conditioned world models (ACWMs), and robot policies are typically evaluated on separate benchmarks with different tasks and conditions.",
-      "summaryRaw": "Robotic agents increasingly integrate vision-language reasoning, action-outcome prediction, and robot control into interactive control loops. However, vision-language models (VLMs), action-conditioned world models (ACWMs), and robot policies are typically evaluated on separate benchmarks with different tasks and conditions. This makes it difficult to compare their task-specific strengths and trace how component outputs inform execution. We therefore introduce RoboExam, a benchmark and evaluation toolkit with three simulation tracks for VLM agents, ACWMs, and robot policies. The tracks share manipulation tasks and evaluation conditions while retaining track-specific inputs and metrics. RoboExam comprises 24 manipulation tasks on a dual-arm platform, 2,400 training demonstrations, and 600 shared simulation evaluation cases under five conditions: in-distribution, visual, semantic, and behavioral variation, and failure recovery. A fourth track evaluates real-robot deployment. To study how forecasts are used within a system, we build a hybrid agent combining VLM reasoning, robotic skill execution, and an optional ACWM forecasting tool. Across tracks, VLM agents and robot policies excel on different tasks, and visual variation is the condition that most affects policies, ACWMs, and the hybrid agent. Decision replay shows that even with ground-truth futures, the agent rarely attains the local goal after a failed plan, even at states where an executable repair is known to exist.",
-      "link": "https://arxiv.org/abs/2612.15228v1",
-      "pdfLink": "https://arxiv.org/pdf/2612.15228v1",
-      "published": "2026-12-09T16:17:02Z",
-      "updated": "2026-12-09T16:17:02Z",
-      "authors": [
-        "Weimin Ouyang",
-        "Jixian Wu",
-        "Ziyi Wang",
-        "Yi Zhang",
-        "Xiaobao Wei",
-        "Hao Jiang",
-        "Bohua Zhang",
-        "Yichen Guo"
-      ],
-      "categories": [
-        "cs.RO"
-      ],
-      "score": 82,
-      "importanceLevel": "S",
-      "lane": "WAM",
-      "dimensionScores": {
-        "relevance": 65,
-        "novelty": 12,
-        "impact": 6,
-        "practicality": 5,
-        "coreAlignment": 31
-      },
-      "oneSentenceSummary": "该论文是偏WAM的重点候选，值得优先阅读。",
-      "summaryCn": "论文核心内容是：Robotic agents increasingly integrate vision-language reasoning, action-outcome prediction, and robot control into interactive cont…",
-      "whyImportant": "命中WAM、机器人、新基准主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
-      "reasonTags": [
-        "WAM",
-        "机器人",
-        "新基准"
-      ],
-      "innovationPoints": [
-        "包含新基准或新数据评测"
-      ],
-      "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
-      "duplicateRisk": "low",
-      "dedupeNote": "该论文在WAM方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-      "retrievalGroups": [
-        "robotics",
-        "wam_core"
-      ],
-      "mergedCount": 1,
-      "mergedTitles": [
-        "RoboExam: A Shared-Task Benchmark for Robotic Components and Systems"
-      ]
-    },
-    {
-      "id": "2612.15351v1",
-      "title": "Efficient Real-World RL Post-Training in OOD Environments",
-      "summary": "Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks. Real-world reinforcement learning (RL) is widely used to adapt such policies, but when the SFT policy rarely succeeds in the target environment, existing real-w…",
-      "summaryRaw": "Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks. Real-world reinforcement learning (RL) is widely used to adapt such policies, but when the SFT policy rarely succeeds in the target environment, existing real-world RL methods become inefficient and can fail to improve the policy. We study real-world RL in such out-of-distribution (OOD) target environments. Unlike most real-world RL methods, we collect no additional demonstrations in the OOD target environment, and instead reuse the demonstrations already collected for SFT. Our key insight is that the dynamics and the task progress captured by the demonstrations transfer to the OOD target environment even when the demonstrated actions do not. We propose DEPO, Dynamics-guided Exploration and Policy Optimization, which pretrains a dynamics model and a value function from the demonstrations, and uses both models to steer the exploration of the policy and to provide model-based gradients for optimizing flow-matching policies. On two contact-rich real-world tasks where the SFT policy has a near-zero success rate, DEPO reaches a success rate of 96.7% within 75 minutes of wall-clock training time and 73.3% within 54 minutes, while the strongest baseline reaches 56.7% and 13.3% with the same number of training episodes. Project page: https://um-arm-lab.github.io/DEPO/",
-      "link": "https://arxiv.org/abs/2612.15351v1",
-      "pdfLink": "https://arxiv.org/pdf/2612.15351v1",
-      "published": "2026-12-09T17:36:19Z",
-      "updated": "2026-12-09T17:36:19Z",
-      "authors": [
-        "Fan Yang",
-        "Ziqian Wang",
-        "Jialan Wu",
-        "Dmitry Berenson"
-      ],
-      "categories": [
-        "cs.RO"
-      ],
-      "score": 76,
-      "importanceLevel": "S",
-      "lane": "VLA",
-      "dimensionScores": {
-        "relevance": 59,
-        "novelty": 7,
-        "impact": 12,
-        "practicality": 4,
-        "coreAlignment": 34
-      },
-      "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
-      "summaryCn": "论文核心内容是：Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task s…",
+      "summaryCn": "论文核心内容是：In vision-language-action (VLA) models, action chunking is a key technique for improving robotic manipulation capabilities.",
       "whyImportant": "命中VLA、机器人、真实实验主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
       "reasonTags": [
         "VLA",
@@ -521,159 +249,160 @@ window.PAPERS_SITE_DATA = {
       "duplicateRisk": "low",
       "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
       "retrievalGroups": [
-        "robotics"
+        "vla_core"
       ],
       "mergedCount": 1,
       "mergedTitles": [
-        "Efficient Real-World RL Post-Training in OOD Environments"
+        "How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies"
       ]
     },
     {
-      "id": "2612.14886v1",
-      "title": "PRESAGE: Predictive RErouting for Safe Action GEneration",
-      "summary": "From diffusion planners to vision-language-action models, generative motion policies learn complex manipulation from demonstrations. However, they have no mechanism to avoid collisions with a previously unseen or moving obstacle.",
-      "summaryRaw": "From diffusion planners to vision-language-action models, generative motion policies learn complex manipulation from demonstrations. However, they have no mechanism to avoid collisions with a previously unseen or moving obstacle. We present PRESAGE, a training-free safety layer that uses a single control barrier function specification to protect the whole arm of a robot under a frozen generative policy against collisions. The specification is enforced as soft guidance at generation time, as a model predictive control filter at execution time, or as both. The layer reroutes every arm link and the carried object around the obstacle, using its predicted motion, instead of restricting the constraint to the end effector or braking along the motion plan. The layer is generator-agnostic and embodiment-agnostic by construction. We evaluate it on diffusion and flow-matching policies, across two manipulation tasks, four simulated robot arms and a real robot, with a human arm model as the moving obstacle. In the pick-and-place task with a moving human arm, the filter raises the safe success rate of Diffusion Policy from 20.5% to 61.5% with no collision, while no baseline exceeds 32.7% with our generators. Furthermore, we evaluate it on two vision-language-action benchmarks, where it lowers the collision rate of two checkpoints of a frozen policy without retraining. To the best of our knowledge this is the first training-free safety layer that reroutes the whole arm of a robot under a frozen generative policy around a moving obstacle, as is common in shared human-robot workspaces.",
-      "link": "https://arxiv.org/abs/2612.14886v1",
-      "pdfLink": "https://arxiv.org/pdf/2612.14886v1",
-      "published": "2026-12-09T12:27:04Z",
-      "updated": "2026-12-09T12:27:04Z",
+      "id": "2612.15996v1",
+      "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+      "summary": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computa…",
+      "summaryRaw": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computation during training and inference. We propose \\textbf{Edge-Expert VLA (EE-VLA)}, an efficient and scalable framework that preserves the host VLA's original vision--language pathway while assigning lightweight visual experts to additional cameras. Each expert extracts a single compact token that directly conditions action generation, reducing visual encoding and action-side costs while bypassing the large VLM. These decoupled experts can operate in parallel with the host VLA's vision--language processing or be deployed near their respective cameras to further reduce central computational load. Across three manipulation benchmarks using GR00T N1.7 and $π_{0.5}$ models, EE-VLA achieves comparable or improved performance over conventional full multi-view processing. On RoboCasa-GR1-Tabletop-Tasks, five-camera EE-VLA achieves 66.3\\% success rate with GR00T N1.7, compared with 66.1\\% for conventional processing and 51.2\\% for the single-camera baseline. With $π_{0.5}$, EE-VLA achieves 59.2\\% versus 45.2\\% for conventional processing. Scaling from one to five cameras increases inference FLOPs by only 25.0\\% with EE-VLA, compared with 214.5\\% conventionally, while also reducing training costs and inference latency. Further analyses reveal how complementary viewpoints improve robustness to camera disruptions and policy learning efficiency, and characterize the contribution of individual views to action prediction. Overall, EE-VLA provides a scalable approach to leveraging multi-view perception in VLA models with substantially reduced computational overhead.",
+      "link": "https://arxiv.org/abs/2612.15996v1",
+      "pdfLink": "https://arxiv.org/pdf/2612.15996v1",
+      "published": "2026-12-10T02:04:45Z",
+      "updated": "2026-12-10T02:04:45Z",
       "authors": [
-        "Gabriel Peixoto de Carvalho",
-        "Fernanda Miyuki Yamada",
-        "Hiroki Takahashi",
-        "Tetsuya Sawanobori",
-        "Takato Horii"
+        "Sohyun An",
+        "Jieyu Lin",
+        "Anxhelo Diko",
+        "Ziyun Li",
+        "Vikas Natesh",
+        "Gianmarco Ottavi",
+        "Ennio Salemi",
+        "Cho-Jui Hsieh"
       ],
       "categories": [
-        "cs.LG",
-        "cs.RO"
+        "cs.CV",
+        "cs.AI"
       ],
-      "score": 81,
+      "score": 94,
       "importanceLevel": "S",
       "lane": "VLA",
       "dimensionScores": {
-        "relevance": 52,
+        "relevance": 75,
         "novelty": 11,
-        "impact": 15,
-        "practicality": 11,
-        "coreAlignment": 28
+        "impact": 6,
+        "practicality": 8,
+        "coreAlignment": 34
       },
       "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
-      "summaryCn": "论文核心内容是：From diffusion planners to vision-language-action models, generative motion policies learn complex manipulation from demonstrations.",
-      "whyImportant": "命中VLA、机器人、新基准、真实实验主题，分类覆盖cs.LG / cs.RO，并体现较强的新颖性与影响潜力。",
+      "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robo…",
+      "whyImportant": "命中VLA、机器人、新基准主题，分类覆盖cs.CV / cs.AI，并体现较强的新颖性与影响潜力。",
       "reasonTags": [
         "VLA",
         "机器人",
-        "新基准",
-        "真实实验"
+        "新基准"
       ],
       "innovationPoints": [
-        "包含新基准或新数据评测",
-        "提供真实场景实验验证"
+        "包含新基准或新数据评测"
       ],
       "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
       "duplicateRisk": "low",
       "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
       "retrievalGroups": [
-        "robotics"
+        "vla_core"
       ],
       "mergedCount": 1,
       "mergedTitles": [
-        "PRESAGE: Predictive RErouting for Safe Action GEneration"
+        "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models"
       ]
     },
     {
-      "id": "2612.14899v1",
-      "title": "MT-RWM: A Multi-Terrain Robotic World Model for Sample-Efficient Training of Quadrupedal Locomotion Policies",
-      "summary": "Robotic world models can reduce the physics-simulator interactions and time required to train quadrupedal locomotion policies. However, learning accurate world models across diverse terrains remains challenging because of diverse contact dynamics.",
-      "summaryRaw": "Robotic world models can reduce the physics-simulator interactions and time required to train quadrupedal locomotion policies. However, learning accurate world models across diverse terrains remains challenging because of diverse contact dynamics. Terrain geometry also changes foot contact timing, making abrupt joint-velocity changes at touchdown difficult to predict. To address these challenges, this paper presents the Multi-Terrain Robotic World Model (MT-RWM) and an associated policy training framework. MT-RWM comprises a variational autoencoder-based terrain geometry encoder, the Action-Query-Based Primary World Model (AQPWM), and the World Model Local Corrector (WMLC). AQPWM combines encoded terrain representation with recent state-action history through a causal Transformer encoder and an action-query decoder to predict the next robot state, foot contacts, and terrain latent. WMLC then corrects the initial predicted state to improve consistency with foot contact constraints. We further develop the training framework for proprioceptive locomotion policies by integrating MT-RWM, Proximal Policy Optimization (PPO), and the teacher-student framework. Results show that MT-RWM achieves the lowest prediction error among the evaluated baselines and substantially reduces the physics-simulator interactions required for policy training. In real-world experiments, the resulting policy, trained with only 4 million physics-simulator interactions, achieves better control performance than a PPO baseline trained with 200 million interactions.",
-      "link": "https://arxiv.org/abs/2612.14899v1",
-      "pdfLink": "https://arxiv.org/pdf/2612.14899v1",
-      "published": "2026-12-09T12:38:01Z",
-      "updated": "2026-12-09T12:38:01Z",
+      "id": "2612.17024v1",
+      "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+      "summary": "Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging. Existing runtime safety filters typically enforce geometric constraints by minimizing deviations from nominal actions, yet lack explicit guidance for advancing the…",
+      "summaryRaw": "Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging. Existing runtime safety filters typically enforce geometric constraints by minimizing deviations from nominal actions, yet lack explicit guidance for advancing the task when those actions are obstructed. To address this limitation, we propose DoS-VLA, a two-stage framework comprising task-guided safety teacher construction and event-aware policy distillation. In the first stage, the teacher incorporates stage-dependent geometric goals into a control barrier function-based quadratic program to promote task progress under safety constraints. A reinforcement learning policy adaptively adjusts the guidance strength to balance adherence to nominal actions with progress toward these goals. In the second stage, event-aware flow matching distills the teacher's executed actions from successful, collision-free trajectories into a VLA student. The resulting student generates actions directly from observations and language instructions, without requiring privileged geometric information or online safety optimization. On SafeLIBERO, the adaptive teacher achieves a $64.25\\%$ safe success rate (SSR) across 32 task--level configurations. Event-aware sampling achieves $66.94\\%$ student SSR, compared with $64.50\\%$ for uniform sampling, while attaining an $81.00\\%$ task success rate.",
+      "link": "https://arxiv.org/abs/2612.17024v1",
+      "pdfLink": "https://arxiv.org/pdf/2612.17024v1",
+      "published": "2026-12-10T16:15:30Z",
+      "updated": "2026-12-10T16:15:30Z",
       "authors": [
-        "Yifan Liu",
-        "Fangyi Dai",
-        "Shiyuan Wang",
-        "Jiacai Wang",
-        "Changxin Huang",
-        "Yang Cong"
+        "Diyuan Hou",
+        "Yifan Tang",
+        "Zhicheng Li",
+        "MingMing Yu",
+        "Yuxin Lin",
+        "Jiabin Lou",
+        "Jie Luo",
+        "Zhaoxin Fan"
       ],
       "categories": [
-        "cs.AI",
-        "cs.RO"
+        "cs.RO",
+        "cs.AI"
       ],
-      "score": 74,
-      "importanceLevel": "A",
-      "lane": "Robotics",
+      "score": 89,
+      "importanceLevel": "S",
+      "lane": "VLA",
       "dimensionScores": {
-        "relevance": 52,
-        "novelty": 6,
-        "impact": 18,
-        "practicality": 7,
-        "coreAlignment": 25
+        "relevance": 78,
+        "novelty": 7,
+        "impact": 9,
+        "practicality": 4,
+        "coreAlignment": 37
       },
-      "oneSentenceSummary": "该论文是偏机器人的重点候选，值得优先阅读。",
-      "summaryCn": "论文核心内容是：Robotic world models can reduce the physics-simulator interactions and time required to train quadrupedal locomotion policies.",
-      "whyImportant": "命中WAM、机器人、真实实验主题，分类覆盖cs.AI / cs.RO，并体现较强的新颖性与影响潜力。",
+      "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+      "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while mainta…",
+      "whyImportant": "命中VLA、机器人主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
       "reasonTags": [
-        "WAM",
-        "机器人",
-        "真实实验"
+        "VLA",
+        "机器人"
       ],
       "innovationPoints": [
-        "提供真实场景实验验证"
+        "提出具有跟踪价值的方法设计"
       ],
       "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
       "duplicateRisk": "low",
-      "dedupeNote": "该论文在Robotics方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+      "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
       "retrievalGroups": [
-        "robotics",
-        "wam_core"
+        "vla_core"
       ],
       "mergedCount": 1,
       "mergedTitles": [
-        "MT-RWM: A Multi-Terrain Robotic World Model for Sample-Efficient Training of Quadrupedal Locomotion Policies"
+        "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models"
       ]
     },
     {
-      "id": "2612.15254v1",
-      "title": "A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models",
-      "summary": "Annotating untrimmed video for embodied learning demands both accurate temporal localization and faithful semantic description of fine-grained interactions. Although general-purpose multimodal large language models (MLLMs) can readily summarize video content, their ability to produce precise, event-level annotations directly remains unde…",
-      "summaryRaw": "Annotating untrimmed video for embodied learning demands both accurate temporal localization and faithful semantic description of fine-grained interactions. Although general-purpose multimodal large language models (MLLMs) can readily summarize video content, their ability to produce precise, event-level annotations directly remains underexplored. We benchmark six general-purpose MLLMs across six datasets spanning conventional action detection, egocentric interactions, and robotic manipulation under explicit zero-shot constraints, without target-task training or labeled demonstrations. A unified prompting interface elicits temporal boundaries and semantic attributes, while evaluation preserves each dataset's native schema and metrics. To extend this evaluation to embodied manipulation, we introduce Ego-Engine, a dataset of 402 videos and 5,188 annotated events covering everyday human activity and factory robot execution. Both subsets provide event boundaries and descriptions, while the human subset additionally supports hand-action-object evaluation, with 200 human videos reserved for a competition with non-public ground truth. Controlled studies with Qwen isolate the effects of visual sampling, spatial resolution, temporal context, reasoning effort, and timestamp placement. Complementary diagnostics show that strong temporal overlap can conceal imprecise boundaries, semantic errors persist among temporally matched events, and model rankings shift across tasks and localization tolerances. Together, our benchmark, dataset, and diagnostic analyses pinpoint where current MLLMs fall short of reliable temporal annotation and clarify how inference choices govern annotation quality.",
-      "link": "https://arxiv.org/abs/2612.15254v1",
-      "pdfLink": "https://arxiv.org/pdf/2612.15254v1",
-      "published": "2026-12-09T16:31:07Z",
-      "updated": "2026-12-09T16:31:07Z",
+      "id": "2612.16438v1",
+      "title": "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models",
+      "summary": "Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation. However, their visual representations often lack explicit modeling and supervision of 3D spatial structure and geometric relations, which results in degraded performance under environmental perturbations and insufficient precision…",
+      "summaryRaw": "Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation. However, their visual representations often lack explicit modeling and supervision of 3D spatial structure and geometric relations, which results in degraded performance under environmental perturbations and insufficient precision for contact-rich, fine-grained tasks. While recent geometry-aware VLA methods incorporate geometric information into policy learning, they are often tightly coupled to backbone-specific architectures and cannot be easily adapted to different base VLAs. To address this limitation, we introduce GeoRefiner, a geometry-conditioned plug-and-play framework for inference-time action refinement. It leverages task-relevant geometric features to predict residual action corrections and employs a staged training strategy that progressively establishes geometry-aware representations and enables lightweight adaptation to new systems. Extensive experiments across multiple benchmarks and diverse base VLA models demonstrate that GeoRefiner consistently improves performance and can be adapted across architectures with limited additional training.",
+      "link": "https://arxiv.org/abs/2612.16438v1",
+      "pdfLink": "https://arxiv.org/pdf/2612.16438v1",
+      "published": "2026-12-10T09:39:50Z",
+      "updated": "2026-12-10T09:39:50Z",
       "authors": [
-        "Bingxi Liu",
-        "Hao Chen",
-        "Xuanyi Li",
-        "Junning Qiu",
-        "An Li",
-        "Ziyin Yue",
-        "Bowen Gong",
-        "Chenxu Wang"
+        "Haijier Chen",
+        "Shoujian Zhang",
+        "Xiaoquan Sun",
+        "Bo Chen",
+        "Ziyi Ding",
+        "Jiahui Chen",
+        "Jiarun Zhu",
+        "Huanzhang Hu"
       ],
       "categories": [
-        "cs.AI",
         "cs.CV",
-        "cs.RO"
+        "cs.AI"
       ],
-      "score": 76,
+      "score": 91,
       "importanceLevel": "S",
-      "lane": "Robotics",
+      "lane": "VLA",
       "dimensionScores": {
-        "relevance": 44,
-        "novelty": 22,
-        "impact": 22,
+        "relevance": 75,
+        "novelty": 11,
+        "impact": 11,
         "practicality": 0,
-        "coreAlignment": 20
+        "coreAlignment": 34
       },
-      "oneSentenceSummary": "该论文是偏机器人的重点候选，值得优先阅读。",
-      "summaryCn": "论文核心内容是：Annotating untrimmed video for embodied learning demands both accurate temporal localization and faithful semantic description of f…",
-      "whyImportant": "命中机器人、新基准、通用框架主题，分类覆盖cs.AI / cs.CV，并体现较强的新颖性与影响潜力。",
+      "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+      "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation.",
+      "whyImportant": "命中VLA、机器人、新基准、通用框架主题，分类覆盖cs.CV / cs.AI，并体现较强的新颖性与影响潜力。",
       "reasonTags": [
+        "VLA",
         "机器人",
         "新基准",
         "通用框架"
@@ -681,433 +410,270 @@ window.PAPERS_SITE_DATA = {
       "innovationPoints": [
         "包含新基准或新数据评测"
       ],
-      "noveltyVerdict": "创新信号强，像是带新范式或新基准的工作。",
-      "duplicateRisk": "low",
-      "dedupeNote": "该论文在Robotics方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-      "retrievalGroups": [
-        "category",
-        "robotics"
-      ],
-      "mergedCount": 1,
-      "mergedTitles": [
-        "A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models"
-      ]
-    },
-    {
-      "id": "2612.15208v1",
-      "title": "Genius-Holo: Unified Robot Learning with Semantic World Prediction",
-      "summary": "World-action models (WAMs) enhance dynamics modeling in robotic policies by predicting physical world changes. However, their visual prediction representations struggle to balance physical fidelity with action relevance.",
-      "summaryRaw": "World-action models (WAMs) enhance dynamics modeling in robotic policies by predicting physical world changes. However, their visual prediction representations struggle to balance physical fidelity with action relevance. Moreover, existing WAMs encode task semantics and given actions through separate conditioning pathways. Their understanding module remains isolated from prediction and control objectives, which decouples task semantics from action-induced state changes. We propose Genius-Holo, a Mixture-of-Transformers (MoT) model that jointly learns vision-language understanding, world prediction, and action generation. First, we introduce the Temporally Consistent Representation Autoencoder (T-RAE), which combines pretrained visual semantic features with temporally consistent reconstruction to construct a semantically rich, decodable video latent space. This space maintains video generation fidelity while providing more effective visual prediction supervision for action learning. Second, Genius-Holo encodes all task conditions in a single understanding tower, jointly optimized for vision-language understanding, world prediction, and action generation. This representation integrates task semantics with action-induced state changes and conditions a separately parameterized generation tower. Following joint pretraining on multiple data sources and post-training on target tasks, the model supports independent or joint generation of actions and future videos. Genius-Holo achieves state-of-the-art performance on the LIBERO and RoboTwin 2.0 simulation benchmarks and four real-world robotic manipulation tasks.",
-      "link": "https://arxiv.org/abs/2612.15208v1",
-      "pdfLink": "https://arxiv.org/pdf/2612.15208v1",
-      "published": "2026-12-09T15:59:55Z",
-      "updated": "2026-12-09T15:59:55Z",
-      "authors": [
-        "Jianyu Wang",
-        "Qian Ye",
-        "Xinlin Wang",
-        "Siran Xianyu",
-        "Zhen Wang",
-        "Lu Chen"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.CV",
-        "cs.RO"
-      ],
-      "score": 76,
-      "importanceLevel": "S",
-      "lane": "Robotics",
-      "dimensionScores": {
-        "relevance": 37,
-        "novelty": 22,
-        "impact": 26,
-        "practicality": 3,
-        "coreAlignment": 20
-      },
-      "oneSentenceSummary": "该论文是偏机器人的重点候选，值得优先阅读。",
-      "summaryCn": "论文核心内容是：World-action models (WAMs) enhance dynamics modeling in robotic policies by predicting physical world changes.",
-      "whyImportant": "命中机器人、新基准、通用框架、真实实验主题，分类覆盖cs.AI / cs.CV，并体现较强的新颖性与影响潜力。",
-      "reasonTags": [
-        "机器人",
-        "新基准",
-        "通用框架",
-        "真实实验"
-      ],
-      "innovationPoints": [
-        "包含新基准或新数据评测",
-        "涉及新的训练或预训练范式",
-        "提供真实场景实验验证"
-      ],
-      "noveltyVerdict": "创新信号强，像是带新范式或新基准的工作。",
-      "duplicateRisk": "low",
-      "dedupeNote": "该论文在Robotics方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-      "retrievalGroups": [
-        "category",
-        "robotics",
-        "wam_core"
-      ],
-      "mergedCount": 1,
-      "mergedTitles": [
-        "Genius-Holo: Unified Robot Learning with Semantic World Prediction"
-      ]
-    },
-    {
-      "id": "2612.14607v1",
-      "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
-      "summary": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy graphics pipelines, creating a visual concurrency wall: opening photorealistic cameras collapses single-GPU concurrency…",
-      "summaryRaw": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy graphics pipelines, creating a visual concurrency wall: opening photorealistic cameras collapses single-GPU concurrency to ~1,000 worlds and stalls online training on headless compute clusters. We present SpatialRT, a standalone pure-CUDA rendering engine that completely decouples physics from visual rendering, paired with SpatialWorld, a city-scale interactive world connecting streets and airspace to enterable two-story interiors. SpatialRT compiles static geometry and global illumination in seconds into one shared O(1) GPU scene cache, fusing it in CUDA registers by metric depth with dynamic robots, objects, and peer agents stepped by any physics backend. Compatible with Unreal Engine 5, Isaac Lab, RoboLab, and MuJoCo in two lines of Python, SpatialRT unlocks 65,535 concurrent worlds (64x over workstation peaks) at 1.01M FPS (208x-2,466x over complex-scene simulators) across datacenter and desktop GPUs. SpatialWorld unites 17,288 indoor venues, 50,202 automatic doors, and 2.07M+ graspable objects with Matterport3D, InternScenes, OpenFlyV2, and SpatialWorld-Bench. Across multi-GPU clusters, SpatialRT delivers 342x-1,427x photorealistic simulation acceleration (378x on 48 GPUs; 397.7x on 1.1B OpenFlyV2 VLA rollouts), speeds up online RL and interactive imitation by 41.3x-140.9x, and enables co-resident 6B world-action model post-training on headless 80 GiB GPUs (5.6x render, 3.3x coupled speedup) with zero-shot transfer to live Unreal Engine 5.8.2.See the code and project page: https://github.com/xkqin/SpatialRT",
-      "link": "https://arxiv.org/abs/2612.14607v1",
-      "pdfLink": "https://arxiv.org/pdf/2612.14607v1",
-      "published": "2026-12-09T09:07:23Z",
-      "updated": "2026-12-09T09:07:23Z",
-      "authors": [
-        "Xukun Qin",
-        "Pingrui Zhang",
-        "Haotian Wang",
-        "Xianqiang Gao",
-        "Zhongrui You",
-        "Junli Liu",
-        "Delin Qu",
-        "Jiacheng Bao"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "score": 71,
-      "importanceLevel": "A",
-      "lane": "Robotics",
-      "dimensionScores": {
-        "relevance": 54,
-        "novelty": 6,
-        "impact": 13,
-        "practicality": 3,
-        "coreAlignment": 21
-      },
-      "oneSentenceSummary": "该论文是偏机器人的重点候选，值得优先阅读。",
-      "summaryCn": "论文核心内容是：Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigat…",
-      "whyImportant": "命中VLA、机器人、通用框架主题，分类覆盖cs.AI / cs.LG，并体现较强的新颖性与影响潜力。",
-      "reasonTags": [
-        "VLA",
-        "机器人",
-        "通用框架"
-      ],
-      "innovationPoints": [
-        "提出具有跟踪价值的方法设计"
-      ],
-      "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
-      "duplicateRisk": "low",
-      "dedupeNote": "该论文在Robotics方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-      "retrievalGroups": [
-        "robotics",
-        "wam_core"
-      ],
-      "mergedCount": 1,
-      "mergedTitles": [
-        "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation"
-      ]
-    },
-    {
-      "id": "2612.14208v1",
-      "title": "RGB Anchors, Event Updates: High-Rate Streaming Metric Depth with Geometry Foundation Models",
-      "summary": "Metric depth estimation supports autonomous driving and robotic interaction, yet conventional RGB-based predictions are tied to image acquisition, leaving temporal gaps during rapid scene changes. Event streams provide complementary observations between frames, but exploiting them requires preserving the rich geometry priors acquired thr…",
-      "summaryRaw": "Metric depth estimation supports autonomous driving and robotic interaction, yet conventional RGB-based predictions are tied to image acquisition, leaving temporal gaps during rapid scene changes. Event streams provide complementary observations between frames, but exploiting them requires preserving the rich geometry priors acquired through RGB pretraining. We introduce a framework that uses events to continuously maintain pretrained RGB metric geometry. At RGB timestamps, a SlowPath establishes temporally stabilized metric anchors and applies gated event residuals to compensate for degraded visual evidence. Between frames, a recurrent FastPath evolves the anchored multi-scale features using incoming events without re-executing the RGB encoder. Both pathways reuse the same metric decoder, unifying spatial correction and temporal updating through constrained residual adaptation, endpoint feature supervision, and cross-rate consistency. Event normalization and explicit time conditioning support heterogeneous cameras and configurable RGB anchor and depth-query rates. A single checkpoint jointly trained on DSEC, M3ED, and EventKitchen outperforms dataset-specific baselines across all three benchmarks. Event compensation further reduces AbsRel by up to 18.3% under combined synthetic darkness and motion blur on DSEC. Qualitative results on self-recorded sequences, obtained without adaptation to the new sensor pair, suggest partial transfer to an unseen RGB-event camera.",
-      "link": "https://arxiv.org/abs/2612.14208v1",
-      "pdfLink": "https://arxiv.org/pdf/2612.14208v1",
-      "published": "2026-12-09T02:42:08Z",
-      "updated": "2026-12-09T02:42:08Z",
-      "authors": [
-        "Tianbo Liu",
-        "Tao Wan",
-        "Muxin Liu",
-        "Xiaojun Qi"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "score": 69,
-      "importanceLevel": "A",
-      "lane": "Robotics",
-      "dimensionScores": {
-        "relevance": 37,
-        "novelty": 26,
-        "impact": 6,
-        "practicality": 3,
-        "coreAlignment": 19
-      },
-      "oneSentenceSummary": "该论文是偏机器人的重点候选，值得优先阅读。",
-      "summaryCn": "论文核心内容是：Metric depth estimation supports autonomous driving and robotic interaction, yet conventional RGB-based predictions are tied to ima…",
-      "whyImportant": "命中机器人、自动驾驶、新基准、通用框架主题，分类覆盖cs.CV，并体现较强的新颖性与影响潜力。",
-      "reasonTags": [
-        "机器人",
-        "自动驾驶",
-        "新基准",
-        "通用框架"
-      ],
-      "innovationPoints": [
-        "包含新基准或新数据评测",
-        "涉及新的训练或预训练范式"
-      ],
-      "noveltyVerdict": "创新信号强，像是带新范式或新基准的工作。",
-      "duplicateRisk": "low",
-      "dedupeNote": "该论文在Robotics方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-      "retrievalGroups": [
-        "general"
-      ],
-      "mergedCount": 1,
-      "mergedTitles": [
-        "RGB Anchors, Event Updates: High-Rate Streaming Metric Depth with Geometry Foundation Models"
-      ]
-    },
-    {
-      "id": "2612.14844v1",
-      "title": "PAD-WAM: Predict As Needed in World Action Model",
-      "summary": "In World-Action Models (WAMs), action generation is typically coupled with future prediction. However, it remains unclear whether every prediction benefits action generation.",
-      "summaryRaw": "In World-Action Models (WAMs), action generation is typically coupled with future prediction. However, it remains unclear whether every prediction benefits action generation. Future generation, especially future video generation, is computationally expensive and can introduce misleading information into control when prediction accuracy is limited. More essentially, if a policy can selectively invoke predictions when they are most informative, much like human decision-making, it is more likely to capture task-relevant information while avoiding unnecessary computation. To this end, we introduce Predict As Needed (PAD), which jointly learns when to predict and how to act within a shared WAM. A lightweight gating module uses current-state features to route between a frozen predictive branch and a direct branch equipped with trainable visual and action adapters, prior to future or action denoising. The gate and adapters are trained from shared returns on mixed-policy trajectories, with online action distillation from the predictive branch supporting direct control. On LIBERO-Plus, PAD achieves 73.7% success versus 68.4% for always-predict Fast-WAM-IDM, only invoking prediction on 58.9% of executed action chunks, leading to a 1.35x inference speedup over Fast-WAM-IDM. Across two long-horizon real-world precise manipulation tasks, PAD achieves 46.7% average success including unseen tests, exceeding Fast-WAM-IDM by 32.3 percentage points. These results support jointly adapting prediction allocation and direct control for efficient, robust manipulation.",
-      "link": "https://arxiv.org/abs/2612.14844v1",
-      "pdfLink": "https://arxiv.org/pdf/2612.14844v1",
-      "published": "2026-12-09T11:57:37Z",
-      "updated": "2026-12-09T11:57:37Z",
-      "authors": [
-        "Jun Sun",
-        "Hao Guo",
-        "Wanjun Cao",
-        "Jiaao Li",
-        "Yunfeng Wu",
-        "Ning Liu",
-        "Liang Dong",
-        "Liwei Xu"
-      ],
-      "categories": [
-        "cs.RO"
-      ],
-      "score": 61,
-      "importanceLevel": "A",
-      "lane": "WAM",
-      "dimensionScores": {
-        "relevance": 41,
-        "novelty": 6,
-        "impact": 12,
-        "practicality": 8,
-        "coreAlignment": 26
-      },
-      "oneSentenceSummary": "该论文是偏WAM的重点候选，值得优先阅读。",
-      "summaryCn": "论文核心内容是：In World-Action Models (WAMs), action generation is typically coupled with future prediction.",
-      "whyImportant": "命中WAM、机器人、真实实验主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
-      "reasonTags": [
-        "WAM",
-        "机器人",
-        "真实实验"
-      ],
-      "innovationPoints": [
-        "提供真实场景实验验证"
-      ],
-      "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
-      "duplicateRisk": "low",
-      "dedupeNote": "该论文在WAM方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-      "retrievalGroups": [
-        "robotics",
-        "wam_core"
-      ],
-      "mergedCount": 1,
-      "mergedTitles": [
-        "PAD-WAM: Predict As Needed in World Action Model"
-      ]
-    },
-    {
-      "id": "2612.14417v1",
-      "title": "Large Language Models Can Edit Robot Policies in Weight Space",
-      "summary": "Recent studies show that large language models can directly edit neural network weights without backpropagation. However, this capability remains largely unexplored in robot control, where policies must operate through continuous physical interaction.",
-      "summaryRaw": "Recent studies show that large language models can directly edit neural network weights without backpropagation. However, this capability remains largely unexplored in robot control, where policies must operate through continuous physical interaction. Here, we introduce EDIT (Editing Deployed Policies at Inference Time), a framework in which a large language model directly modifies the weights of a deployed locomotion policy without retraining. EDIT builds on the dual-system architecture common in robot foundation models, which pairs high-level reasoning (System 2) with low-level control (System 1). Whereas System 1 typically remains fixed after deployment, EDIT enables System 2 to modify its weights in response to changes in physical conditions or task requirements. We evaluate EDIT on simulated locomotion tasks and show that it can produce behaviors never learned during training and restore locomotion degraded by sensor or actuator faults. In fault recovery, System 2 receives no information about the type of fault and instead infers the necessary modifications from the policy weights and interaction data. EDIT restores locomotion in 30 of 32 fault cases without interrupting the robot's operation. The median recovery time including language model inference is 36 seconds. In contrast, gradient-based fine-tuning performed under the same conditions succeeds in at most two cases. We believe these findings offer a promising avenue for robots to autonomously generate policies for new behaviors and adapt to changing physical conditions without human intervention.",
-      "link": "https://arxiv.org/abs/2612.14417v1",
-      "pdfLink": "https://arxiv.org/pdf/2612.14417v1",
-      "published": "2026-12-09T06:15:41Z",
-      "updated": "2026-12-09T06:15:41Z",
-      "authors": [
-        "Sungmin Cho",
-        "Jangwon Kim",
-        "Soohee Han"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.RO"
-      ],
-      "score": 59,
-      "importanceLevel": "A",
-      "lane": "Robotics",
-      "dimensionScores": {
-        "relevance": 43,
-        "novelty": 11,
-        "impact": 9,
-        "practicality": 5,
-        "coreAlignment": 25
-      },
-      "oneSentenceSummary": "该论文是偏机器人的重点候选，值得优先阅读。",
-      "summaryCn": "论文核心内容是：Recent studies show that large language models can directly edit neural network weights without backpropagation.",
-      "whyImportant": "命中VLA、机器人、通用框架主题，分类覆盖cs.AI / cs.RO，并体现较强的新颖性与影响潜力。",
-      "reasonTags": [
-        "VLA",
-        "机器人",
-        "通用框架"
-      ],
-      "innovationPoints": [
-        "提出具有跟踪价值的方法设计"
-      ],
       "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
       "duplicateRisk": "low",
-      "dedupeNote": "该论文在Robotics方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+      "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
       "retrievalGroups": [
-        "general",
         "vla_core"
       ],
       "mergedCount": 1,
       "mergedTitles": [
-        "Large Language Models Can Edit Robot Policies in Weight Space"
+        "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models"
       ]
     },
     {
-      "id": "2612.15069v1",
-      "title": "Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models",
-      "summary": "Egocentric human video is becoming an increasingly abundant source of manipulation data, yet its value for robot learning remains poorly understood. Existing studies establish that egocentric pretraining benefits robot policies and that the benefit grows with scale, but they differ in how the data is used, which makes it difficult to det…",
-      "summaryRaw": "Egocentric human video is becoming an increasingly abundant source of manipulation data, yet its value for robot learning remains poorly understood. Existing studies establish that egocentric pretraining benefits robot policies and that the benefit grows with scale, but they differ in how the data is used, which makes it difficult to determine what drives the benefit and how it compares with that of robot data. We therefore first determine how egocentric data should be used, through a controlled study of egocentric pretraining for world action models that varies one design choice at a time under a fixed model and robot post-training protocol. The study covers two aspects, how human actions should be represented and what role egocentric video plays, including the reference frame of actions, joint supervision, video-only pretraining, human appearance, and camera motion. We then apply the resulting recipe at scale, pretraining on 17.5k hours of egocentric data, and compare it against pretraining on 8.3k hours of robot data with the same number of training samples on LIBERO-Plus and RoboTwin. Without any robot data, egocentric pretraining achieves about 90% of the improvement that robot pretraining provides over training from scratch.",
-      "link": "https://arxiv.org/abs/2612.15069v1",
-      "pdfLink": "https://arxiv.org/pdf/2612.15069v1",
-      "published": "2026-12-09T14:31:40Z",
-      "updated": "2026-12-09T14:31:40Z",
+      "id": "2612.16461v1",
+      "title": "Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control",
+      "summary": "Monolithic vision-language-action (VLA) models keep a multi-billion-parameter decoder inside the control loop, where batch-one DRAM bandwidth bounds the decision rate: a 3B-parameter FP16 autoregressive decoder on a 68 GB/s edge module needs at least 353 ms for one four-token command. Vision-Predictor-Action (VPA) and Aero-VPA remove lan…",
+      "summaryRaw": "Monolithic vision-language-action (VLA) models keep a multi-billion-parameter decoder inside the control loop, where batch-one DRAM bandwidth bounds the decision rate: a 3B-parameter FP16 autoregressive decoder on a 68 GB/s edge module needs at least 353 ms for one four-token command. Vision-Predictor-Action (VPA) and Aero-VPA remove language decoding from the loop and run a sub-20M-parameter latent predictor with a two-step flow-matching solver, but their preprints show that such a loop is neither a semantic planner nor safe without a deterministic shield. We therefore treat VPA as a subcortical-cerebellar co-processor and specify the rest of the brain around it. We contribute (i) Brain-VPA, a unified eight-part cortico-cerebellar architecture with an end-to-end multi-rate dataflow, explicit tensor interfaces, a three-bus asynchronous contract, and a bandwidth-schedulability condition for the whole pipeline; (ii) a sharp-wave-ripple-inspired offline consolidation loop that distills cortex-solved recoveries into skill-gated cerebellar primitives with exact non-interference and into verified finite-state rules for the basal ganglia; (iii) a hypothalamic allostasis governor that enters energy, thermal and compute budgets into the runtime objective as barrier constraints and gives a compute-aware safe-speed bound; and (iv) remedies for VPA's open issues (multi-milestone phase resets, the mini-batch VICReg rank floor, copycat causal confusion, sim-to-real transfer) and for two integration bottlenecks (cross-frequency jitter, shield-versus-replanning arbitration). The paper reports no new robot or training experiments and closes with a pre-registered evaluation protocol.",
+      "link": "https://arxiv.org/abs/2612.16461v1",
+      "pdfLink": "https://arxiv.org/pdf/2612.16461v1",
+      "published": "2026-12-10T09:55:24Z",
+      "updated": "2026-12-10T09:55:24Z",
       "authors": [
-        "Kaiwen Song",
-        "Tenghui Wang",
-        "Kerui Ren",
-        "Yuping He",
-        "Jinkai Cui",
-        "Haoyu Guo",
-        "Chunhua Shen",
-        "Tao Lu"
+        "Yeonseok Lee"
       ],
       "categories": [
-        "cs.RO"
+        "cs.RO",
+        "cs.AI"
       ],
-      "score": 58,
-      "importanceLevel": "A",
-      "lane": "WAM",
+      "score": 86,
+      "importanceLevel": "S",
+      "lane": "VLA",
       "dimensionScores": {
-        "relevance": 46,
-        "novelty": 12,
-        "impact": 6,
-        "practicality": 0,
-        "coreAlignment": 26
+        "relevance": 65,
+        "novelty": 11,
+        "impact": 12,
+        "practicality": 7,
+        "coreAlignment": 37
       },
-      "oneSentenceSummary": "该论文是偏WAM的重点候选，值得优先阅读。",
-      "summaryCn": "论文核心内容是：Egocentric human video is becoming an increasingly abundant source of manipulation data, yet its value for robot learning remains p…",
-      "whyImportant": "命中WAM、机器人主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+      "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+      "summaryCn": "论文核心内容是：Monolithic vision-language-action (VLA) models keep a multi-billion-parameter decoder inside the control loop, where batch-one DRAM…",
+      "whyImportant": "命中VLA、机器人、新基准、通用框架主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
       "reasonTags": [
-        "WAM",
-        "机器人"
-      ],
-      "innovationPoints": [
-        "涉及新的训练或预训练范式"
-      ],
-      "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
-      "duplicateRisk": "low",
-      "dedupeNote": "该论文在WAM方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-      "retrievalGroups": [
-        "robotics",
-        "wam_core"
-      ],
-      "mergedCount": 1,
-      "mergedTitles": [
-        "Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models"
-      ]
-    },
-    {
-      "id": "2612.15093v1",
-      "title": "RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding",
-      "summary": "General-purpose vision-language models (VLMs) enable robots to follow novel instructions without task-specific policy training, yet existing VLM-based agentic robots frameworks or robot use agents are too slow for dynamic environments, because they pause to generate code or invoke tools. Motivated by the hypothesis that the frozen VLM's…",
-      "summaryRaw": "General-purpose vision-language models (VLMs) enable robots to follow novel instructions without task-specific policy training, yet existing VLM-based agentic robots frameworks or robot use agents are too slow for dynamic environments, because they pause to generate code or invoke tools. Motivated by the hypothesis that the frozen VLM's internal attention already encodes rich spatial and action information, we present Latent2Target, a control interface that reads continuous action targets directly from VLM latents. The lightweight probe extracts these targets from attention maps after the prefill, requiring neither token decoding nor external perception models. The trained probe with Latent2Target localizes targets more accurately than decoded bounding boxes, decoded points, and VLM-assisted SAM~3, while running 17 times faster than decoded boxes. Built around Latent2Target, we develop RoboLive to leverage the VLM to compose compact motion blocks into task-specific plans, executed by a multi-rate harness that decouples event-driven composition, continuous latent grounding, and 20\\,Hz control. On LIBERO-PRO evaluated without pausing the simulator, \\SystemName{} succeeds 6 times faster than the strongest robot use agent baseline, and achieves the highest success rate at every time budget. On a real-time benchmark for grasping moving objects, RoboLive succeeds where all baselines fail, and it transfers zero-shot to a real robot without retraining.",
-      "link": "https://arxiv.org/abs/2612.15093v1",
-      "pdfLink": "https://arxiv.org/pdf/2612.15093v1",
-      "published": "2026-12-09T14:50:48Z",
-      "updated": "2026-12-09T14:50:48Z",
-      "authors": [
-        "Bingxuan Li",
-        "Yizhuo Wu",
-        "Siqi Song",
-        "Rui Yang",
-        "Tong Zhang",
-        "Huan Zhang"
-      ],
-      "categories": [
-        "cs.RO"
-      ],
-      "score": 68,
-      "importanceLevel": "A",
-      "lane": "Robotics",
-      "dimensionScores": {
-        "relevance": 26,
-        "novelty": 12,
-        "impact": 26,
-        "practicality": 10,
-        "coreAlignment": 14
-      },
-      "oneSentenceSummary": "该论文是偏机器人的重点候选，值得优先阅读。",
-      "summaryCn": "论文核心内容是：General-purpose vision-language models (VLMs) enable robots to follow novel instructions without task-specific policy training, yet…",
-      "whyImportant": "命中机器人、新基准、通用框架、真实实验主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
-      "reasonTags": [
+        "VLA",
         "机器人",
         "新基准",
-        "通用框架",
-        "真实实验"
+        "通用框架"
       ],
       "innovationPoints": [
-        "包含新基准或新数据评测",
-        "提供真实场景实验验证"
+        "提出具有跟踪价值的方法设计"
       ],
       "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
       "duplicateRisk": "low",
-      "dedupeNote": "该论文在Robotics方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+      "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
       "retrievalGroups": [
-        "robotics"
+        "vla_core"
       ],
       "mergedCount": 1,
       "mergedTitles": [
-        "RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding"
+        "Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control"
       ]
     },
     {
-      "id": "2612.14879v1",
-      "title": "DAGR-WAM: Delayed Action-Gradient Release for World Action Models",
-      "summary": "World Action Models (WAMs) build on strong video generators or image editing backbones to condition an action policy network, in a joint training with two different objectives. The visual backbone aims to reconstruct the future video frames, whereas the action policy aims to regress the actions that occur between the current and the next…",
-      "summaryRaw": "World Action Models (WAMs) build on strong video generators or image editing backbones to condition an action policy network, in a joint training with two different objectives. The visual backbone aims to reconstruct the future video frames, whereas the action policy aims to regress the actions that occur between the current and the next observations. While the action policy network gets updated through the action loss alone, the backbone receives gradient updates from both the visual and action losses. In this paper, we argue that conflating these two signals to update the backbone early in training causes a considerable damage to it; which persistently affects the training of the network. To alleviate this issue, we propose a training recipe based on Delayed Action-Gradient Release (DAGR), consisting of blocking the gradient of the action loss to reach the backbone for a sufficiently large number of training iterations, followed by a full release to continue the training. This approach allows the action policy to be trained using the visual features, and the visual backbone to first adapt to the environment before adapting to the action policy needs. Through extensive ablation studies, we show that a) backbone adaptation is the main reason behind the sub-par performance, and b) alternatives based on freeze-then-tune, gradient scaling, or linear ramp do not address the specific challenge of the joint training of WAMs. We show how our approach improves robustness and zero-shot generalization across a variety of backbones and variants: on LIBERO-Plus, using our reproduced ImageWAM, we go from 81.8 to 87.8 using FLUX.2-4B, and from 84.8 to 88.3 using FLUX.2-9B, using exactly the same training configurations.",
-      "link": "https://arxiv.org/abs/2612.14879v1",
-      "pdfLink": "https://arxiv.org/pdf/2612.14879v1",
-      "published": "2026-12-09T12:22:25Z",
-      "updated": "2026-12-09T12:22:25Z",
+      "id": "2612.16579v1",
+      "title": "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation",
+      "summary": "A dexterous hand can change how it holds a tool after picking it up, and tool use often requires it: a claw hammer picked for striking must be rotated in the hand before it can pry, closed scissors must be opened before cutting, and a pencil held eraser-end forward must be flipped before writing. Task-oriented grasping chooses a grasp on…",
+      "summaryRaw": "A dexterous hand can change how it holds a tool after picking it up, and tool use often requires it: a claw hammer picked for striking must be rotated in the hand before it can pry, closed scissors must be opened before cutting, and a pencil held eraser-end forward must be flipped before writing. Task-oriented grasping chooses a grasp once, before the pick; in-hand reorientation is given its goal. Neither judges whether the grasp already in the hand fits the instructed use. We study task-conditioned in-hand regrasping: given the use and the current grasp, judge whether the grasp affords the use, and if not, change it in hand. We present REUSE (REgrasping for USE) and a simulated benchmark with three tools. A vision-language model (VLM), fine-tuned on grasp states labeled by simulator predicates, makes the judgment from a third-person and a wrist view; reinforcement-learning teachers, chained backward from the final use, pick, regrasp, and use the tools; and the regrasp is distilled into a vision-language-action (VLA) policy. We test the step by the use that follows it. From grasps that a teacher delivers, using the tool directly succeeds from 50.2% of the hammer and 46.7% of the pencil starts, and always regrasping from 50.0% and 44.3%; judging first raises this to 99.7% and 89.7%, within 1.3 points of an oracle decision. The hammer is always delivered in the strike grasp, so the instruction alone decides; the pencil grasp must be read from the images, and without the wrist view the pencil falls to 42.8%. When the VLA takes the step by itself, the use succeeds from 97.0% and 75.9%. For scissors, whose regrasp is harmless when it is not needed, always opening the jaw is best (98.9% against 94.3% without the step). A general-purpose multimodal model answers 28.9% of the planner's test questions, the planner 77.1%.",
+      "link": "https://arxiv.org/abs/2612.16579v1",
+      "pdfLink": "https://arxiv.org/pdf/2612.16579v1",
+      "published": "2026-12-10T11:38:35Z",
+      "updated": "2026-12-10T11:38:35Z",
       "authors": [
-        "Enrique Sanchez",
-        "Brais Martinez",
-        "Isma Hadji",
-        "Georgios Tzimiropoulos"
+        "Wolin Liang",
+        "Yirui Yuan",
+        "Chenxu Zhang",
+        "Zhoutou Liu",
+        "Yang Gao",
+        "Zhanpeng Jin"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "score": 81,
+      "importanceLevel": "S",
+      "lane": "VLA",
+      "dimensionScores": {
+        "relevance": 65,
+        "novelty": 11,
+        "impact": 19,
+        "practicality": 0,
+        "coreAlignment": 42
+      },
+      "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+      "summaryCn": "论文核心内容是：A dexterous hand can change how it holds a tool after picking it up, and tool use often requires it: a claw hammer picked for strik…",
+      "whyImportant": "命中VLA、机器人、新基准、通用框架主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+      "reasonTags": [
+        "VLA",
+        "机器人",
+        "新基准",
+        "通用框架"
+      ],
+      "innovationPoints": [
+        "包含新基准或新数据评测"
+      ],
+      "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+      "duplicateRisk": "low",
+      "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+      "retrievalGroups": [
+        "vla_core"
+      ],
+      "mergedCount": 1,
+      "mergedTitles": [
+        "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation"
+      ]
+    },
+    {
+      "id": "2612.16444v1",
+      "title": "FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models",
+      "summary": "Robotic manipulation requires precise visual detail and broader scene context, yet their relevance shifts across camera views as a task unfolds. Vision-language-action (VLA) models typically pass dense visual tokens from every view to the policy backbone at each planning step, incurring computation for both task-relevant evidence and red…",
+      "summaryRaw": "Robotic manipulation requires precise visual detail and broader scene context, yet their relevance shifts across camera views as a task unfolds. Vision-language-action (VLA) models typically pass dense visual tokens from every view to the policy backbone at each planning step, incurring computation for both task-relevant evidence and redundant regions. We present FocalRoute, a task-conditioned visual routing framework that balances explicit detail with compressed context. A Visual Token Selector branch jointly selects task-relevant visual tokens across views, while a Visual Token Aggregator branch combines all valid visual tokens into a small set of aggregated tokens, retaining a path to information beyond the selected regions. At each planning step, FocalRoute reallocates a fixed visual budget across views based on the current observation and instruction. Offline semantic annotations calibrate the selection budget and supervise the Selector, while the Aggregator learns from action prediction. With 64 and 128 visual tokens, FocalRoute-equipped $π_{0.5}$ achieves 95.60% and 97.05% success on LIBERO, respectively. On an NVIDIA RTX 4090, their measured end-to-end inference latencies are 15.57 and 16.76 ms, compared with 27.39 ms for the uncompressed 512-visual-token policy, yielding $1.76\\times$ and $1.63\\times$ speedups, respectively.",
+      "link": "https://arxiv.org/abs/2612.16444v1",
+      "pdfLink": "https://arxiv.org/pdf/2612.16444v1",
+      "published": "2026-12-10T09:42:20Z",
+      "updated": "2026-12-10T09:42:20Z",
+      "authors": [
+        "Shenli Zheng",
+        "Yu Zhong",
+        "Jiacheng Yang",
+        "Rongyu Zhang",
+        "Zhou Fang",
+        "Enyu Li",
+        "Peiwen Lin",
+        "Chuang Wang"
       ],
       "categories": [
         "cs.CV",
         "cs.RO"
       ],
-      "score": 56,
-      "importanceLevel": "A",
-      "lane": "WAM",
+      "score": 84,
+      "importanceLevel": "S",
+      "lane": "VLA",
       "dimensionScores": {
-        "relevance": 37,
-        "novelty": 10,
-        "impact": 14,
-        "practicality": 4,
-        "coreAlignment": 25
+        "relevance": 78,
+        "novelty": 6,
+        "impact": 9,
+        "practicality": 0,
+        "coreAlignment": 37
       },
-      "oneSentenceSummary": "该论文是偏WAM的重点候选，值得优先阅读。",
-      "summaryCn": "论文核心内容是：World Action Models (WAMs) build on strong video generators or image editing backbones to condition an action policy network, in a…",
-      "whyImportant": "命中WAM、机器人主题，分类覆盖cs.CV / cs.RO，并体现较强的新颖性与影响潜力。",
+      "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+      "summaryCn": "论文核心内容是：Robotic manipulation requires precise visual detail and broader scene context, yet their relevance shifts across camera views as a…",
+      "whyImportant": "命中VLA、机器人主题，分类覆盖cs.CV / cs.RO，并体现较强的新颖性与影响潜力。",
       "reasonTags": [
+        "VLA",
+        "机器人"
+      ],
+      "innovationPoints": [
+        "提出具有跟踪价值的方法设计"
+      ],
+      "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+      "duplicateRisk": "low",
+      "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+      "retrievalGroups": [
+        "vla_core"
+      ],
+      "mergedCount": 1,
+      "mergedTitles": [
+        "FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models"
+      ]
+    },
+    {
+      "id": "2612.17132v1",
+      "title": "Real-Time VLAs with World Model Foresight",
+      "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment.",
+      "summaryRaw": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
+      "link": "https://arxiv.org/abs/2612.17132v1",
+      "pdfLink": "https://arxiv.org/pdf/2612.17132v1",
+      "published": "2026-12-10T17:13:33Z",
+      "updated": "2026-12-10T17:13:33Z",
+      "authors": [
+        "Kangye Ji",
+        "Lei Bai",
+        "Huanan Liu",
+        "Ye Li",
+        "Hanyun Cui",
+        "Liuyang Song",
+        "Chenglei Wu",
+        "Hongbo Zhang"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "score": 78,
+      "importanceLevel": "S",
+      "lane": "VLA",
+      "dimensionScores": {
+        "relevance": 65,
+        "novelty": 7,
+        "impact": 18,
+        "practicality": 0,
+        "coreAlignment": 40
+      },
+      "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+      "summaryCn": "论文核心内容是：The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control.",
+      "whyImportant": "命中VLA、WAM、机器人、真实实验主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+      "reasonTags": [
+        "VLA",
         "WAM",
+        "机器人",
+        "真实实验"
+      ],
+      "innovationPoints": [
+        "提供真实场景实验验证"
+      ],
+      "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+      "duplicateRisk": "low",
+      "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+      "retrievalGroups": [
+        "vla_core"
+      ],
+      "mergedCount": 1,
+      "mergedTitles": [
+        "Real-Time VLAs with World Model Foresight"
+      ]
+    },
+    {
+      "id": "2612.16706v1",
+      "title": "Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning",
+      "summary": "Vision-language-action (VLA) policies must keep acquiring skills after deployment, but fine-tuning them on a new task can erase the skills they already have. We present, to the best of our knowledge, the first study of weight-space programming (WSP) for continual learning of VLA manipulation policies, in which a language-model agent read…",
+      "summaryRaw": "Vision-language-action (VLA) policies must keep acquiring skills after deployment, but fine-tuning them on a new task can erase the skills they already have. We present, to the best of our knowledge, the first study of weight-space programming (WSP) for continual learning of VLA manipulation policies, in which a language-model agent reads and edits network weights directly. In our learn-then-edit method, ALTER (Agent-Led Tuning-free Editing for Robots), gradient-based LoRA fine-tuning learns the new task; an LLM agent, GPT-6 Astra, then writes a short, gradient-free program that keeps the low-rank update active on new-task inputs and suppresses it on old-task inputs, using seven tools and a fixed budget of closed-loop practice rollouts. On $π_{0.5}$ with LIBERO-PRO tasks that swap the objects of a known instruction, LoRA raises new-task success from 20.0% to 73.7% but lowers old-task success from 97.5% to 26.0%. In four independent agent sessions of under one hour each, editing cuts this forgetting by 88-94%. Fixed editing programs retain 30-58 points more old-task success than EWC-, O-LoRA- and InfLoRA-style training at comparable new-task success, and the effect holds across tasks, seeds and a two-task sequence.",
+      "link": "https://arxiv.org/abs/2612.16706v1",
+      "pdfLink": "https://arxiv.org/pdf/2612.16706v1",
+      "published": "2026-12-10T13:03:37Z",
+      "updated": "2026-12-10T13:03:37Z",
+      "authors": [
+        "Zirui Li",
+        "Zhiqi Mao",
+        "Dongming Wu",
+        "Qihang Huang",
+        "Yangang Ren",
+        "Boyu Ma",
+        "Ziwei Liu",
+        "Chen Lv"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "score": 77,
+      "importanceLevel": "S",
+      "lane": "VLA",
+      "dimensionScores": {
+        "relevance": 62,
+        "novelty": 10,
+        "impact": 6,
+        "practicality": 5,
+        "coreAlignment": 34
+      },
+      "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+      "summaryCn": "论文核心内容是：Vision-language-action (VLA) policies must keep acquiring skills after deployment, but fine-tuning them on a new task can erase the…",
+      "whyImportant": "命中VLA、机器人主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+      "reasonTags": [
+        "VLA",
         "机器人"
       ],
       "innovationPoints": [
@@ -1115,1125 +681,354 @@ window.PAPERS_SITE_DATA = {
       ],
       "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
       "duplicateRisk": "low",
-      "dedupeNote": "该论文在WAM方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+      "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
       "retrievalGroups": [
-        "robotics",
-        "wam_core"
+        "vla_core"
       ],
       "mergedCount": 1,
       "mergedTitles": [
-        "DAGR-WAM: Delayed Action-Gradient Release for World Action Models"
+        "Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning"
+      ]
+    },
+    {
+      "id": "2612.17206v1",
+      "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+      "summary": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-…",
+      "summaryRaw": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-conditioned control. We present WarpGeo-VLA, which combines VLA instruction understanding with geometric prediction and action refinement. To support future prediction under large UAV viewpoint changes, we use current depth and a VLA motion proposal to warp the observed RGB image into a candidate future view. A shared geometric backbone estimates current depth and processes the warped view together with instruction-conditioned action tokens transferred from the VLA. The future stream jointly predicts depth and updates these tokens to generate a refined action chunk. Joint action and depth supervision connects instruction-conditioned control with future geometric reasoning. On UAV-Flow-Sim, WarpGeo-VLA achieves 83.88% overall SR and 82.34% mean SR, outperforming the previous state-of-the-art method WorldVLN by 5.86 and 8.96 percentage points, respectively. On IndoorUAV-VLA, it achieves 61.13% SR and 21.28% NDTW, improving over WorldVLN by 19.37 and 7.80 points, respectively. Ablations and qualitative analyses support the benefits of geometric prediction and action refinement, while training curves show faster convergence.",
+      "link": "https://arxiv.org/abs/2612.17206v1",
+      "pdfLink": "https://arxiv.org/pdf/2612.17206v1",
+      "published": "2026-12-10T17:59:09Z",
+      "updated": "2026-12-10T17:59:09Z",
+      "authors": [
+        "Le Liu",
+        "Yuhang Yang",
+        "Xuan Gao",
+        "Zefan Tian",
+        "Yiheng Zhang",
+        "Yuteng Ye",
+        "Xueqiang Lv",
+        "Di Xu"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "score": 74,
+      "importanceLevel": "A",
+      "lane": "Both",
+      "dimensionScores": {
+        "relevance": 51,
+        "novelty": 12,
+        "impact": 14,
+        "practicality": 3,
+        "coreAlignment": 31
+      },
+      "oneSentenceSummary": "该论文是偏VLA/WAM的重点候选，值得优先阅读。",
+      "summaryCn": "论文核心内容是：Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences.",
+      "whyImportant": "命中VLA、WAM、机器人、通用框架主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+      "reasonTags": [
+        "VLA",
+        "WAM",
+        "机器人",
+        "通用框架"
+      ],
+      "innovationPoints": [
+        "提出具有跟踪价值的方法设计"
+      ],
+      "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+      "duplicateRisk": "low",
+      "dedupeNote": "该论文在Both方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+      "retrievalGroups": [
+        "vla_core"
+      ],
+      "mergedCount": 1,
+      "mergedTitles": [
+        "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation"
+      ]
+    },
+    {
+      "id": "2612.17172v1",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation.",
+      "summaryRaw": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
+      "link": "https://arxiv.org/abs/2612.17172v1",
+      "pdfLink": "https://arxiv.org/pdf/2612.17172v1",
+      "published": "2026-12-10T17:37:58Z",
+      "updated": "2026-12-10T17:37:58Z",
+      "authors": [
+        "Ruiyang Si",
+        "Guodong Lv",
+        "Jiayu Huang",
+        "Haoqing Wang",
+        "Xiaoyi Zhang",
+        "Kewei Zhang",
+        "Feixiang Ruan",
+        "Yintianrun Zhang"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "score": 70,
+      "importanceLevel": "A",
+      "lane": "Both",
+      "dimensionScores": {
+        "relevance": 43,
+        "novelty": 16,
+        "impact": 14,
+        "practicality": 3,
+        "coreAlignment": 26
+      },
+      "oneSentenceSummary": "该论文是偏VLA/WAM的重点候选，值得优先阅读。",
+      "summaryCn": "论文核心内容是：Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization.",
+      "whyImportant": "命中VLA、WAM、机器人、新基准主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+      "reasonTags": [
+        "VLA",
+        "WAM",
+        "机器人",
+        "新基准"
+      ],
+      "innovationPoints": [
+        "包含新基准或新数据评测"
+      ],
+      "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+      "duplicateRisk": "low",
+      "dedupeNote": "该论文在Both方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+      "retrievalGroups": [
+        "vla_core"
+      ],
+      "mergedCount": 1,
+      "mergedTitles": [
+        "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent"
+      ]
+    },
+    {
+      "id": "2612.16633v1",
+      "title": "PhAIL: Real-Robot Policy Benchmarking from First Principles",
+      "summary": "Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical trilemma: fixed task suites require re-running every prior model when tasks are added, pairwise arenas discard tied runs and output shifting Elo scores instead of task completion rates, and raw averages confoun…",
+      "summaryRaw": "Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical trilemma: fixed task suites require re-running every prior model when tasks are added, pairwise arenas discard tied runs and output shifting Elo scores instead of task completion rates, and raw averages confound policy skill with lucky task or session draws. We address this from first principles with a closed-loop real-robot benchmarking framework, deployed as PhAIL (https://phail.ai). By running multi-policy batches on shared tabletop setups, an $L_2$-regularized additive log-odds model separates policy capability from task complexity and session variation, producing calibrated completion rates and 95% confidence intervals across sparse, unequal runs -- even when policies specialize across skills. Using those uncertainty estimates, an active scheduler selects which task and policy subset to run next by maximizing expected information gained per minute of lab time, automatically pairing new models and unseen tasks with fast calibrated reference policies (anchors). Validated on a 10,000-run simulation bank and deployed across 3,800 physical trials on 289 DROID tasks, PhAIL places eight robot policies, four zero-shot large language models, and human teleoperation (95.6%) on one completion scale. Video- and world-action models (61-68%) outperform standard vision-language-action policies (37-52%) across every skill family, and zero-shot OpenAI GPT-6.2 Astra leads autonomous models at 81.1%, yet every autonomous paradigm stays at or below 37% on multi-step tasks. Meanwhile, public simulator leaderboards correlate weakly with physical rankings (Kendall $τ= 0.42$-$0.50$), underscoring why continuous real-robot evaluation is essential.",
+      "link": "https://arxiv.org/abs/2612.16633v1",
+      "pdfLink": "https://arxiv.org/pdf/2612.16633v1",
+      "published": "2026-12-10T12:16:22Z",
+      "updated": "2026-12-10T12:16:22Z",
+      "authors": [
+        "Sergey Arkhangelskiy",
+        "Dmitry Matov",
+        "Vladimir Yakunin",
+        "Alexander Sobol"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "score": 64,
+      "importanceLevel": "A",
+      "lane": "VLA",
+      "dimensionScores": {
+        "relevance": 48,
+        "novelty": 11,
+        "impact": 16,
+        "practicality": 0,
+        "coreAlignment": 31
+      },
+      "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+      "summaryCn": "论文核心内容是：Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical tr…",
+      "whyImportant": "命中VLA、机器人、新基准主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+      "reasonTags": [
+        "VLA",
+        "机器人",
+        "新基准"
+      ],
+      "innovationPoints": [
+        "包含新基准或新数据评测"
+      ],
+      "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+      "duplicateRisk": "low",
+      "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+      "retrievalGroups": [
+        "vla_core"
+      ],
+      "mergedCount": 1,
+      "mergedTitles": [
+        "PhAIL: Real-Robot Policy Benchmarking from First Principles"
+      ]
+    },
+    {
+      "id": "2612.17072v1",
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights.",
+      "summaryRaw": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost ($0.88 vs. $192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
+      "link": "https://arxiv.org/abs/2612.17072v1",
+      "pdfLink": "https://arxiv.org/pdf/2612.17072v1",
+      "published": "2026-12-10T16:48:52Z",
+      "updated": "2026-12-10T16:48:52Z",
+      "authors": [
+        "Peiyan Li",
+        "Tianyi Xia",
+        "Yunfan Lou",
+        "Yutao Wang",
+        "Xiyu Zhu",
+        "Tianle Jin",
+        "Chengdong Xu",
+        "Zihan Wang"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "score": 60,
+      "importanceLevel": "A",
+      "lane": "Both",
+      "dimensionScores": {
+        "relevance": 39,
+        "novelty": 7,
+        "impact": 13,
+        "practicality": 7,
+        "coreAlignment": 26
+      },
+      "oneSentenceSummary": "该论文是偏VLA/WAM的重点候选，值得优先阅读。",
+      "summaryCn": "论文核心内容是：Robot developers accumulate valuable experience when implementing and debugging tasks.",
+      "whyImportant": "命中VLA、WAM、机器人、真实实验主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+      "reasonTags": [
+        "VLA",
+        "WAM",
+        "机器人",
+        "真实实验"
+      ],
+      "innovationPoints": [
+        "提供真实场景实验验证"
+      ],
+      "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+      "duplicateRisk": "low",
+      "dedupeNote": "该论文在Both方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+      "retrievalGroups": [
+        "vla_core"
+      ],
+      "mergedCount": 1,
+      "mergedTitles": [
+        "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills"
+      ]
+    },
+    {
+      "id": "2612.16070v1",
+      "title": "FedVLA: Resource-Aware Sparse Attention for VLA Inference over Distributed Networks",
+      "summary": "The development of embodied intelligence is pushing vision-language-action (VLA) models from single-device execution toward distributed collaborative inference, where clients with heterogeneous local observations jointly support action decisions. Exchanging intermediate key-value (KV) representations provides a practical way to incorpora…",
+      "summaryRaw": "The development of embodied intelligence is pushing vision-language-action (VLA) models from single-device execution toward distributed collaborative inference, where clients with heterogeneous local observations jointly support action decisions. Exchanging intermediate key-value (KV) representations provides a practical way to incorporate cross-client context during local attention without directly centralizing raw observations. However, full cross-client KV representation exchange is inefficient because useful cross-client context is receiver-dependent and action-relevant, while clients are constrained by heterogeneous communication, computation, and memory resources. To address these challenges, this paper proposes FedVLA, a resource-aware sparse attention method for VLA inference over distributed networks. We first introduce the sparse cross-client KV representation exchange process for distributed VLA inference. Based on this process, we model the communication, computation, and memory costs, and formulate a constrained sparse KV selection problem. Then, we develop error-guided sparse attention approximation and receiver-specific KV relevance modeling to identify receiver-relevant cross-client KV representations. Furthermore, we construct a redundancy-aware submodular utility and develop a heterogeneity-aware sparse KV projection algorithm to obtain resource-feasible KV exchange decisions. Finally, experiments with OpenVLA on LIBERO demonstrate that FedVLA improves attention output fidelity and resource efficiency, reduces latency, and preserves task success rate.",
+      "link": "https://arxiv.org/abs/2612.16070v1",
+      "pdfLink": "https://arxiv.org/pdf/2612.16070v1",
+      "published": "2026-12-10T03:58:08Z",
+      "updated": "2026-12-10T03:58:08Z",
+      "authors": [
+        "Gaochang Xie",
+        "Xiumei Deng",
+        "Renchao Xie",
+        "Zehui Xiong",
+        "Tao Huang"
+      ],
+      "categories": [],
+      "score": 57,
+      "importanceLevel": "A",
+      "lane": "VLA",
+      "dimensionScores": {
+        "relevance": 47,
+        "novelty": 6,
+        "impact": 0,
+        "practicality": 4,
+        "coreAlignment": 27
+      },
+      "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+      "summaryCn": "论文核心内容是：The development of embodied intelligence is pushing vision-language-action (VLA) models from single-device execution toward distrib…",
+      "whyImportant": "命中VLA、机器人主题，分类覆盖，并体现较强的新颖性与影响潜力。",
+      "reasonTags": [
+        "VLA",
+        "机器人"
+      ],
+      "innovationPoints": [
+        "提出具有跟踪价值的方法设计"
+      ],
+      "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+      "duplicateRisk": "low",
+      "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+      "retrievalGroups": [
+        "vla_core"
+      ],
+      "mergedCount": 1,
+      "mergedTitles": [
+        "FedVLA: Resource-Aware Sparse Attention for VLA Inference over Distributed Networks"
       ]
     }
   ],
   "paperSets": {
     "overall": [
       {
-        "id": "2612.14847v1",
-        "title": "FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models",
-        "summary": "Vision-Language-Action (VLA) models are commonly built on pretrained vision-language models (VLMs). However, the impact of robotics-specific adaptation on demographic fairness remains poorly understood.",
-        "summaryRaw": "Vision-Language-Action (VLA) models are commonly built on pretrained vision-language models (VLMs). However, the impact of robotics-specific adaptation on demographic fairness remains poorly understood. As robots move toward general-purpose operation in the real world, their alignment must be assessed not only through what they say, but also through what they do. Evaluating a VLM backbone through textual responses alone is insufficient to characterize the behavior of a VLA model, whose robotics-specific adaptation modules and action-generation components determine its interactions with the physical world. Thus, we introduce FairACT, a benchmarking protocol for evaluating demographic fairness directly in VLA-generated actions. Using our framework, we probe gender and ethnic associations through 200 attribute questions spanning 7 thematic categories. We evaluate VLMs on simulator environment frames by predicting an answer from the observation, while VLAs are additionally executed in the environment, with their resulting actions interpreted as the model's answer. Using FairACT, we identify large demographic disparities in both state-of-the-art VLA actions and their corresponding VLM backbones. Overall, this work establishes a practical protocol for studying embodied alignment and supports the development of fairer general-purpose robots for real-world deployment. All code and data are made publicly available at https://github.com/emb-ai/FairACT.",
-        "link": "https://arxiv.org/abs/2612.14847v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.14847v1",
-        "published": "2026-12-09T11:58:50Z",
-        "updated": "2026-12-09T11:58:50Z",
+        "id": "2612.16143v1",
+        "title": "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures",
+        "summary": "Vision-Language-Action (VLA) models may enable general-purpose robotic manipulation, yet current state of the arts are often trapped in loops of ineffective actions, repeating similar actions from nearly unchanged observations until the execution budget runs out, leading to task failure. Existing approaches to detect or recover from fail…",
+        "summaryRaw": "Vision-Language-Action (VLA) models may enable general-purpose robotic manipulation, yet current state of the arts are often trapped in loops of ineffective actions, repeating similar actions from nearly unchanged observations until the execution budget runs out, leading to task failure. Existing approaches to detect or recover from failures typically rely on auxiliary models, labeled failure data, or repeated policy forward passes, limiting their practicality at deployment. In such loops, we instead look inside the policy and observe that its visual state and action-related visual attention jointly change little across decisions, a phenomenon we coin Visual State-Attention Stagnation (VSAS). Building on this, we propose a training-free failure detector that accumulates a per-decision VSAS score over time and raises a failure alarm when VSAS persists. To break these loops, we further propose AVS (Amplified Visual State), a training-free method that amplifies the small differences in the visual state, gated by the stagnation score, aiming to make the outcome of the policy's attempts stand out and shift its attention and, with it, its action. Experiments with four VLA policies show that our detector outperforms existing failure detectors, including training-based ones, and that AVS improves task success in in-distribution and out-of-distribution settings and on a real robot, rivaling training-based mitigation methods, both with a single forward pass per decision.",
+        "link": "https://arxiv.org/abs/2612.16143v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.16143v1",
+        "published": "2026-12-10T05:19:56Z",
+        "updated": "2026-12-10T05:19:56Z",
         "authors": [
-          "Andrey Moskalenko",
-          "Nazarii Karpov",
-          "Roman Tarasov",
-          "Nikita Kachaev",
-          "Albina Burlova",
-          "Egor Cherepanov",
-          "Aleksandr I. Panov",
-          "Elena Tutubalina"
+          "Hyeonbeom Choi",
+          "Daechul Ahn",
+          "Taewook Kang",
+          "Jonghyun Choi"
         ],
         "categories": [
+          "cs.RO",
           "cs.CV",
-          "cs.RO"
+          "cs.LG"
         ],
         "score": 100,
         "importanceLevel": "S",
         "lane": "VLA",
         "dimensionScores": {
-          "relevance": 83,
-          "novelty": 11,
-          "impact": 28,
-          "practicality": 8,
-          "coreAlignment": 37
-        },
-        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models are commonly built on pretrained vision-language models (VLMs).",
-        "whyImportant": "命中VLA、机器人、新基准、通用框架主题，分类覆盖cs.CV / cs.RO，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "VLA",
-          "机器人",
-          "新基准",
-          "通用框架"
-        ],
-        "innovationPoints": [
-          "包含新基准或新数据评测",
-          "提供真实场景实验验证"
-        ],
-        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "robotics"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models"
-        ]
-      },
-      {
-        "id": "2612.15277v1",
-        "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
-        "summary": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise.",
-        "summaryRaw": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise. World-action models (WAMs) and vision-language-action models (VLAs) execute manipulation efficiently through learned action priors, yet struggle to generalize to novel tasks. We introduce Steer-S1, a steerable WAM that combines these strengths by using an external VLM to specify what to do, which object to interact with, and how to move. Steer-S1 translates this guidance into precise actions while retaining the efficiency of learned action priors. We enable this capability through Steerability Pretraining on our 6,500-hour SteerData corpus, which aligns heterogeneous robot demonstrations with subtask instructions, target boxes, and 2D end-effector trajectories. We further propose Guidance Progress Modeling (GPM), which jointly predicts actions and future visual states to capture scene dynamics and progress toward the guided objective. As pretraining data scales, downstream success rises by 55 percentage points with our approach versus 11 points with standard WAM pretraining. In simulation, Steer-S1 achieves 80.1% overall success on RoboTwin 2.0 (+13.8 points in randomized scenes via VLM guidance) and leads on RoboDojo while using over 96% fewer VLM tokens and up to $22\\times$ less wall-clock time per episode than direct VLM control. In real-world experiments, it performs fine manipulation independently and achieves over 85% success on complex reasoning and in-context learning tasks with VLM guidance.",
-        "link": "https://arxiv.org/abs/2612.15277v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.15277v1",
-        "published": "2026-12-09T16:40:52Z",
-        "updated": "2026-12-09T16:40:52Z",
-        "authors": [
-          "Hanyang Yu",
-          "Haitao Lin",
-          "Qijin She",
-          "Wun Lam Yeung",
-          "Yu Liu",
-          "Yutong Wang",
-          "Jingbo Zhang",
-          "Zeyu Huang"
-        ],
-        "categories": [
-          "cs.CV",
-          "cs.RO"
-        ],
-        "score": 96,
-        "importanceLevel": "S",
-        "lane": "VLA",
-        "dimensionScores": {
-          "relevance": 74,
-          "novelty": 12,
-          "impact": 15,
-          "practicality": 4,
-          "coreAlignment": 37
-        },
-        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Robotic manipulation requires both task-level reasoning and precise, efficient action execution.",
-        "whyImportant": "命中VLA、机器人、真实实验主题，分类覆盖cs.CV / cs.RO，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "VLA",
-          "机器人",
-          "真实实验"
-        ],
-        "innovationPoints": [
-          "涉及新的训练或预训练范式",
-          "提供真实场景实验验证"
-        ],
-        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "robotics",
-          "wam_core"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "Steer-S1: Scaling World-Action Models via Steerability Pretraining"
-        ]
-      },
-      {
-        "id": "2612.15199v1",
-        "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
-        "summary": "Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each setup. The same numerical command can produce different visual consequences across embodiments, camera configurations, and control conventions, complicating both learning from heterogeneous robot data and adaptation to u…",
-        "summaryRaw": "Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each setup. The same numerical command can produce different visual consequences across embodiments, camera configurations, and control conventions, complicating both learning from heterogeneous robot data and adaptation to unfamiliar setups. We introduce DejaWorld, a framework for training and adapting action-conditioned video world models through in-context dynamics grounding. During training, DejaWorld learns to select relevant video-action examples from each query's setup and use them as context for prediction, enabling a shared model to learn across heterogeneous robot data. At inference time, the same mechanism enables in-context adaptation to unseen setups without parameter updates or dedicated calibration. Experiments show that prediction quality improves as experience accumulates during deployment. Policy experiments further show that DejaWorld improves task success by enabling a GPT-based vision-language policy to preview the visual consequences of candidate actions before deciding which to execute. DejaWorld thus extends world-model scaling beyond training, turning accumulated experience into more accurate predictions and better robot decisions.",
-        "link": "https://arxiv.org/abs/2612.15199v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.15199v1",
-        "published": "2026-12-09T15:55:27Z",
-        "updated": "2026-12-09T15:55:27Z",
-        "authors": [
-          "Zheng Cao",
-          "Yuncong Yang",
-          "Jiaben Chen",
-          "Kushaan Naskar",
-          "Haoyu Zhen",
-          "Chuang Gan"
-        ],
-        "categories": [
-          "cs.CV",
-          "cs.RO"
-        ],
-        "score": 88,
-        "importanceLevel": "S",
-        "lane": "WAM",
-        "dimensionScores": {
-          "relevance": 76,
-          "novelty": 7,
-          "impact": 9,
-          "practicality": 5,
-          "coreAlignment": 44
-        },
-        "oneSentenceSummary": "该论文是偏WAM的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each setup.",
-        "whyImportant": "命中WAM、机器人主题，分类覆盖cs.CV / cs.RO，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "WAM",
-          "机器人"
-        ],
-        "innovationPoints": [
-          "提出具有跟踪价值的方法设计"
-        ],
-        "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在WAM方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "robotics",
-          "wam_core"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding"
-        ]
-      },
-      {
-        "id": "2612.15210v1",
-        "title": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs",
-        "summary": "Vision-Language-Action (VLA) models bring the world knowledge of vision-language models (VLMs) to end-to-end autonomous driving, but they are pre-trained on 2D image-text alignment and encode little metric 3D structure. Existing methods provide geometry to the VLM either at the input level, as LiDAR or estimated depth, or at the feature…",
-        "summaryRaw": "Vision-Language-Action (VLA) models bring the world knowledge of vision-language models (VLMs) to end-to-end autonomous driving, but they are pre-trained on 2D image-text alignment and encode little metric 3D structure. Existing methods provide geometry to the VLM either at the input level, as LiDAR or estimated depth, or at the feature level, as the features of a frozen 3D foundation model. However, they share two drawbacks: the VLM receives geometry instead of learning it, and the external geometry source remains in the inference loop. GeoAuto instead supervises geometry at the output level: the VLM predicts a metric point map from its own visual tokens, and an occupancy expert predicts class-agnostic occupancy and its scene flow. The targets are built offline from LiDAR and 3D boxes, and all geometry heads are removed after training, so GeoAuto remains a camera-only VLA with the inputs and latency of its base model. In our ablation studies, output-level supervision improves planning at no inference cost, whereas input- and feature-level injection fail to improve planning despite adding 37-62% latency and nearly doubling memory usage. Moreover, output-level supervision is effective only when the target is class-agnostic and its gradients reach a fully trained vision encoder. GeoAuto achieves the best planning results among compared methods on nuScenes without ego status, the highest driving score on Bench2Drive, and the highest PDMS on NAVSIM.",
-        "link": "https://arxiv.org/abs/2612.15210v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.15210v1",
-        "published": "2026-12-09T16:01:04Z",
-        "updated": "2026-12-09T16:01:04Z",
-        "authors": [
-          "Feng Qiao",
-          "Wei Liu",
-          "Mingdian Liu",
-          "Chongruo Wu",
-          "Chenxi Lin",
-          "Qirui Wu",
-          "Jinyun Zhou",
-          "Yikai Wang"
-        ],
-        "categories": [
-          "cs.AI",
-          "cs.CV",
-          "cs.RO"
-        ],
-        "score": 86,
-        "importanceLevel": "S",
-        "lane": "VLA",
-        "dimensionScores": {
-          "relevance": 68,
-          "novelty": 12,
-          "impact": 15,
-          "practicality": 3,
-          "coreAlignment": 40
-        },
-        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models bring the world knowledge of vision-language models (VLMs) to end-to-end autonomous driving, bu…",
-        "whyImportant": "命中VLA、自动驾驶、通用框架主题，分类覆盖cs.AI / cs.CV，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "VLA",
-          "自动驾驶",
-          "通用框架"
-        ],
-        "innovationPoints": [
-          "提出具有跟踪价值的方法设计"
-        ],
-        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "category",
-          "general",
-          "robotics"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "GeoAuto: Output-Level Geometry Supervision for Driving VLAs"
-        ]
-      },
-      {
-        "id": "2612.15177v1",
-        "title": "Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data",
-        "summary": "World action models jointly learn visual dynamics and robot actions, providing a foundation for robotic manipulation. As human and robot datasets expand, incorporating new interaction experience requires addressing differences in data quality and supervision.",
-        "summaryRaw": "World action models jointly learn visual dynamics and robot actions, providing a foundation for robotic manipulation. As human and robot datasets expand, incorporating new interaction experience requires addressing differences in data quality and supervision. We present Atom-0.5, a world action model developed through two stages of continual pretraining on human and robot data. Our Atom-Cur pipeline screens visual quality, motion consistency across modalities, and videoand instruction alignment. The two stages use approximately 6,100 hours of data in total from 14 datasets spanning human egocentric videos, real robot data, and simulation data, with historical data accounting for 15% of the duration in each stage. Video and action experts interact through joint attention and learn visual dynamics and continuous control using flow matching. For tasks where current observations do not reveal completed interactions, we introduce a Memory Module that stores subtask descriptions paired with key observations, allowing the planner to predict the current subtask using interaction history. An auxiliary Progress Head estimates normalized demonstration progress and provides progress supervision to the history representation shared with the actionbranch. Temporal rewind augmentation assigns decreasing progress targets to reversed segments to reduce reliance on sequence position for progress prediction.Evaluations on four simulation benchmarks and real robotic platforms demonstrate strong performance across diverse manipulation tasks.",
-        "link": "https://arxiv.org/abs/2612.15177v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.15177v1",
-        "published": "2026-12-09T15:44:33Z",
-        "updated": "2026-12-09T15:44:33Z",
-        "authors": [
-          "Xiaoquan Sun",
-          "Dongchen Zheng",
-          "Junyang Zheng",
-          "Xinyu Tong",
-          "Can Chen",
-          "Jiayu Chen"
-        ],
-        "categories": [
-          "cs.RO"
-        ],
-        "score": 96,
-        "importanceLevel": "S",
-        "lane": "WAM",
-        "dimensionScores": {
-          "relevance": 55,
-          "novelty": 27,
-          "impact": 13,
-          "practicality": 7,
-          "coreAlignment": 26
-        },
-        "oneSentenceSummary": "该论文是偏WAM的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：World action models jointly learn visual dynamics and robot actions, providing a foundation for robotic manipulation.",
-        "whyImportant": "命中WAM、机器人、新基准、通用框架主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "WAM",
-          "机器人",
-          "新基准",
-          "通用框架"
-        ],
-        "innovationPoints": [
-          "包含新基准或新数据评测",
-          "涉及新的训练或预训练范式",
-          "提供真实场景实验验证"
-        ],
-        "noveltyVerdict": "创新信号强，像是带新范式或新基准的工作。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在WAM方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "robotics",
-          "wam_core"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data"
-        ]
-      },
-      {
-        "id": "2612.14682v1",
-        "title": "Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners",
-        "summary": "Vision-language-action (VLA) policies must keep learning after deployment, yet continual fine-tuning erases skills in ways that training signals do not reveal: the loss falls while the robot reaches for the wrong object. Coding agents that rewrite training loops promise to automate continual learning, but what should such an agent look a…",
-        "summaryRaw": "Vision-language-action (VLA) policies must keep learning after deployment, yet continual fine-tuning erases skills in ways that training signals do not reveal: the loss falls while the robot reaches for the wrong object. Coding agents that rewrite training loops promise to automate continual learning, but what should such an agent look at to decide what a robot must not forget? We formalize agentic embodied continual learning as a sequential decision problem and argue that its success hinges on the agent's observation interface. We present PACE (Prior-guided Agentic Continual Embodied learning), which hands a coding agent three embodied priors as executable tools: the phase structure of manipulation, an ordered chain of counterfactual probes, and paired verification. On a $π_{0.5}$ policy learning four LIBERO-Spatial tasks, an agent limited to training telemetry selects adapter channels no better than random ones, and its weight patches lower the loss without completing a single new-task episode. PACE's probes instead reveal that each old task is forgotten at its own phase and that apparent instruction following can be a spatial habit. A replay rule derived from this diagnosis learns the new task while keeping 53 of 68 old-task episodes that naive fine-tuning forgets.",
-        "link": "https://arxiv.org/abs/2612.14682v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.14682v1",
-        "published": "2026-12-09T09:55:32Z",
-        "updated": "2026-12-09T09:55:32Z",
-        "authors": [
-          "Zirui Li",
-          "Zhiqi Mao",
-          "Kuiyu Chen",
-          "Zhi Hou",
-          "Yangang Ren",
-          "Dongming Wu",
-          "Qihang Huang",
-          "Ziwei Liu"
-        ],
-        "categories": [
-          "cs.RO"
-        ],
-        "score": 88,
-        "importanceLevel": "S",
-        "lane": "VLA",
-        "dimensionScores": {
-          "relevance": 73,
-          "novelty": 10,
-          "impact": 6,
-          "practicality": 5,
-          "coreAlignment": 34
-        },
-        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Vision-language-action (VLA) policies must keep learning after deployment, yet continual fine-tuning erases skills in ways that tra…",
-        "whyImportant": "命中VLA、机器人主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "VLA",
-          "机器人"
-        ],
-        "innovationPoints": [
-          "提出具有跟踪价值的方法设计"
-        ],
-        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "robotics"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners"
-        ]
-      },
-      {
-        "id": "2612.14717v1",
-        "title": "FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation",
-        "summary": "Vision-Language-Action (VLA) models built on 10-30 Hz RGB cameras suffer severe motion blur, sensing-and-inference lag, and low-light signal-to-noise ratio (SNR) collapse during dynamic robotic manipulation. Conversely, synchronous event-frame VLA adapters lack physical reliability gating, causing dark-scene RGB noise contamination and g…",
-        "summaryRaw": "Vision-Language-Action (VLA) models built on 10-30 Hz RGB cameras suffer severe motion blur, sensing-and-inference lag, and low-light signal-to-noise ratio (SNR) collapse during dynamic robotic manipulation. Conversely, synchronous event-frame VLA adapters lack physical reliability gating, causing dark-scene RGB noise contamination and global flicker flooding under illumination shocks. We present FlashVLA, an asynchronous Event-VLA that anchors a pretrained Vision-Language backbone onto a 50 Hz 5-bin event voxel stream via Event-Anchored Residual Fusion. We derive a scene-threshold-free, linear-radiance Wiener reliability estimator that self-calibrates a spatial-global RGB gate $g_{\\mathrm{rgb}} \\in [0,1]$ without privileged labels or scene-dependent thresholds, eliminate proprioceptive causal confusion in flow-matching action experts, enable 10 Hz-VLM / 50 Hz-Event asynchronous control, and introduce 3-line Action-Chunk Glide common-mode rejection (TG-CMR) against lighting strobes. Across four 500 Hz-subframe manipulation benchmarks, FlashVLA achieves 92.4 +/- 7.3% 3-seed grasp success on high-speed/dark interception (77.8 +/- 7.7% at 0.70 m/s vs. 4.4 +/- 3.8% for PUMA), 93.3% catching (100.0% semantic accuracy) on identical moving objects, 92.0% zero-shot 6.25 Hz strobe catching (100.0% dark-to-flash), and 66.7 +/- 9.9% on 3D gravity-accelerated ramps (6.4x PUMA).",
-        "link": "https://arxiv.org/abs/2612.14717v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.14717v1",
-        "published": "2026-12-09T10:16:18Z",
-        "updated": "2026-12-09T10:16:18Z",
-        "authors": [
-          "Zizhe Wang",
-          "Yi Huang",
-          "Jia Deng",
-          "Jianing Li"
-        ],
-        "categories": [
-          "cs.RO"
-        ],
-        "score": 87,
-        "importanceLevel": "S",
-        "lane": "VLA",
-        "dimensionScores": {
-          "relevance": 71,
-          "novelty": 11,
-          "impact": 11,
-          "practicality": 0,
-          "coreAlignment": 34
-        },
-        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models built on 10-30 Hz RGB cameras suffer severe motion blur, sensing-and-inference lag, and low-lig…",
-        "whyImportant": "命中VLA、机器人、新基准主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "VLA",
-          "机器人",
-          "新基准"
-        ],
-        "innovationPoints": [
-          "包含新基准或新数据评测"
-        ],
-        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "robotics"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation"
-        ]
-      },
-      {
-        "id": "2612.15228v1",
-        "title": "RoboExam: A Shared-Task Benchmark for Robotic Components and Systems",
-        "summary": "Robotic agents increasingly integrate vision-language reasoning, action-outcome prediction, and robot control into interactive control loops. However, vision-language models (VLMs), action-conditioned world models (ACWMs), and robot policies are typically evaluated on separate benchmarks with different tasks and conditions.",
-        "summaryRaw": "Robotic agents increasingly integrate vision-language reasoning, action-outcome prediction, and robot control into interactive control loops. However, vision-language models (VLMs), action-conditioned world models (ACWMs), and robot policies are typically evaluated on separate benchmarks with different tasks and conditions. This makes it difficult to compare their task-specific strengths and trace how component outputs inform execution. We therefore introduce RoboExam, a benchmark and evaluation toolkit with three simulation tracks for VLM agents, ACWMs, and robot policies. The tracks share manipulation tasks and evaluation conditions while retaining track-specific inputs and metrics. RoboExam comprises 24 manipulation tasks on a dual-arm platform, 2,400 training demonstrations, and 600 shared simulation evaluation cases under five conditions: in-distribution, visual, semantic, and behavioral variation, and failure recovery. A fourth track evaluates real-robot deployment. To study how forecasts are used within a system, we build a hybrid agent combining VLM reasoning, robotic skill execution, and an optional ACWM forecasting tool. Across tracks, VLM agents and robot policies excel on different tasks, and visual variation is the condition that most affects policies, ACWMs, and the hybrid agent. Decision replay shows that even with ground-truth futures, the agent rarely attains the local goal after a failed plan, even at states where an executable repair is known to exist.",
-        "link": "https://arxiv.org/abs/2612.15228v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.15228v1",
-        "published": "2026-12-09T16:17:02Z",
-        "updated": "2026-12-09T16:17:02Z",
-        "authors": [
-          "Weimin Ouyang",
-          "Jixian Wu",
-          "Ziyi Wang",
-          "Yi Zhang",
-          "Xiaobao Wei",
-          "Hao Jiang",
-          "Bohua Zhang",
-          "Yichen Guo"
-        ],
-        "categories": [
-          "cs.RO"
-        ],
-        "score": 82,
-        "importanceLevel": "S",
-        "lane": "WAM",
-        "dimensionScores": {
-          "relevance": 65,
-          "novelty": 12,
-          "impact": 6,
-          "practicality": 5,
-          "coreAlignment": 31
-        },
-        "oneSentenceSummary": "该论文是偏WAM的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Robotic agents increasingly integrate vision-language reasoning, action-outcome prediction, and robot control into interactive cont…",
-        "whyImportant": "命中WAM、机器人、新基准主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "WAM",
-          "机器人",
-          "新基准"
-        ],
-        "innovationPoints": [
-          "包含新基准或新数据评测"
-        ],
-        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在WAM方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "robotics",
-          "wam_core"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "RoboExam: A Shared-Task Benchmark for Robotic Components and Systems"
-        ]
-      },
-      {
-        "id": "2612.15351v1",
-        "title": "Efficient Real-World RL Post-Training in OOD Environments",
-        "summary": "Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks. Real-world reinforcement learning (RL) is widely used to adapt such policies, but when the SFT policy rarely succeeds in the target environment, existing real-w…",
-        "summaryRaw": "Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks. Real-world reinforcement learning (RL) is widely used to adapt such policies, but when the SFT policy rarely succeeds in the target environment, existing real-world RL methods become inefficient and can fail to improve the policy. We study real-world RL in such out-of-distribution (OOD) target environments. Unlike most real-world RL methods, we collect no additional demonstrations in the OOD target environment, and instead reuse the demonstrations already collected for SFT. Our key insight is that the dynamics and the task progress captured by the demonstrations transfer to the OOD target environment even when the demonstrated actions do not. We propose DEPO, Dynamics-guided Exploration and Policy Optimization, which pretrains a dynamics model and a value function from the demonstrations, and uses both models to steer the exploration of the policy and to provide model-based gradients for optimizing flow-matching policies. On two contact-rich real-world tasks where the SFT policy has a near-zero success rate, DEPO reaches a success rate of 96.7% within 75 minutes of wall-clock training time and 73.3% within 54 minutes, while the strongest baseline reaches 56.7% and 13.3% with the same number of training episodes. Project page: https://um-arm-lab.github.io/DEPO/",
-        "link": "https://arxiv.org/abs/2612.15351v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.15351v1",
-        "published": "2026-12-09T17:36:19Z",
-        "updated": "2026-12-09T17:36:19Z",
-        "authors": [
-          "Fan Yang",
-          "Ziqian Wang",
-          "Jialan Wu",
-          "Dmitry Berenson"
-        ],
-        "categories": [
-          "cs.RO"
-        ],
-        "score": 76,
-        "importanceLevel": "S",
-        "lane": "VLA",
-        "dimensionScores": {
-          "relevance": 59,
-          "novelty": 7,
-          "impact": 12,
-          "practicality": 4,
-          "coreAlignment": 34
-        },
-        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task s…",
-        "whyImportant": "命中VLA、机器人、真实实验主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "VLA",
-          "机器人",
-          "真实实验"
-        ],
-        "innovationPoints": [
-          "提供真实场景实验验证"
-        ],
-        "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "robotics"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "Efficient Real-World RL Post-Training in OOD Environments"
-        ]
-      },
-      {
-        "id": "2612.14886v1",
-        "title": "PRESAGE: Predictive RErouting for Safe Action GEneration",
-        "summary": "From diffusion planners to vision-language-action models, generative motion policies learn complex manipulation from demonstrations. However, they have no mechanism to avoid collisions with a previously unseen or moving obstacle.",
-        "summaryRaw": "From diffusion planners to vision-language-action models, generative motion policies learn complex manipulation from demonstrations. However, they have no mechanism to avoid collisions with a previously unseen or moving obstacle. We present PRESAGE, a training-free safety layer that uses a single control barrier function specification to protect the whole arm of a robot under a frozen generative policy against collisions. The specification is enforced as soft guidance at generation time, as a model predictive control filter at execution time, or as both. The layer reroutes every arm link and the carried object around the obstacle, using its predicted motion, instead of restricting the constraint to the end effector or braking along the motion plan. The layer is generator-agnostic and embodiment-agnostic by construction. We evaluate it on diffusion and flow-matching policies, across two manipulation tasks, four simulated robot arms and a real robot, with a human arm model as the moving obstacle. In the pick-and-place task with a moving human arm, the filter raises the safe success rate of Diffusion Policy from 20.5% to 61.5% with no collision, while no baseline exceeds 32.7% with our generators. Furthermore, we evaluate it on two vision-language-action benchmarks, where it lowers the collision rate of two checkpoints of a frozen policy without retraining. To the best of our knowledge this is the first training-free safety layer that reroutes the whole arm of a robot under a frozen generative policy around a moving obstacle, as is common in shared human-robot workspaces.",
-        "link": "https://arxiv.org/abs/2612.14886v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.14886v1",
-        "published": "2026-12-09T12:27:04Z",
-        "updated": "2026-12-09T12:27:04Z",
-        "authors": [
-          "Gabriel Peixoto de Carvalho",
-          "Fernanda Miyuki Yamada",
-          "Hiroki Takahashi",
-          "Tetsuya Sawanobori",
-          "Takato Horii"
-        ],
-        "categories": [
-          "cs.LG",
-          "cs.RO"
-        ],
-        "score": 81,
-        "importanceLevel": "S",
-        "lane": "VLA",
-        "dimensionScores": {
-          "relevance": 52,
-          "novelty": 11,
-          "impact": 15,
-          "practicality": 11,
-          "coreAlignment": 28
-        },
-        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：From diffusion planners to vision-language-action models, generative motion policies learn complex manipulation from demonstrations.",
-        "whyImportant": "命中VLA、机器人、新基准、真实实验主题，分类覆盖cs.LG / cs.RO，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "VLA",
-          "机器人",
-          "新基准",
-          "真实实验"
-        ],
-        "innovationPoints": [
-          "包含新基准或新数据评测",
-          "提供真实场景实验验证"
-        ],
-        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "robotics"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "PRESAGE: Predictive RErouting for Safe Action GEneration"
-        ]
-      },
-      {
-        "id": "2612.14899v1",
-        "title": "MT-RWM: A Multi-Terrain Robotic World Model for Sample-Efficient Training of Quadrupedal Locomotion Policies",
-        "summary": "Robotic world models can reduce the physics-simulator interactions and time required to train quadrupedal locomotion policies. However, learning accurate world models across diverse terrains remains challenging because of diverse contact dynamics.",
-        "summaryRaw": "Robotic world models can reduce the physics-simulator interactions and time required to train quadrupedal locomotion policies. However, learning accurate world models across diverse terrains remains challenging because of diverse contact dynamics. Terrain geometry also changes foot contact timing, making abrupt joint-velocity changes at touchdown difficult to predict. To address these challenges, this paper presents the Multi-Terrain Robotic World Model (MT-RWM) and an associated policy training framework. MT-RWM comprises a variational autoencoder-based terrain geometry encoder, the Action-Query-Based Primary World Model (AQPWM), and the World Model Local Corrector (WMLC). AQPWM combines encoded terrain representation with recent state-action history through a causal Transformer encoder and an action-query decoder to predict the next robot state, foot contacts, and terrain latent. WMLC then corrects the initial predicted state to improve consistency with foot contact constraints. We further develop the training framework for proprioceptive locomotion policies by integrating MT-RWM, Proximal Policy Optimization (PPO), and the teacher-student framework. Results show that MT-RWM achieves the lowest prediction error among the evaluated baselines and substantially reduces the physics-simulator interactions required for policy training. In real-world experiments, the resulting policy, trained with only 4 million physics-simulator interactions, achieves better control performance than a PPO baseline trained with 200 million interactions.",
-        "link": "https://arxiv.org/abs/2612.14899v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.14899v1",
-        "published": "2026-12-09T12:38:01Z",
-        "updated": "2026-12-09T12:38:01Z",
-        "authors": [
-          "Yifan Liu",
-          "Fangyi Dai",
-          "Shiyuan Wang",
-          "Jiacai Wang",
-          "Changxin Huang",
-          "Yang Cong"
-        ],
-        "categories": [
-          "cs.AI",
-          "cs.RO"
-        ],
-        "score": 74,
-        "importanceLevel": "A",
-        "lane": "Robotics",
-        "dimensionScores": {
-          "relevance": 52,
+          "relevance": 80,
           "novelty": 6,
-          "impact": 18,
-          "practicality": 7,
-          "coreAlignment": 25
+          "impact": 23,
+          "practicality": 12,
+          "coreAlignment": 39
         },
-        "oneSentenceSummary": "该论文是偏机器人的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Robotic world models can reduce the physics-simulator interactions and time required to train quadrupedal locomotion policies.",
-        "whyImportant": "命中WAM、机器人、真实实验主题，分类覆盖cs.AI / cs.RO，并体现较强的新颖性与影响潜力。",
+        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models may enable general-purpose robotic manipulation, yet current state of the arts are often trappe…",
+        "whyImportant": "命中VLA、机器人、通用框架、真实实验主题，分类覆盖cs.RO / cs.CV，并体现较强的新颖性与影响潜力。",
         "reasonTags": [
-          "WAM",
+          "VLA",
           "机器人",
-          "真实实验"
-        ],
-        "innovationPoints": [
-          "提供真实场景实验验证"
-        ],
-        "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在Robotics方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "robotics",
-          "wam_core"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "MT-RWM: A Multi-Terrain Robotic World Model for Sample-Efficient Training of Quadrupedal Locomotion Policies"
-        ]
-      },
-      {
-        "id": "2612.15254v1",
-        "title": "A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models",
-        "summary": "Annotating untrimmed video for embodied learning demands both accurate temporal localization and faithful semantic description of fine-grained interactions. Although general-purpose multimodal large language models (MLLMs) can readily summarize video content, their ability to produce precise, event-level annotations directly remains unde…",
-        "summaryRaw": "Annotating untrimmed video for embodied learning demands both accurate temporal localization and faithful semantic description of fine-grained interactions. Although general-purpose multimodal large language models (MLLMs) can readily summarize video content, their ability to produce precise, event-level annotations directly remains underexplored. We benchmark six general-purpose MLLMs across six datasets spanning conventional action detection, egocentric interactions, and robotic manipulation under explicit zero-shot constraints, without target-task training or labeled demonstrations. A unified prompting interface elicits temporal boundaries and semantic attributes, while evaluation preserves each dataset's native schema and metrics. To extend this evaluation to embodied manipulation, we introduce Ego-Engine, a dataset of 402 videos and 5,188 annotated events covering everyday human activity and factory robot execution. Both subsets provide event boundaries and descriptions, while the human subset additionally supports hand-action-object evaluation, with 200 human videos reserved for a competition with non-public ground truth. Controlled studies with Qwen isolate the effects of visual sampling, spatial resolution, temporal context, reasoning effort, and timestamp placement. Complementary diagnostics show that strong temporal overlap can conceal imprecise boundaries, semantic errors persist among temporally matched events, and model rankings shift across tasks and localization tolerances. Together, our benchmark, dataset, and diagnostic analyses pinpoint where current MLLMs fall short of reliable temporal annotation and clarify how inference choices govern annotation quality.",
-        "link": "https://arxiv.org/abs/2612.15254v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.15254v1",
-        "published": "2026-12-09T16:31:07Z",
-        "updated": "2026-12-09T16:31:07Z",
-        "authors": [
-          "Bingxi Liu",
-          "Hao Chen",
-          "Xuanyi Li",
-          "Junning Qiu",
-          "An Li",
-          "Ziyin Yue",
-          "Bowen Gong",
-          "Chenxu Wang"
-        ],
-        "categories": [
-          "cs.AI",
-          "cs.CV",
-          "cs.RO"
-        ],
-        "score": 76,
-        "importanceLevel": "S",
-        "lane": "Robotics",
-        "dimensionScores": {
-          "relevance": 44,
-          "novelty": 22,
-          "impact": 22,
-          "practicality": 0,
-          "coreAlignment": 20
-        },
-        "oneSentenceSummary": "该论文是偏机器人的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Annotating untrimmed video for embodied learning demands both accurate temporal localization and faithful semantic description of f…",
-        "whyImportant": "命中机器人、新基准、通用框架主题，分类覆盖cs.AI / cs.CV，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "机器人",
-          "新基准",
-          "通用框架"
-        ],
-        "innovationPoints": [
-          "包含新基准或新数据评测"
-        ],
-        "noveltyVerdict": "创新信号强，像是带新范式或新基准的工作。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在Robotics方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "category",
-          "robotics"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models"
-        ]
-      },
-      {
-        "id": "2612.15208v1",
-        "title": "Genius-Holo: Unified Robot Learning with Semantic World Prediction",
-        "summary": "World-action models (WAMs) enhance dynamics modeling in robotic policies by predicting physical world changes. However, their visual prediction representations struggle to balance physical fidelity with action relevance.",
-        "summaryRaw": "World-action models (WAMs) enhance dynamics modeling in robotic policies by predicting physical world changes. However, their visual prediction representations struggle to balance physical fidelity with action relevance. Moreover, existing WAMs encode task semantics and given actions through separate conditioning pathways. Their understanding module remains isolated from prediction and control objectives, which decouples task semantics from action-induced state changes. We propose Genius-Holo, a Mixture-of-Transformers (MoT) model that jointly learns vision-language understanding, world prediction, and action generation. First, we introduce the Temporally Consistent Representation Autoencoder (T-RAE), which combines pretrained visual semantic features with temporally consistent reconstruction to construct a semantically rich, decodable video latent space. This space maintains video generation fidelity while providing more effective visual prediction supervision for action learning. Second, Genius-Holo encodes all task conditions in a single understanding tower, jointly optimized for vision-language understanding, world prediction, and action generation. This representation integrates task semantics with action-induced state changes and conditions a separately parameterized generation tower. Following joint pretraining on multiple data sources and post-training on target tasks, the model supports independent or joint generation of actions and future videos. Genius-Holo achieves state-of-the-art performance on the LIBERO and RoboTwin 2.0 simulation benchmarks and four real-world robotic manipulation tasks.",
-        "link": "https://arxiv.org/abs/2612.15208v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.15208v1",
-        "published": "2026-12-09T15:59:55Z",
-        "updated": "2026-12-09T15:59:55Z",
-        "authors": [
-          "Jianyu Wang",
-          "Qian Ye",
-          "Xinlin Wang",
-          "Siran Xianyu",
-          "Zhen Wang",
-          "Lu Chen"
-        ],
-        "categories": [
-          "cs.AI",
-          "cs.CV",
-          "cs.RO"
-        ],
-        "score": 76,
-        "importanceLevel": "S",
-        "lane": "Robotics",
-        "dimensionScores": {
-          "relevance": 37,
-          "novelty": 22,
-          "impact": 26,
-          "practicality": 3,
-          "coreAlignment": 20
-        },
-        "oneSentenceSummary": "该论文是偏机器人的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：World-action models (WAMs) enhance dynamics modeling in robotic policies by predicting physical world changes.",
-        "whyImportant": "命中机器人、新基准、通用框架、真实实验主题，分类覆盖cs.AI / cs.CV，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "机器人",
-          "新基准",
           "通用框架",
           "真实实验"
         ],
         "innovationPoints": [
-          "包含新基准或新数据评测",
-          "涉及新的训练或预训练范式",
-          "提供真实场景实验验证"
-        ],
-        "noveltyVerdict": "创新信号强，像是带新范式或新基准的工作。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在Robotics方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "category",
-          "robotics",
-          "wam_core"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "Genius-Holo: Unified Robot Learning with Semantic World Prediction"
-        ]
-      },
-      {
-        "id": "2612.14607v1",
-        "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
-        "summary": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy graphics pipelines, creating a visual concurrency wall: opening photorealistic cameras collapses single-GPU concurrency…",
-        "summaryRaw": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy graphics pipelines, creating a visual concurrency wall: opening photorealistic cameras collapses single-GPU concurrency to ~1,000 worlds and stalls online training on headless compute clusters. We present SpatialRT, a standalone pure-CUDA rendering engine that completely decouples physics from visual rendering, paired with SpatialWorld, a city-scale interactive world connecting streets and airspace to enterable two-story interiors. SpatialRT compiles static geometry and global illumination in seconds into one shared O(1) GPU scene cache, fusing it in CUDA registers by metric depth with dynamic robots, objects, and peer agents stepped by any physics backend. Compatible with Unreal Engine 5, Isaac Lab, RoboLab, and MuJoCo in two lines of Python, SpatialRT unlocks 65,535 concurrent worlds (64x over workstation peaks) at 1.01M FPS (208x-2,466x over complex-scene simulators) across datacenter and desktop GPUs. SpatialWorld unites 17,288 indoor venues, 50,202 automatic doors, and 2.07M+ graspable objects with Matterport3D, InternScenes, OpenFlyV2, and SpatialWorld-Bench. Across multi-GPU clusters, SpatialRT delivers 342x-1,427x photorealistic simulation acceleration (378x on 48 GPUs; 397.7x on 1.1B OpenFlyV2 VLA rollouts), speeds up online RL and interactive imitation by 41.3x-140.9x, and enables co-resident 6B world-action model post-training on headless 80 GiB GPUs (5.6x render, 3.3x coupled speedup) with zero-shot transfer to live Unreal Engine 5.8.2.See the code and project page: https://github.com/xkqin/SpatialRT",
-        "link": "https://arxiv.org/abs/2612.14607v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.14607v1",
-        "published": "2026-12-09T09:07:23Z",
-        "updated": "2026-12-09T09:07:23Z",
-        "authors": [
-          "Xukun Qin",
-          "Pingrui Zhang",
-          "Haotian Wang",
-          "Xianqiang Gao",
-          "Zhongrui You",
-          "Junli Liu",
-          "Delin Qu",
-          "Jiacheng Bao"
-        ],
-        "categories": [
-          "cs.AI",
-          "cs.LG"
-        ],
-        "score": 71,
-        "importanceLevel": "A",
-        "lane": "Robotics",
-        "dimensionScores": {
-          "relevance": 54,
-          "novelty": 6,
-          "impact": 13,
-          "practicality": 3,
-          "coreAlignment": 21
-        },
-        "oneSentenceSummary": "该论文是偏机器人的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigat…",
-        "whyImportant": "命中VLA、机器人、通用框架主题，分类覆盖cs.AI / cs.LG，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "VLA",
-          "机器人",
-          "通用框架"
-        ],
-        "innovationPoints": [
-          "提出具有跟踪价值的方法设计"
-        ],
-        "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在Robotics方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "robotics",
-          "wam_core"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation"
-        ]
-      },
-      {
-        "id": "2612.14208v1",
-        "title": "RGB Anchors, Event Updates: High-Rate Streaming Metric Depth with Geometry Foundation Models",
-        "summary": "Metric depth estimation supports autonomous driving and robotic interaction, yet conventional RGB-based predictions are tied to image acquisition, leaving temporal gaps during rapid scene changes. Event streams provide complementary observations between frames, but exploiting them requires preserving the rich geometry priors acquired thr…",
-        "summaryRaw": "Metric depth estimation supports autonomous driving and robotic interaction, yet conventional RGB-based predictions are tied to image acquisition, leaving temporal gaps during rapid scene changes. Event streams provide complementary observations between frames, but exploiting them requires preserving the rich geometry priors acquired through RGB pretraining. We introduce a framework that uses events to continuously maintain pretrained RGB metric geometry. At RGB timestamps, a SlowPath establishes temporally stabilized metric anchors and applies gated event residuals to compensate for degraded visual evidence. Between frames, a recurrent FastPath evolves the anchored multi-scale features using incoming events without re-executing the RGB encoder. Both pathways reuse the same metric decoder, unifying spatial correction and temporal updating through constrained residual adaptation, endpoint feature supervision, and cross-rate consistency. Event normalization and explicit time conditioning support heterogeneous cameras and configurable RGB anchor and depth-query rates. A single checkpoint jointly trained on DSEC, M3ED, and EventKitchen outperforms dataset-specific baselines across all three benchmarks. Event compensation further reduces AbsRel by up to 18.3% under combined synthetic darkness and motion blur on DSEC. Qualitative results on self-recorded sequences, obtained without adaptation to the new sensor pair, suggest partial transfer to an unseen RGB-event camera.",
-        "link": "https://arxiv.org/abs/2612.14208v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.14208v1",
-        "published": "2026-12-09T02:42:08Z",
-        "updated": "2026-12-09T02:42:08Z",
-        "authors": [
-          "Tianbo Liu",
-          "Tao Wan",
-          "Muxin Liu",
-          "Xiaojun Qi"
-        ],
-        "categories": [
-          "cs.CV"
-        ],
-        "score": 69,
-        "importanceLevel": "A",
-        "lane": "Robotics",
-        "dimensionScores": {
-          "relevance": 37,
-          "novelty": 26,
-          "impact": 6,
-          "practicality": 3,
-          "coreAlignment": 19
-        },
-        "oneSentenceSummary": "该论文是偏机器人的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Metric depth estimation supports autonomous driving and robotic interaction, yet conventional RGB-based predictions are tied to ima…",
-        "whyImportant": "命中机器人、自动驾驶、新基准、通用框架主题，分类覆盖cs.CV，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "机器人",
-          "自动驾驶",
-          "新基准",
-          "通用框架"
-        ],
-        "innovationPoints": [
-          "包含新基准或新数据评测",
-          "涉及新的训练或预训练范式"
-        ],
-        "noveltyVerdict": "创新信号强，像是带新范式或新基准的工作。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在Robotics方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "general"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "RGB Anchors, Event Updates: High-Rate Streaming Metric Depth with Geometry Foundation Models"
-        ]
-      },
-      {
-        "id": "2612.14844v1",
-        "title": "PAD-WAM: Predict As Needed in World Action Model",
-        "summary": "In World-Action Models (WAMs), action generation is typically coupled with future prediction. However, it remains unclear whether every prediction benefits action generation.",
-        "summaryRaw": "In World-Action Models (WAMs), action generation is typically coupled with future prediction. However, it remains unclear whether every prediction benefits action generation. Future generation, especially future video generation, is computationally expensive and can introduce misleading information into control when prediction accuracy is limited. More essentially, if a policy can selectively invoke predictions when they are most informative, much like human decision-making, it is more likely to capture task-relevant information while avoiding unnecessary computation. To this end, we introduce Predict As Needed (PAD), which jointly learns when to predict and how to act within a shared WAM. A lightweight gating module uses current-state features to route between a frozen predictive branch and a direct branch equipped with trainable visual and action adapters, prior to future or action denoising. The gate and adapters are trained from shared returns on mixed-policy trajectories, with online action distillation from the predictive branch supporting direct control. On LIBERO-Plus, PAD achieves 73.7% success versus 68.4% for always-predict Fast-WAM-IDM, only invoking prediction on 58.9% of executed action chunks, leading to a 1.35x inference speedup over Fast-WAM-IDM. Across two long-horizon real-world precise manipulation tasks, PAD achieves 46.7% average success including unseen tests, exceeding Fast-WAM-IDM by 32.3 percentage points. These results support jointly adapting prediction allocation and direct control for efficient, robust manipulation.",
-        "link": "https://arxiv.org/abs/2612.14844v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.14844v1",
-        "published": "2026-12-09T11:57:37Z",
-        "updated": "2026-12-09T11:57:37Z",
-        "authors": [
-          "Jun Sun",
-          "Hao Guo",
-          "Wanjun Cao",
-          "Jiaao Li",
-          "Yunfeng Wu",
-          "Ning Liu",
-          "Liang Dong",
-          "Liwei Xu"
-        ],
-        "categories": [
-          "cs.RO"
-        ],
-        "score": 61,
-        "importanceLevel": "A",
-        "lane": "WAM",
-        "dimensionScores": {
-          "relevance": 41,
-          "novelty": 6,
-          "impact": 12,
-          "practicality": 8,
-          "coreAlignment": 26
-        },
-        "oneSentenceSummary": "该论文是偏WAM的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：In World-Action Models (WAMs), action generation is typically coupled with future prediction.",
-        "whyImportant": "命中WAM、机器人、真实实验主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "WAM",
-          "机器人",
-          "真实实验"
-        ],
-        "innovationPoints": [
           "提供真实场景实验验证"
         ],
         "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
         "duplicateRisk": "low",
-        "dedupeNote": "该论文在WAM方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
         "retrievalGroups": [
-          "robotics",
-          "wam_core"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "PAD-WAM: Predict As Needed in World Action Model"
-        ]
-      },
-      {
-        "id": "2612.14417v1",
-        "title": "Large Language Models Can Edit Robot Policies in Weight Space",
-        "summary": "Recent studies show that large language models can directly edit neural network weights without backpropagation. However, this capability remains largely unexplored in robot control, where policies must operate through continuous physical interaction.",
-        "summaryRaw": "Recent studies show that large language models can directly edit neural network weights without backpropagation. However, this capability remains largely unexplored in robot control, where policies must operate through continuous physical interaction. Here, we introduce EDIT (Editing Deployed Policies at Inference Time), a framework in which a large language model directly modifies the weights of a deployed locomotion policy without retraining. EDIT builds on the dual-system architecture common in robot foundation models, which pairs high-level reasoning (System 2) with low-level control (System 1). Whereas System 1 typically remains fixed after deployment, EDIT enables System 2 to modify its weights in response to changes in physical conditions or task requirements. We evaluate EDIT on simulated locomotion tasks and show that it can produce behaviors never learned during training and restore locomotion degraded by sensor or actuator faults. In fault recovery, System 2 receives no information about the type of fault and instead infers the necessary modifications from the policy weights and interaction data. EDIT restores locomotion in 30 of 32 fault cases without interrupting the robot's operation. The median recovery time including language model inference is 36 seconds. In contrast, gradient-based fine-tuning performed under the same conditions succeeds in at most two cases. We believe these findings offer a promising avenue for robots to autonomously generate policies for new behaviors and adapt to changing physical conditions without human intervention.",
-        "link": "https://arxiv.org/abs/2612.14417v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.14417v1",
-        "published": "2026-12-09T06:15:41Z",
-        "updated": "2026-12-09T06:15:41Z",
-        "authors": [
-          "Sungmin Cho",
-          "Jangwon Kim",
-          "Soohee Han"
-        ],
-        "categories": [
-          "cs.AI",
-          "cs.RO"
-        ],
-        "score": 59,
-        "importanceLevel": "A",
-        "lane": "Robotics",
-        "dimensionScores": {
-          "relevance": 43,
-          "novelty": 11,
-          "impact": 9,
-          "practicality": 5,
-          "coreAlignment": 25
-        },
-        "oneSentenceSummary": "该论文是偏机器人的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Recent studies show that large language models can directly edit neural network weights without backpropagation.",
-        "whyImportant": "命中VLA、机器人、通用框架主题，分类覆盖cs.AI / cs.RO，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "VLA",
-          "机器人",
-          "通用框架"
-        ],
-        "innovationPoints": [
-          "提出具有跟踪价值的方法设计"
-        ],
-        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在Robotics方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "general",
           "vla_core"
         ],
         "mergedCount": 1,
         "mergedTitles": [
-          "Large Language Models Can Edit Robot Policies in Weight Space"
+          "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures"
         ]
       },
       {
-        "id": "2612.15069v1",
-        "title": "Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models",
-        "summary": "Egocentric human video is becoming an increasingly abundant source of manipulation data, yet its value for robot learning remains poorly understood. Existing studies establish that egocentric pretraining benefits robot policies and that the benefit grows with scale, but they differ in how the data is used, which makes it difficult to det…",
-        "summaryRaw": "Egocentric human video is becoming an increasingly abundant source of manipulation data, yet its value for robot learning remains poorly understood. Existing studies establish that egocentric pretraining benefits robot policies and that the benefit grows with scale, but they differ in how the data is used, which makes it difficult to determine what drives the benefit and how it compares with that of robot data. We therefore first determine how egocentric data should be used, through a controlled study of egocentric pretraining for world action models that varies one design choice at a time under a fixed model and robot post-training protocol. The study covers two aspects, how human actions should be represented and what role egocentric video plays, including the reference frame of actions, joint supervision, video-only pretraining, human appearance, and camera motion. We then apply the resulting recipe at scale, pretraining on 17.5k hours of egocentric data, and compare it against pretraining on 8.3k hours of robot data with the same number of training samples on LIBERO-Plus and RoboTwin. Without any robot data, egocentric pretraining achieves about 90% of the improvement that robot pretraining provides over training from scratch.",
-        "link": "https://arxiv.org/abs/2612.15069v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.15069v1",
-        "published": "2026-12-09T14:31:40Z",
-        "updated": "2026-12-09T14:31:40Z",
+        "id": "2612.16918v1",
+        "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+        "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling.",
+        "summaryRaw": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2) scale-specific constraints can reshape this distribution, and the coarsest scale is the only placement with no upstream path for action leakage, which yields the clearest localization. MiDiVLA therefore applies a degeneration constraint to concentrate temporally critical dynamics at the coarsest scale, where compression suppresses appearance-specific information while preserving action-relevant transitions. A temporal composition branch further promotes reusable transition dynamics over frame-specific artifacts. The resulting latent actions provide pseudo-labels for VLA pretraining on Internet videos, followed by adaptation with limited robot data. We evaluate MiDiVLA on LARY, SimplerEnv, and four real-world Franka manipulation tasks. MiDiVLA achieves competitive average representation quality on LARY, with particular strength on robot-centric splits. With EgoDex pretraining, it improves average success from 52.1\\% to 64.6\\% in SimplerEnv and from 38.7\\% to 61.7\\% on the Franka tasks.",
+        "link": "https://arxiv.org/abs/2612.16918v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.16918v1",
+        "published": "2026-12-10T15:22:19Z",
+        "updated": "2026-12-10T15:22:19Z",
         "authors": [
-          "Kaiwen Song",
-          "Tenghui Wang",
-          "Kerui Ren",
-          "Yuping He",
-          "Jinkai Cui",
-          "Haoyu Guo",
-          "Chunhua Shen",
-          "Tao Lu"
-        ],
-        "categories": [
-          "cs.RO"
-        ],
-        "score": 58,
-        "importanceLevel": "A",
-        "lane": "WAM",
-        "dimensionScores": {
-          "relevance": 46,
-          "novelty": 12,
-          "impact": 6,
-          "practicality": 0,
-          "coreAlignment": 26
-        },
-        "oneSentenceSummary": "该论文是偏WAM的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Egocentric human video is becoming an increasingly abundant source of manipulation data, yet its value for robot learning remains p…",
-        "whyImportant": "命中WAM、机器人主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "WAM",
-          "机器人"
-        ],
-        "innovationPoints": [
-          "涉及新的训练或预训练范式"
-        ],
-        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在WAM方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "robotics",
-          "wam_core"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models"
-        ]
-      },
-      {
-        "id": "2612.15093v1",
-        "title": "RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding",
-        "summary": "General-purpose vision-language models (VLMs) enable robots to follow novel instructions without task-specific policy training, yet existing VLM-based agentic robots frameworks or robot use agents are too slow for dynamic environments, because they pause to generate code or invoke tools. Motivated by the hypothesis that the frozen VLM's…",
-        "summaryRaw": "General-purpose vision-language models (VLMs) enable robots to follow novel instructions without task-specific policy training, yet existing VLM-based agentic robots frameworks or robot use agents are too slow for dynamic environments, because they pause to generate code or invoke tools. Motivated by the hypothesis that the frozen VLM's internal attention already encodes rich spatial and action information, we present Latent2Target, a control interface that reads continuous action targets directly from VLM latents. The lightweight probe extracts these targets from attention maps after the prefill, requiring neither token decoding nor external perception models. The trained probe with Latent2Target localizes targets more accurately than decoded bounding boxes, decoded points, and VLM-assisted SAM~3, while running 17 times faster than decoded boxes. Built around Latent2Target, we develop RoboLive to leverage the VLM to compose compact motion blocks into task-specific plans, executed by a multi-rate harness that decouples event-driven composition, continuous latent grounding, and 20\\,Hz control. On LIBERO-PRO evaluated without pausing the simulator, \\SystemName{} succeeds 6 times faster than the strongest robot use agent baseline, and achieves the highest success rate at every time budget. On a real-time benchmark for grasping moving objects, RoboLive succeeds where all baselines fail, and it transfers zero-shot to a real robot without retraining.",
-        "link": "https://arxiv.org/abs/2612.15093v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.15093v1",
-        "published": "2026-12-09T14:50:48Z",
-        "updated": "2026-12-09T14:50:48Z",
-        "authors": [
-          "Bingxuan Li",
-          "Yizhuo Wu",
-          "Siqi Song",
-          "Rui Yang",
-          "Tong Zhang",
-          "Huan Zhang"
-        ],
-        "categories": [
-          "cs.RO"
-        ],
-        "score": 68,
-        "importanceLevel": "A",
-        "lane": "Robotics",
-        "dimensionScores": {
-          "relevance": 26,
-          "novelty": 12,
-          "impact": 26,
-          "practicality": 10,
-          "coreAlignment": 14
-        },
-        "oneSentenceSummary": "该论文是偏机器人的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：General-purpose vision-language models (VLMs) enable robots to follow novel instructions without task-specific policy training, yet…",
-        "whyImportant": "命中机器人、新基准、通用框架、真实实验主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "机器人",
-          "新基准",
-          "通用框架",
-          "真实实验"
-        ],
-        "innovationPoints": [
-          "包含新基准或新数据评测",
-          "提供真实场景实验验证"
-        ],
-        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在Robotics方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "robotics"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding"
-        ]
-      },
-      {
-        "id": "2612.14879v1",
-        "title": "DAGR-WAM: Delayed Action-Gradient Release for World Action Models",
-        "summary": "World Action Models (WAMs) build on strong video generators or image editing backbones to condition an action policy network, in a joint training with two different objectives. The visual backbone aims to reconstruct the future video frames, whereas the action policy aims to regress the actions that occur between the current and the next…",
-        "summaryRaw": "World Action Models (WAMs) build on strong video generators or image editing backbones to condition an action policy network, in a joint training with two different objectives. The visual backbone aims to reconstruct the future video frames, whereas the action policy aims to regress the actions that occur between the current and the next observations. While the action policy network gets updated through the action loss alone, the backbone receives gradient updates from both the visual and action losses. In this paper, we argue that conflating these two signals to update the backbone early in training causes a considerable damage to it; which persistently affects the training of the network. To alleviate this issue, we propose a training recipe based on Delayed Action-Gradient Release (DAGR), consisting of blocking the gradient of the action loss to reach the backbone for a sufficiently large number of training iterations, followed by a full release to continue the training. This approach allows the action policy to be trained using the visual features, and the visual backbone to first adapt to the environment before adapting to the action policy needs. Through extensive ablation studies, we show that a) backbone adaptation is the main reason behind the sub-par performance, and b) alternatives based on freeze-then-tune, gradient scaling, or linear ramp do not address the specific challenge of the joint training of WAMs. We show how our approach improves robustness and zero-shot generalization across a variety of backbones and variants: on LIBERO-Plus, using our reproduced ImageWAM, we go from 81.8 to 87.8 using FLUX.2-4B, and from 84.8 to 88.3 using FLUX.2-9B, using exactly the same training configurations.",
-        "link": "https://arxiv.org/abs/2612.14879v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.14879v1",
-        "published": "2026-12-09T12:22:25Z",
-        "updated": "2026-12-09T12:22:25Z",
-        "authors": [
-          "Enrique Sanchez",
-          "Brais Martinez",
-          "Isma Hadji",
-          "Georgios Tzimiropoulos"
-        ],
-        "categories": [
-          "cs.CV",
-          "cs.RO"
-        ],
-        "score": 56,
-        "importanceLevel": "A",
-        "lane": "WAM",
-        "dimensionScores": {
-          "relevance": 37,
-          "novelty": 10,
-          "impact": 14,
-          "practicality": 4,
-          "coreAlignment": 25
-        },
-        "oneSentenceSummary": "该论文是偏WAM的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：World Action Models (WAMs) build on strong video generators or image editing backbones to condition an action policy network, in a…",
-        "whyImportant": "命中WAM、机器人主题，分类覆盖cs.CV / cs.RO，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "WAM",
-          "机器人"
-        ],
-        "innovationPoints": [
-          "提出具有跟踪价值的方法设计"
-        ],
-        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在WAM方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "robotics",
-          "wam_core"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "DAGR-WAM: Delayed Action-Gradient Release for World Action Models"
-        ]
-      }
-    ],
-    "vla": [
-      {
-        "id": "2612.14847v1",
-        "title": "FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models",
-        "summary": "Vision-Language-Action (VLA) models are commonly built on pretrained vision-language models (VLMs). However, the impact of robotics-specific adaptation on demographic fairness remains poorly understood.",
-        "summaryRaw": "Vision-Language-Action (VLA) models are commonly built on pretrained vision-language models (VLMs). However, the impact of robotics-specific adaptation on demographic fairness remains poorly understood. As robots move toward general-purpose operation in the real world, their alignment must be assessed not only through what they say, but also through what they do. Evaluating a VLM backbone through textual responses alone is insufficient to characterize the behavior of a VLA model, whose robotics-specific adaptation modules and action-generation components determine its interactions with the physical world. Thus, we introduce FairACT, a benchmarking protocol for evaluating demographic fairness directly in VLA-generated actions. Using our framework, we probe gender and ethnic associations through 200 attribute questions spanning 7 thematic categories. We evaluate VLMs on simulator environment frames by predicting an answer from the observation, while VLAs are additionally executed in the environment, with their resulting actions interpreted as the model's answer. Using FairACT, we identify large demographic disparities in both state-of-the-art VLA actions and their corresponding VLM backbones. Overall, this work establishes a practical protocol for studying embodied alignment and supports the development of fairer general-purpose robots for real-world deployment. All code and data are made publicly available at https://github.com/emb-ai/FairACT.",
-        "link": "https://arxiv.org/abs/2612.14847v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.14847v1",
-        "published": "2026-12-09T11:58:50Z",
-        "updated": "2026-12-09T11:58:50Z",
-        "authors": [
-          "Andrey Moskalenko",
-          "Nazarii Karpov",
-          "Roman Tarasov",
-          "Nikita Kachaev",
-          "Albina Burlova",
-          "Egor Cherepanov",
-          "Aleksandr I. Panov",
-          "Elena Tutubalina"
+          "Weiyu Zhao",
+          "Haozhe Xie",
+          "Shuo Yang",
+          "Sizhe Zhao",
+          "Huan Wang",
+          "Shuigen Wang",
+          "Qinglin Liu",
+          "Chenyang Wang"
         ],
         "categories": [
           "cs.CV",
@@ -2243,75 +1038,19 @@ window.PAPERS_SITE_DATA = {
         "importanceLevel": "S",
         "lane": "VLA",
         "dimensionScores": {
-          "relevance": 83,
-          "novelty": 11,
-          "impact": 28,
-          "practicality": 8,
-          "coreAlignment": 37
-        },
-        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models are commonly built on pretrained vision-language models (VLMs).",
-        "whyImportant": "命中VLA、机器人、新基准、通用框架主题，分类覆盖cs.CV / cs.RO，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "VLA",
-          "机器人",
-          "新基准",
-          "通用框架"
-        ],
-        "innovationPoints": [
-          "包含新基准或新数据评测",
-          "提供真实场景实验验证"
-        ],
-        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "robotics"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models"
-        ]
-      },
-      {
-        "id": "2612.15277v1",
-        "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
-        "summary": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise.",
-        "summaryRaw": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise. World-action models (WAMs) and vision-language-action models (VLAs) execute manipulation efficiently through learned action priors, yet struggle to generalize to novel tasks. We introduce Steer-S1, a steerable WAM that combines these strengths by using an external VLM to specify what to do, which object to interact with, and how to move. Steer-S1 translates this guidance into precise actions while retaining the efficiency of learned action priors. We enable this capability through Steerability Pretraining on our 6,500-hour SteerData corpus, which aligns heterogeneous robot demonstrations with subtask instructions, target boxes, and 2D end-effector trajectories. We further propose Guidance Progress Modeling (GPM), which jointly predicts actions and future visual states to capture scene dynamics and progress toward the guided objective. As pretraining data scales, downstream success rises by 55 percentage points with our approach versus 11 points with standard WAM pretraining. In simulation, Steer-S1 achieves 80.1% overall success on RoboTwin 2.0 (+13.8 points in randomized scenes via VLM guidance) and leads on RoboDojo while using over 96% fewer VLM tokens and up to $22\\times$ less wall-clock time per episode than direct VLM control. In real-world experiments, it performs fine manipulation independently and achieves over 85% success on complex reasoning and in-context learning tasks with VLM guidance.",
-        "link": "https://arxiv.org/abs/2612.15277v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.15277v1",
-        "published": "2026-12-09T16:40:52Z",
-        "updated": "2026-12-09T16:40:52Z",
-        "authors": [
-          "Hanyang Yu",
-          "Haitao Lin",
-          "Qijin She",
-          "Wun Lam Yeung",
-          "Yu Liu",
-          "Yutong Wang",
-          "Jingbo Zhang",
-          "Zeyu Huang"
-        ],
-        "categories": [
-          "cs.CV",
-          "cs.RO"
-        ],
-        "score": 96,
-        "importanceLevel": "S",
-        "lane": "VLA",
-        "dimensionScores": {
           "relevance": 74,
           "novelty": 12,
-          "impact": 15,
-          "practicality": 4,
+          "impact": 25,
+          "practicality": 0,
           "coreAlignment": 37
         },
         "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Robotic manipulation requires both task-level reasoning and precise, efficient action execution.",
-        "whyImportant": "命中VLA、机器人、真实实验主题，分类覆盖cs.CV / cs.RO，并体现较强的新颖性与影响潜力。",
+        "summaryCn": "论文核心内容是：Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleo…",
+        "whyImportant": "命中VLA、机器人、通用框架、真实实验主题，分类覆盖cs.CV / cs.RO，并体现较强的新颖性与影响潜力。",
         "reasonTags": [
           "VLA",
           "机器人",
+          "通用框架",
           "真实实验"
         ],
         "innovationPoints": [
@@ -2322,205 +1061,100 @@ window.PAPERS_SITE_DATA = {
         "duplicateRisk": "low",
         "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
         "retrievalGroups": [
-          "robotics",
-          "wam_core"
+          "vla_core"
         ],
         "mergedCount": 1,
         "mergedTitles": [
-          "Steer-S1: Scaling World-Action Models via Steerability Pretraining"
+          "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos"
         ]
       },
       {
-        "id": "2612.14682v1",
-        "title": "Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners",
-        "summary": "Vision-language-action (VLA) policies must keep learning after deployment, yet continual fine-tuning erases skills in ways that training signals do not reveal: the loss falls while the robot reaches for the wrong object. Coding agents that rewrite training loops promise to automate continual learning, but what should such an agent look a…",
-        "summaryRaw": "Vision-language-action (VLA) policies must keep learning after deployment, yet continual fine-tuning erases skills in ways that training signals do not reveal: the loss falls while the robot reaches for the wrong object. Coding agents that rewrite training loops promise to automate continual learning, but what should such an agent look at to decide what a robot must not forget? We formalize agentic embodied continual learning as a sequential decision problem and argue that its success hinges on the agent's observation interface. We present PACE (Prior-guided Agentic Continual Embodied learning), which hands a coding agent three embodied priors as executable tools: the phase structure of manipulation, an ordered chain of counterfactual probes, and paired verification. On a $π_{0.5}$ policy learning four LIBERO-Spatial tasks, an agent limited to training telemetry selects adapter channels no better than random ones, and its weight patches lower the loss without completing a single new-task episode. PACE's probes instead reveal that each old task is forgotten at its own phase and that apparent instruction following can be a spatial habit. A replay rule derived from this diagnosis learns the new task while keeping 53 of 68 old-task episodes that naive fine-tuning forgets.",
-        "link": "https://arxiv.org/abs/2612.14682v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.14682v1",
-        "published": "2026-12-09T09:55:32Z",
-        "updated": "2026-12-09T09:55:32Z",
+        "id": "2612.16278v1",
+        "title": "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery",
+        "summary": "Recent advances in vision-language-action (VLA) models have demonstrated strong generalization in robotic manipulation, yet long-horizon execution remains vulnerable to perception and control disturbances. Existing monitors detect anomalies but lack physical attribution, while rollback recovery can discard valid progress.",
+        "summaryRaw": "Recent advances in vision-language-action (VLA) models have demonstrated strong generalization in robotic manipulation, yet long-horizon execution remains vulnerable to perception and control disturbances. Existing monitors detect anomalies but lack physical attribution, while rollback recovery can discard valid progress. Moreover, failure annotations remain costly despite the availability of successful demonstrations. To address these challenges, we propose a runtime diagnosis-to-recovery framework, that leverages successful executions as both priors for learning execution consistency and references for corrective recovery. We construct pseudo-inconsistent samples from successful trajectories to learn joint execution consistency, while independently modeling factor-wise marginal deviations. At runtime, joint consistency scoring detects execution anomalies, while calibrated marginal evidence identifies the affected physical factors. The resulting diagnosis guides recovery target selection from successful execution experience, enabling targeted local corrections while preserving valid task progress. Extensive experiments on LIBERO-10, SimplerEnv, and real-world manipulation tasks demonstrate that SAVER achieves 92.70\\% ROC-AUC on LIBERO-10, outperforming the strongest reported baseline by 12.50 percentage points, and 84.13\\% factor-level attribution accuracy, while improving end-to-end task success from 85.46\\% to 92.24\\% without retraining the underlying VLA policy.",
+        "link": "https://arxiv.org/abs/2612.16278v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.16278v1",
+        "published": "2026-12-10T07:42:23Z",
+        "updated": "2026-12-10T07:42:23Z",
         "authors": [
-          "Zirui Li",
-          "Zhiqi Mao",
-          "Kuiyu Chen",
-          "Zhi Hou",
-          "Yangang Ren",
-          "Dongming Wu",
-          "Qihang Huang",
-          "Ziwei Liu"
+          "Boxiang Wang",
+          "Huizhi Chen",
+          "Zhiquan Wang",
+          "Zhaolin Yuan",
+          "Chao Yao"
         ],
         "categories": [
-          "cs.RO"
+          "cs.RO",
+          "cs.AI",
+          "cs.CV"
         ],
-        "score": 88,
+        "score": 97,
         "importanceLevel": "S",
         "lane": "VLA",
         "dimensionScores": {
-          "relevance": 73,
+          "relevance": 81,
           "novelty": 10,
-          "impact": 6,
-          "practicality": 5,
-          "coreAlignment": 34
+          "impact": 18,
+          "practicality": 0,
+          "coreAlignment": 40
         },
         "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Vision-language-action (VLA) policies must keep learning after deployment, yet continual fine-tuning erases skills in ways that tra…",
-        "whyImportant": "命中VLA、机器人主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+        "summaryCn": "论文核心内容是：Recent advances in vision-language-action (VLA) models have demonstrated strong generalization in robotic manipulation, yet long-ho…",
+        "whyImportant": "命中VLA、机器人、真实实验主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
         "reasonTags": [
           "VLA",
-          "机器人"
+          "机器人",
+          "真实实验"
         ],
         "innovationPoints": [
-          "提出具有跟踪价值的方法设计"
+          "提供真实场景实验验证"
         ],
         "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
         "duplicateRisk": "low",
         "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
         "retrievalGroups": [
-          "robotics"
+          "vla_core"
         ],
         "mergedCount": 1,
         "mergedTitles": [
-          "Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners"
+          "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery"
         ]
       },
       {
-        "id": "2612.14717v1",
-        "title": "FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation",
-        "summary": "Vision-Language-Action (VLA) models built on 10-30 Hz RGB cameras suffer severe motion blur, sensing-and-inference lag, and low-light signal-to-noise ratio (SNR) collapse during dynamic robotic manipulation. Conversely, synchronous event-frame VLA adapters lack physical reliability gating, causing dark-scene RGB noise contamination and g…",
-        "summaryRaw": "Vision-Language-Action (VLA) models built on 10-30 Hz RGB cameras suffer severe motion blur, sensing-and-inference lag, and low-light signal-to-noise ratio (SNR) collapse during dynamic robotic manipulation. Conversely, synchronous event-frame VLA adapters lack physical reliability gating, causing dark-scene RGB noise contamination and global flicker flooding under illumination shocks. We present FlashVLA, an asynchronous Event-VLA that anchors a pretrained Vision-Language backbone onto a 50 Hz 5-bin event voxel stream via Event-Anchored Residual Fusion. We derive a scene-threshold-free, linear-radiance Wiener reliability estimator that self-calibrates a spatial-global RGB gate $g_{\\mathrm{rgb}} \\in [0,1]$ without privileged labels or scene-dependent thresholds, eliminate proprioceptive causal confusion in flow-matching action experts, enable 10 Hz-VLM / 50 Hz-Event asynchronous control, and introduce 3-line Action-Chunk Glide common-mode rejection (TG-CMR) against lighting strobes. Across four 500 Hz-subframe manipulation benchmarks, FlashVLA achieves 92.4 +/- 7.3% 3-seed grasp success on high-speed/dark interception (77.8 +/- 7.7% at 0.70 m/s vs. 4.4 +/- 3.8% for PUMA), 93.3% catching (100.0% semantic accuracy) on identical moving objects, 92.0% zero-shot 6.25 Hz strobe catching (100.0% dark-to-flash), and 66.7 +/- 9.9% on 3D gravity-accelerated ramps (6.4x PUMA).",
-        "link": "https://arxiv.org/abs/2612.14717v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.14717v1",
-        "published": "2026-12-09T10:16:18Z",
-        "updated": "2026-12-09T10:16:18Z",
+        "id": "2612.16123v1",
+        "title": "How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies",
+        "summary": "In vision-language-action (VLA) models, action chunking is a key technique for improving robotic manipulation capabilities. However, longer action chunks slow the model's response to new information, whereas shorter chunks are more prone to motion discontinuities due to mode switching.",
+        "summaryRaw": "In vision-language-action (VLA) models, action chunking is a key technique for improving robotic manipulation capabilities. However, longer action chunks slow the model's response to new information, whereas shorter chunks are more prone to motion discontinuities due to mode switching. Therefore, selecting the optimal chunk length remains a major challenge. Existing methods based on empirically selected chunk lengths constrain the performance and scalability of VLA models across different manipulation tasks during inference. To address this issue, we propose Interaction-Guided Action Chunking (IGAC), an adaptive action chunking strategy. This strategy determines the initial execution horizon based on the degree of disagreement among candidate actions and uses gripper feedback and wrist-view visual observations to drive a hidden semi-Markov model that adaptively adjusts the execution horizon. Results across multiple simulation environments and real robots demonstrate that our method significantly outperforms existing state-of-the-art methods. The source code and pretrained models will be publicly released upon acceptance.",
+        "link": "https://arxiv.org/abs/2612.16123v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.16123v1",
+        "published": "2026-12-10T04:53:33Z",
+        "updated": "2026-12-10T04:53:33Z",
         "authors": [
-          "Zizhe Wang",
-          "Yi Huang",
-          "Jia Deng",
-          "Jianing Li"
+          "Ruoyu Wang",
+          "Mingyu Ma",
+          "Xintong Liu",
+          "Shengyao Zhou",
+          "Ying Wang",
+          "Rui Qian",
+          "Dawen Tian",
+          "Wenqi Ren"
         ],
         "categories": [
           "cs.RO"
         ],
-        "score": 87,
+        "score": 100,
         "importanceLevel": "S",
         "lane": "VLA",
         "dimensionScores": {
           "relevance": 71,
-          "novelty": 11,
-          "impact": 11,
-          "practicality": 0,
+          "novelty": 6,
+          "impact": 21,
+          "practicality": 10,
           "coreAlignment": 34
         },
         "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models built on 10-30 Hz RGB cameras suffer severe motion blur, sensing-and-inference lag, and low-lig…",
-        "whyImportant": "命中VLA、机器人、新基准主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "VLA",
-          "机器人",
-          "新基准"
-        ],
-        "innovationPoints": [
-          "包含新基准或新数据评测"
-        ],
-        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "robotics"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation"
-        ]
-      },
-      {
-        "id": "2612.15210v1",
-        "title": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs",
-        "summary": "Vision-Language-Action (VLA) models bring the world knowledge of vision-language models (VLMs) to end-to-end autonomous driving, but they are pre-trained on 2D image-text alignment and encode little metric 3D structure. Existing methods provide geometry to the VLM either at the input level, as LiDAR or estimated depth, or at the feature…",
-        "summaryRaw": "Vision-Language-Action (VLA) models bring the world knowledge of vision-language models (VLMs) to end-to-end autonomous driving, but they are pre-trained on 2D image-text alignment and encode little metric 3D structure. Existing methods provide geometry to the VLM either at the input level, as LiDAR or estimated depth, or at the feature level, as the features of a frozen 3D foundation model. However, they share two drawbacks: the VLM receives geometry instead of learning it, and the external geometry source remains in the inference loop. GeoAuto instead supervises geometry at the output level: the VLM predicts a metric point map from its own visual tokens, and an occupancy expert predicts class-agnostic occupancy and its scene flow. The targets are built offline from LiDAR and 3D boxes, and all geometry heads are removed after training, so GeoAuto remains a camera-only VLA with the inputs and latency of its base model. In our ablation studies, output-level supervision improves planning at no inference cost, whereas input- and feature-level injection fail to improve planning despite adding 37-62% latency and nearly doubling memory usage. Moreover, output-level supervision is effective only when the target is class-agnostic and its gradients reach a fully trained vision encoder. GeoAuto achieves the best planning results among compared methods on nuScenes without ego status, the highest driving score on Bench2Drive, and the highest PDMS on NAVSIM.",
-        "link": "https://arxiv.org/abs/2612.15210v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.15210v1",
-        "published": "2026-12-09T16:01:04Z",
-        "updated": "2026-12-09T16:01:04Z",
-        "authors": [
-          "Feng Qiao",
-          "Wei Liu",
-          "Mingdian Liu",
-          "Chongruo Wu",
-          "Chenxi Lin",
-          "Qirui Wu",
-          "Jinyun Zhou",
-          "Yikai Wang"
-        ],
-        "categories": [
-          "cs.AI",
-          "cs.CV",
-          "cs.RO"
-        ],
-        "score": 86,
-        "importanceLevel": "S",
-        "lane": "VLA",
-        "dimensionScores": {
-          "relevance": 68,
-          "novelty": 12,
-          "impact": 15,
-          "practicality": 3,
-          "coreAlignment": 40
-        },
-        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models bring the world knowledge of vision-language models (VLMs) to end-to-end autonomous driving, bu…",
-        "whyImportant": "命中VLA、自动驾驶、通用框架主题，分类覆盖cs.AI / cs.CV，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "VLA",
-          "自动驾驶",
-          "通用框架"
-        ],
-        "innovationPoints": [
-          "提出具有跟踪价值的方法设计"
-        ],
-        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "category",
-          "general",
-          "robotics"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "GeoAuto: Output-Level Geometry Supervision for Driving VLAs"
-        ]
-      },
-      {
-        "id": "2612.15351v1",
-        "title": "Efficient Real-World RL Post-Training in OOD Environments",
-        "summary": "Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks. Real-world reinforcement learning (RL) is widely used to adapt such policies, but when the SFT policy rarely succeeds in the target environment, existing real-w…",
-        "summaryRaw": "Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks. Real-world reinforcement learning (RL) is widely used to adapt such policies, but when the SFT policy rarely succeeds in the target environment, existing real-world RL methods become inefficient and can fail to improve the policy. We study real-world RL in such out-of-distribution (OOD) target environments. Unlike most real-world RL methods, we collect no additional demonstrations in the OOD target environment, and instead reuse the demonstrations already collected for SFT. Our key insight is that the dynamics and the task progress captured by the demonstrations transfer to the OOD target environment even when the demonstrated actions do not. We propose DEPO, Dynamics-guided Exploration and Policy Optimization, which pretrains a dynamics model and a value function from the demonstrations, and uses both models to steer the exploration of the policy and to provide model-based gradients for optimizing flow-matching policies. On two contact-rich real-world tasks where the SFT policy has a near-zero success rate, DEPO reaches a success rate of 96.7% within 75 minutes of wall-clock training time and 73.3% within 54 minutes, while the strongest baseline reaches 56.7% and 13.3% with the same number of training episodes. Project page: https://um-arm-lab.github.io/DEPO/",
-        "link": "https://arxiv.org/abs/2612.15351v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.15351v1",
-        "published": "2026-12-09T17:36:19Z",
-        "updated": "2026-12-09T17:36:19Z",
-        "authors": [
-          "Fan Yang",
-          "Ziqian Wang",
-          "Jialan Wu",
-          "Dmitry Berenson"
-        ],
-        "categories": [
-          "cs.RO"
-        ],
-        "score": 76,
-        "importanceLevel": "S",
-        "lane": "VLA",
-        "dimensionScores": {
-          "relevance": 59,
-          "novelty": 7,
-          "impact": 12,
-          "practicality": 4,
-          "coreAlignment": 34
-        },
-        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task s…",
+        "summaryCn": "论文核心内容是：In vision-language-action (VLA) models, action chunking is a key technique for improving robotic manipulation capabilities.",
         "whyImportant": "命中VLA、机器人、真实实验主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
         "reasonTags": [
           "VLA",
@@ -2534,105 +1168,51 @@ window.PAPERS_SITE_DATA = {
         "duplicateRisk": "low",
         "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
         "retrievalGroups": [
-          "robotics"
+          "vla_core"
         ],
         "mergedCount": 1,
         "mergedTitles": [
-          "Efficient Real-World RL Post-Training in OOD Environments"
-        ]
-      }
-    ],
-    "wam": [
-      {
-        "id": "2612.15199v1",
-        "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
-        "summary": "Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each setup. The same numerical command can produce different visual consequences across embodiments, camera configurations, and control conventions, complicating both learning from heterogeneous robot data and adaptation to u…",
-        "summaryRaw": "Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each setup. The same numerical command can produce different visual consequences across embodiments, camera configurations, and control conventions, complicating both learning from heterogeneous robot data and adaptation to unfamiliar setups. We introduce DejaWorld, a framework for training and adapting action-conditioned video world models through in-context dynamics grounding. During training, DejaWorld learns to select relevant video-action examples from each query's setup and use them as context for prediction, enabling a shared model to learn across heterogeneous robot data. At inference time, the same mechanism enables in-context adaptation to unseen setups without parameter updates or dedicated calibration. Experiments show that prediction quality improves as experience accumulates during deployment. Policy experiments further show that DejaWorld improves task success by enabling a GPT-based vision-language policy to preview the visual consequences of candidate actions before deciding which to execute. DejaWorld thus extends world-model scaling beyond training, turning accumulated experience into more accurate predictions and better robot decisions.",
-        "link": "https://arxiv.org/abs/2612.15199v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.15199v1",
-        "published": "2026-12-09T15:55:27Z",
-        "updated": "2026-12-09T15:55:27Z",
-        "authors": [
-          "Zheng Cao",
-          "Yuncong Yang",
-          "Jiaben Chen",
-          "Kushaan Naskar",
-          "Haoyu Zhen",
-          "Chuang Gan"
-        ],
-        "categories": [
-          "cs.CV",
-          "cs.RO"
-        ],
-        "score": 88,
-        "importanceLevel": "S",
-        "lane": "WAM",
-        "dimensionScores": {
-          "relevance": 76,
-          "novelty": 7,
-          "impact": 9,
-          "practicality": 5,
-          "coreAlignment": 44
-        },
-        "oneSentenceSummary": "该论文是偏WAM的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each setup.",
-        "whyImportant": "命中WAM、机器人主题，分类覆盖cs.CV / cs.RO，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "WAM",
-          "机器人"
-        ],
-        "innovationPoints": [
-          "提出具有跟踪价值的方法设计"
-        ],
-        "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在WAM方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "robotics",
-          "wam_core"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding"
+          "How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies"
         ]
       },
       {
-        "id": "2612.15228v1",
-        "title": "RoboExam: A Shared-Task Benchmark for Robotic Components and Systems",
-        "summary": "Robotic agents increasingly integrate vision-language reasoning, action-outcome prediction, and robot control into interactive control loops. However, vision-language models (VLMs), action-conditioned world models (ACWMs), and robot policies are typically evaluated on separate benchmarks with different tasks and conditions.",
-        "summaryRaw": "Robotic agents increasingly integrate vision-language reasoning, action-outcome prediction, and robot control into interactive control loops. However, vision-language models (VLMs), action-conditioned world models (ACWMs), and robot policies are typically evaluated on separate benchmarks with different tasks and conditions. This makes it difficult to compare their task-specific strengths and trace how component outputs inform execution. We therefore introduce RoboExam, a benchmark and evaluation toolkit with three simulation tracks for VLM agents, ACWMs, and robot policies. The tracks share manipulation tasks and evaluation conditions while retaining track-specific inputs and metrics. RoboExam comprises 24 manipulation tasks on a dual-arm platform, 2,400 training demonstrations, and 600 shared simulation evaluation cases under five conditions: in-distribution, visual, semantic, and behavioral variation, and failure recovery. A fourth track evaluates real-robot deployment. To study how forecasts are used within a system, we build a hybrid agent combining VLM reasoning, robotic skill execution, and an optional ACWM forecasting tool. Across tracks, VLM agents and robot policies excel on different tasks, and visual variation is the condition that most affects policies, ACWMs, and the hybrid agent. Decision replay shows that even with ground-truth futures, the agent rarely attains the local goal after a failed plan, even at states where an executable repair is known to exist.",
-        "link": "https://arxiv.org/abs/2612.15228v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.15228v1",
-        "published": "2026-12-09T16:17:02Z",
-        "updated": "2026-12-09T16:17:02Z",
+        "id": "2612.15996v1",
+        "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+        "summary": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computa…",
+        "summaryRaw": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computation during training and inference. We propose \\textbf{Edge-Expert VLA (EE-VLA)}, an efficient and scalable framework that preserves the host VLA's original vision--language pathway while assigning lightweight visual experts to additional cameras. Each expert extracts a single compact token that directly conditions action generation, reducing visual encoding and action-side costs while bypassing the large VLM. These decoupled experts can operate in parallel with the host VLA's vision--language processing or be deployed near their respective cameras to further reduce central computational load. Across three manipulation benchmarks using GR00T N1.7 and $π_{0.5}$ models, EE-VLA achieves comparable or improved performance over conventional full multi-view processing. On RoboCasa-GR1-Tabletop-Tasks, five-camera EE-VLA achieves 66.3\\% success rate with GR00T N1.7, compared with 66.1\\% for conventional processing and 51.2\\% for the single-camera baseline. With $π_{0.5}$, EE-VLA achieves 59.2\\% versus 45.2\\% for conventional processing. Scaling from one to five cameras increases inference FLOPs by only 25.0\\% with EE-VLA, compared with 214.5\\% conventionally, while also reducing training costs and inference latency. Further analyses reveal how complementary viewpoints improve robustness to camera disruptions and policy learning efficiency, and characterize the contribution of individual views to action prediction. Overall, EE-VLA provides a scalable approach to leveraging multi-view perception in VLA models with substantially reduced computational overhead.",
+        "link": "https://arxiv.org/abs/2612.15996v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.15996v1",
+        "published": "2026-12-10T02:04:45Z",
+        "updated": "2026-12-10T02:04:45Z",
         "authors": [
-          "Weimin Ouyang",
-          "Jixian Wu",
-          "Ziyi Wang",
-          "Yi Zhang",
-          "Xiaobao Wei",
-          "Hao Jiang",
-          "Bohua Zhang",
-          "Yichen Guo"
+          "Sohyun An",
+          "Jieyu Lin",
+          "Anxhelo Diko",
+          "Ziyun Li",
+          "Vikas Natesh",
+          "Gianmarco Ottavi",
+          "Ennio Salemi",
+          "Cho-Jui Hsieh"
         ],
         "categories": [
-          "cs.RO"
+          "cs.CV",
+          "cs.AI"
         ],
-        "score": 82,
+        "score": 94,
         "importanceLevel": "S",
-        "lane": "WAM",
+        "lane": "VLA",
         "dimensionScores": {
-          "relevance": 65,
-          "novelty": 12,
+          "relevance": 75,
+          "novelty": 11,
           "impact": 6,
-          "practicality": 5,
-          "coreAlignment": 31
+          "practicality": 8,
+          "coreAlignment": 34
         },
-        "oneSentenceSummary": "该论文是偏WAM的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Robotic agents increasingly integrate vision-language reasoning, action-outcome prediction, and robot control into interactive cont…",
-        "whyImportant": "命中WAM、机器人、新基准主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robo…",
+        "whyImportant": "命中VLA、机器人、新基准主题，分类覆盖cs.CV / cs.AI，并体现较强的新颖性与影响潜力。",
         "reasonTags": [
-          "WAM",
+          "VLA",
           "机器人",
           "新基准"
         ],
@@ -2641,165 +1221,53 @@ window.PAPERS_SITE_DATA = {
         ],
         "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
         "duplicateRisk": "low",
-        "dedupeNote": "该论文在WAM方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
         "retrievalGroups": [
-          "robotics",
-          "wam_core"
+          "vla_core"
         ],
         "mergedCount": 1,
         "mergedTitles": [
-          "RoboExam: A Shared-Task Benchmark for Robotic Components and Systems"
+          "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models"
         ]
       },
       {
-        "id": "2612.15177v1",
-        "title": "Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data",
-        "summary": "World action models jointly learn visual dynamics and robot actions, providing a foundation for robotic manipulation. As human and robot datasets expand, incorporating new interaction experience requires addressing differences in data quality and supervision.",
-        "summaryRaw": "World action models jointly learn visual dynamics and robot actions, providing a foundation for robotic manipulation. As human and robot datasets expand, incorporating new interaction experience requires addressing differences in data quality and supervision. We present Atom-0.5, a world action model developed through two stages of continual pretraining on human and robot data. Our Atom-Cur pipeline screens visual quality, motion consistency across modalities, and videoand instruction alignment. The two stages use approximately 6,100 hours of data in total from 14 datasets spanning human egocentric videos, real robot data, and simulation data, with historical data accounting for 15% of the duration in each stage. Video and action experts interact through joint attention and learn visual dynamics and continuous control using flow matching. For tasks where current observations do not reveal completed interactions, we introduce a Memory Module that stores subtask descriptions paired with key observations, allowing the planner to predict the current subtask using interaction history. An auxiliary Progress Head estimates normalized demonstration progress and provides progress supervision to the history representation shared with the actionbranch. Temporal rewind augmentation assigns decreasing progress targets to reversed segments to reduce reliance on sequence position for progress prediction.Evaluations on four simulation benchmarks and real robotic platforms demonstrate strong performance across diverse manipulation tasks.",
-        "link": "https://arxiv.org/abs/2612.15177v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.15177v1",
-        "published": "2026-12-09T15:44:33Z",
-        "updated": "2026-12-09T15:44:33Z",
+        "id": "2612.17024v1",
+        "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+        "summary": "Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging. Existing runtime safety filters typically enforce geometric constraints by minimizing deviations from nominal actions, yet lack explicit guidance for advancing the…",
+        "summaryRaw": "Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging. Existing runtime safety filters typically enforce geometric constraints by minimizing deviations from nominal actions, yet lack explicit guidance for advancing the task when those actions are obstructed. To address this limitation, we propose DoS-VLA, a two-stage framework comprising task-guided safety teacher construction and event-aware policy distillation. In the first stage, the teacher incorporates stage-dependent geometric goals into a control barrier function-based quadratic program to promote task progress under safety constraints. A reinforcement learning policy adaptively adjusts the guidance strength to balance adherence to nominal actions with progress toward these goals. In the second stage, event-aware flow matching distills the teacher's executed actions from successful, collision-free trajectories into a VLA student. The resulting student generates actions directly from observations and language instructions, without requiring privileged geometric information or online safety optimization. On SafeLIBERO, the adaptive teacher achieves a $64.25\\%$ safe success rate (SSR) across 32 task--level configurations. Event-aware sampling achieves $66.94\\%$ student SSR, compared with $64.50\\%$ for uniform sampling, while attaining an $81.00\\%$ task success rate.",
+        "link": "https://arxiv.org/abs/2612.17024v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.17024v1",
+        "published": "2026-12-10T16:15:30Z",
+        "updated": "2026-12-10T16:15:30Z",
         "authors": [
-          "Xiaoquan Sun",
-          "Dongchen Zheng",
-          "Junyang Zheng",
-          "Xinyu Tong",
-          "Can Chen",
-          "Jiayu Chen"
-        ],
-        "categories": [
-          "cs.RO"
-        ],
-        "score": 96,
-        "importanceLevel": "S",
-        "lane": "WAM",
-        "dimensionScores": {
-          "relevance": 55,
-          "novelty": 27,
-          "impact": 13,
-          "practicality": 7,
-          "coreAlignment": 26
-        },
-        "oneSentenceSummary": "该论文是偏WAM的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：World action models jointly learn visual dynamics and robot actions, providing a foundation for robotic manipulation.",
-        "whyImportant": "命中WAM、机器人、新基准、通用框架主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "WAM",
-          "机器人",
-          "新基准",
-          "通用框架"
-        ],
-        "innovationPoints": [
-          "包含新基准或新数据评测",
-          "涉及新的训练或预训练范式",
-          "提供真实场景实验验证"
-        ],
-        "noveltyVerdict": "创新信号强，像是带新范式或新基准的工作。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在WAM方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "robotics",
-          "wam_core"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data"
-        ]
-      },
-      {
-        "id": "2612.15069v1",
-        "title": "Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models",
-        "summary": "Egocentric human video is becoming an increasingly abundant source of manipulation data, yet its value for robot learning remains poorly understood. Existing studies establish that egocentric pretraining benefits robot policies and that the benefit grows with scale, but they differ in how the data is used, which makes it difficult to det…",
-        "summaryRaw": "Egocentric human video is becoming an increasingly abundant source of manipulation data, yet its value for robot learning remains poorly understood. Existing studies establish that egocentric pretraining benefits robot policies and that the benefit grows with scale, but they differ in how the data is used, which makes it difficult to determine what drives the benefit and how it compares with that of robot data. We therefore first determine how egocentric data should be used, through a controlled study of egocentric pretraining for world action models that varies one design choice at a time under a fixed model and robot post-training protocol. The study covers two aspects, how human actions should be represented and what role egocentric video plays, including the reference frame of actions, joint supervision, video-only pretraining, human appearance, and camera motion. We then apply the resulting recipe at scale, pretraining on 17.5k hours of egocentric data, and compare it against pretraining on 8.3k hours of robot data with the same number of training samples on LIBERO-Plus and RoboTwin. Without any robot data, egocentric pretraining achieves about 90% of the improvement that robot pretraining provides over training from scratch.",
-        "link": "https://arxiv.org/abs/2612.15069v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.15069v1",
-        "published": "2026-12-09T14:31:40Z",
-        "updated": "2026-12-09T14:31:40Z",
-        "authors": [
-          "Kaiwen Song",
-          "Tenghui Wang",
-          "Kerui Ren",
-          "Yuping He",
-          "Jinkai Cui",
-          "Haoyu Guo",
-          "Chunhua Shen",
-          "Tao Lu"
-        ],
-        "categories": [
-          "cs.RO"
-        ],
-        "score": 58,
-        "importanceLevel": "A",
-        "lane": "WAM",
-        "dimensionScores": {
-          "relevance": 46,
-          "novelty": 12,
-          "impact": 6,
-          "practicality": 0,
-          "coreAlignment": 26
-        },
-        "oneSentenceSummary": "该论文是偏WAM的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Egocentric human video is becoming an increasingly abundant source of manipulation data, yet its value for robot learning remains p…",
-        "whyImportant": "命中WAM、机器人主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
-        "reasonTags": [
-          "WAM",
-          "机器人"
-        ],
-        "innovationPoints": [
-          "涉及新的训练或预训练范式"
-        ],
-        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
-        "duplicateRisk": "low",
-        "dedupeNote": "该论文在WAM方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
-        "retrievalGroups": [
-          "robotics",
-          "wam_core"
-        ],
-        "mergedCount": 1,
-        "mergedTitles": [
-          "Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models"
-        ]
-      },
-      {
-        "id": "2612.14443v1",
-        "title": "Dynamics-Supervised Continuous Action Learning",
-        "summary": "Robot imitation learning typically supervises discrete action samples, whereas physical execution is a continuous dynamical process. This raises a fundamental question: should policies learn continuous action dynamics instead, and at which level should continuity enter action learning?",
-        "summaryRaw": "Robot imitation learning typically supervises discrete action samples, whereas physical execution is a continuous dynamical process. This raises a fundamental question: should policies learn continuous action dynamics instead, and at which level should continuity enter action learning? Existing continuous action learning introduces continuity at either the representation level, restricting expressiveness to preset function families, or the generation level, where sequential numerical integration incurs latency and error accumulation. We propose Dynamics-Supervised Continuous Action Learning (DSAL), positing continuous dynamical evolution as a more fundamental learning object than discrete samples and placing continuity at the supervision level for the first time. Modeling action evolution with an ordinary differential equation, DSAL uses its closed-form analytic solution as integration-error-free supervision at arbitrary query times. This removes basis constraints and sequential integration, enabling general policies to learn the solution map and generate action chunks in parallel via a batched forward pass. Across visuomotor, vision-language-action, and world action models in simulation, DSAL achieves the highest standard success rate, improves mean success rate under distribution shift by up to 19.00 percentage points, cuts training cost by 48.6%, accelerates action-head inference by 8.93x-12.56x, and leads in convergence, data and parameter efficiency, and smoothness. Extensive real-robot experiments further confirm joint gains in success rate, speed, and trajectory quality; ablations validate our design, and mechanistic analyses confirm that DSAL enables policies to learn continuous dynamics.",
-        "link": "https://arxiv.org/abs/2612.14443v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.14443v1",
-        "published": "2026-12-09T06:46:00Z",
-        "updated": "2026-12-09T06:46:00Z",
-        "authors": [
-          "Qishen Wang",
-          "Jisong Cai",
-          "Yitian Liu",
-          "Zanxin Chen",
-          "Hengtao Li",
-          "Pengxiang Ding",
-          "Dahua Lin",
-          "Weinan Zhang"
+          "Diyuan Hou",
+          "Yifan Tang",
+          "Zhicheng Li",
+          "MingMing Yu",
+          "Yuxin Lin",
+          "Jiabin Lou",
+          "Jie Luo",
+          "Zhaoxin Fan"
         ],
         "categories": [
           "cs.RO",
           "cs.AI"
         ],
-        "score": 48,
-        "importanceLevel": "A",
-        "lane": "Both",
+        "score": 89,
+        "importanceLevel": "S",
+        "lane": "VLA",
         "dimensionScores": {
-          "relevance": 42,
-          "novelty": 6,
+          "relevance": 78,
+          "novelty": 7,
           "impact": 9,
-          "practicality": 0,
-          "coreAlignment": 29
+          "practicality": 4,
+          "coreAlignment": 37
         },
-        "oneSentenceSummary": "该论文是偏VLA/WAM的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：Robot imitation learning typically supervises discrete action samples, whereas physical execution is a continuous dynamical process.",
-        "whyImportant": "命中VLA、WAM、机器人主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while mainta…",
+        "whyImportant": "命中VLA、机器人主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
         "reasonTags": [
           "VLA",
-          "WAM",
           "机器人"
         ],
         "innovationPoints": [
@@ -2807,51 +1275,269 @@ window.PAPERS_SITE_DATA = {
         ],
         "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
         "duplicateRisk": "low",
-        "dedupeNote": "该论文在Both方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
         "retrievalGroups": [
-          "wam_core"
+          "vla_core"
         ],
         "mergedCount": 1,
         "mergedTitles": [
-          "Dynamics-Supervised Continuous Action Learning"
+          "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models"
         ]
       },
       {
-        "id": "2612.14844v1",
-        "title": "PAD-WAM: Predict As Needed in World Action Model",
-        "summary": "In World-Action Models (WAMs), action generation is typically coupled with future prediction. However, it remains unclear whether every prediction benefits action generation.",
-        "summaryRaw": "In World-Action Models (WAMs), action generation is typically coupled with future prediction. However, it remains unclear whether every prediction benefits action generation. Future generation, especially future video generation, is computationally expensive and can introduce misleading information into control when prediction accuracy is limited. More essentially, if a policy can selectively invoke predictions when they are most informative, much like human decision-making, it is more likely to capture task-relevant information while avoiding unnecessary computation. To this end, we introduce Predict As Needed (PAD), which jointly learns when to predict and how to act within a shared WAM. A lightweight gating module uses current-state features to route between a frozen predictive branch and a direct branch equipped with trainable visual and action adapters, prior to future or action denoising. The gate and adapters are trained from shared returns on mixed-policy trajectories, with online action distillation from the predictive branch supporting direct control. On LIBERO-Plus, PAD achieves 73.7% success versus 68.4% for always-predict Fast-WAM-IDM, only invoking prediction on 58.9% of executed action chunks, leading to a 1.35x inference speedup over Fast-WAM-IDM. Across two long-horizon real-world precise manipulation tasks, PAD achieves 46.7% average success including unseen tests, exceeding Fast-WAM-IDM by 32.3 percentage points. These results support jointly adapting prediction allocation and direct control for efficient, robust manipulation.",
-        "link": "https://arxiv.org/abs/2612.14844v1",
-        "pdfLink": "https://arxiv.org/pdf/2612.14844v1",
-        "published": "2026-12-09T11:57:37Z",
-        "updated": "2026-12-09T11:57:37Z",
+        "id": "2612.16438v1",
+        "title": "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models",
+        "summary": "Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation. However, their visual representations often lack explicit modeling and supervision of 3D spatial structure and geometric relations, which results in degraded performance under environmental perturbations and insufficient precision…",
+        "summaryRaw": "Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation. However, their visual representations often lack explicit modeling and supervision of 3D spatial structure and geometric relations, which results in degraded performance under environmental perturbations and insufficient precision for contact-rich, fine-grained tasks. While recent geometry-aware VLA methods incorporate geometric information into policy learning, they are often tightly coupled to backbone-specific architectures and cannot be easily adapted to different base VLAs. To address this limitation, we introduce GeoRefiner, a geometry-conditioned plug-and-play framework for inference-time action refinement. It leverages task-relevant geometric features to predict residual action corrections and employs a staged training strategy that progressively establishes geometry-aware representations and enables lightweight adaptation to new systems. Extensive experiments across multiple benchmarks and diverse base VLA models demonstrate that GeoRefiner consistently improves performance and can be adapted across architectures with limited additional training.",
+        "link": "https://arxiv.org/abs/2612.16438v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.16438v1",
+        "published": "2026-12-10T09:39:50Z",
+        "updated": "2026-12-10T09:39:50Z",
         "authors": [
-          "Jun Sun",
-          "Hao Guo",
-          "Wanjun Cao",
-          "Jiaao Li",
-          "Yunfeng Wu",
-          "Ning Liu",
-          "Liang Dong",
-          "Liwei Xu"
+          "Haijier Chen",
+          "Shoujian Zhang",
+          "Xiaoquan Sun",
+          "Bo Chen",
+          "Ziyi Ding",
+          "Jiahui Chen",
+          "Jiarun Zhu",
+          "Huanzhang Hu"
         ],
         "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "score": 91,
+        "importanceLevel": "S",
+        "lane": "VLA",
+        "dimensionScores": {
+          "relevance": 75,
+          "novelty": 11,
+          "impact": 11,
+          "practicality": 0,
+          "coreAlignment": 34
+        },
+        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation.",
+        "whyImportant": "命中VLA、机器人、新基准、通用框架主题，分类覆盖cs.CV / cs.AI，并体现较强的新颖性与影响潜力。",
+        "reasonTags": [
+          "VLA",
+          "机器人",
+          "新基准",
+          "通用框架"
+        ],
+        "innovationPoints": [
+          "包含新基准或新数据评测"
+        ],
+        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+        "duplicateRisk": "low",
+        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "retrievalGroups": [
+          "vla_core"
+        ],
+        "mergedCount": 1,
+        "mergedTitles": [
+          "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models"
+        ]
+      },
+      {
+        "id": "2612.16461v1",
+        "title": "Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control",
+        "summary": "Monolithic vision-language-action (VLA) models keep a multi-billion-parameter decoder inside the control loop, where batch-one DRAM bandwidth bounds the decision rate: a 3B-parameter FP16 autoregressive decoder on a 68 GB/s edge module needs at least 353 ms for one four-token command. Vision-Predictor-Action (VPA) and Aero-VPA remove lan…",
+        "summaryRaw": "Monolithic vision-language-action (VLA) models keep a multi-billion-parameter decoder inside the control loop, where batch-one DRAM bandwidth bounds the decision rate: a 3B-parameter FP16 autoregressive decoder on a 68 GB/s edge module needs at least 353 ms for one four-token command. Vision-Predictor-Action (VPA) and Aero-VPA remove language decoding from the loop and run a sub-20M-parameter latent predictor with a two-step flow-matching solver, but their preprints show that such a loop is neither a semantic planner nor safe without a deterministic shield. We therefore treat VPA as a subcortical-cerebellar co-processor and specify the rest of the brain around it. We contribute (i) Brain-VPA, a unified eight-part cortico-cerebellar architecture with an end-to-end multi-rate dataflow, explicit tensor interfaces, a three-bus asynchronous contract, and a bandwidth-schedulability condition for the whole pipeline; (ii) a sharp-wave-ripple-inspired offline consolidation loop that distills cortex-solved recoveries into skill-gated cerebellar primitives with exact non-interference and into verified finite-state rules for the basal ganglia; (iii) a hypothalamic allostasis governor that enters energy, thermal and compute budgets into the runtime objective as barrier constraints and gives a compute-aware safe-speed bound; and (iv) remedies for VPA's open issues (multi-milestone phase resets, the mini-batch VICReg rank floor, copycat causal confusion, sim-to-real transfer) and for two integration bottlenecks (cross-frequency jitter, shield-versus-replanning arbitration). The paper reports no new robot or training experiments and closes with a pre-registered evaluation protocol.",
+        "link": "https://arxiv.org/abs/2612.16461v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.16461v1",
+        "published": "2026-12-10T09:55:24Z",
+        "updated": "2026-12-10T09:55:24Z",
+        "authors": [
+          "Yeonseok Lee"
+        ],
+        "categories": [
+          "cs.RO",
+          "cs.AI"
+        ],
+        "score": 86,
+        "importanceLevel": "S",
+        "lane": "VLA",
+        "dimensionScores": {
+          "relevance": 65,
+          "novelty": 11,
+          "impact": 12,
+          "practicality": 7,
+          "coreAlignment": 37
+        },
+        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：Monolithic vision-language-action (VLA) models keep a multi-billion-parameter decoder inside the control loop, where batch-one DRAM…",
+        "whyImportant": "命中VLA、机器人、新基准、通用框架主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+        "reasonTags": [
+          "VLA",
+          "机器人",
+          "新基准",
+          "通用框架"
+        ],
+        "innovationPoints": [
+          "提出具有跟踪价值的方法设计"
+        ],
+        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+        "duplicateRisk": "low",
+        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "retrievalGroups": [
+          "vla_core"
+        ],
+        "mergedCount": 1,
+        "mergedTitles": [
+          "Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control"
+        ]
+      },
+      {
+        "id": "2612.16579v1",
+        "title": "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation",
+        "summary": "A dexterous hand can change how it holds a tool after picking it up, and tool use often requires it: a claw hammer picked for striking must be rotated in the hand before it can pry, closed scissors must be opened before cutting, and a pencil held eraser-end forward must be flipped before writing. Task-oriented grasping chooses a grasp on…",
+        "summaryRaw": "A dexterous hand can change how it holds a tool after picking it up, and tool use often requires it: a claw hammer picked for striking must be rotated in the hand before it can pry, closed scissors must be opened before cutting, and a pencil held eraser-end forward must be flipped before writing. Task-oriented grasping chooses a grasp once, before the pick; in-hand reorientation is given its goal. Neither judges whether the grasp already in the hand fits the instructed use. We study task-conditioned in-hand regrasping: given the use and the current grasp, judge whether the grasp affords the use, and if not, change it in hand. We present REUSE (REgrasping for USE) and a simulated benchmark with three tools. A vision-language model (VLM), fine-tuned on grasp states labeled by simulator predicates, makes the judgment from a third-person and a wrist view; reinforcement-learning teachers, chained backward from the final use, pick, regrasp, and use the tools; and the regrasp is distilled into a vision-language-action (VLA) policy. We test the step by the use that follows it. From grasps that a teacher delivers, using the tool directly succeeds from 50.2% of the hammer and 46.7% of the pencil starts, and always regrasping from 50.0% and 44.3%; judging first raises this to 99.7% and 89.7%, within 1.3 points of an oracle decision. The hammer is always delivered in the strike grasp, so the instruction alone decides; the pencil grasp must be read from the images, and without the wrist view the pencil falls to 42.8%. When the VLA takes the step by itself, the use succeeds from 97.0% and 75.9%. For scissors, whose regrasp is harmless when it is not needed, always opening the jaw is best (98.9% against 94.3% without the step). A general-purpose multimodal model answers 28.9% of the planner's test questions, the planner 77.1%.",
+        "link": "https://arxiv.org/abs/2612.16579v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.16579v1",
+        "published": "2026-12-10T11:38:35Z",
+        "updated": "2026-12-10T11:38:35Z",
+        "authors": [
+          "Wolin Liang",
+          "Yirui Yuan",
+          "Chenxu Zhang",
+          "Zhoutou Liu",
+          "Yang Gao",
+          "Zhanpeng Jin"
+        ],
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.CV",
+          "cs.LG"
+        ],
+        "score": 81,
+        "importanceLevel": "S",
+        "lane": "VLA",
+        "dimensionScores": {
+          "relevance": 65,
+          "novelty": 11,
+          "impact": 19,
+          "practicality": 0,
+          "coreAlignment": 42
+        },
+        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：A dexterous hand can change how it holds a tool after picking it up, and tool use often requires it: a claw hammer picked for strik…",
+        "whyImportant": "命中VLA、机器人、新基准、通用框架主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+        "reasonTags": [
+          "VLA",
+          "机器人",
+          "新基准",
+          "通用框架"
+        ],
+        "innovationPoints": [
+          "包含新基准或新数据评测"
+        ],
+        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+        "duplicateRisk": "low",
+        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "retrievalGroups": [
+          "vla_core"
+        ],
+        "mergedCount": 1,
+        "mergedTitles": [
+          "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation"
+        ]
+      },
+      {
+        "id": "2612.16444v1",
+        "title": "FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models",
+        "summary": "Robotic manipulation requires precise visual detail and broader scene context, yet their relevance shifts across camera views as a task unfolds. Vision-language-action (VLA) models typically pass dense visual tokens from every view to the policy backbone at each planning step, incurring computation for both task-relevant evidence and red…",
+        "summaryRaw": "Robotic manipulation requires precise visual detail and broader scene context, yet their relevance shifts across camera views as a task unfolds. Vision-language-action (VLA) models typically pass dense visual tokens from every view to the policy backbone at each planning step, incurring computation for both task-relevant evidence and redundant regions. We present FocalRoute, a task-conditioned visual routing framework that balances explicit detail with compressed context. A Visual Token Selector branch jointly selects task-relevant visual tokens across views, while a Visual Token Aggregator branch combines all valid visual tokens into a small set of aggregated tokens, retaining a path to information beyond the selected regions. At each planning step, FocalRoute reallocates a fixed visual budget across views based on the current observation and instruction. Offline semantic annotations calibrate the selection budget and supervise the Selector, while the Aggregator learns from action prediction. With 64 and 128 visual tokens, FocalRoute-equipped $π_{0.5}$ achieves 95.60% and 97.05% success on LIBERO, respectively. On an NVIDIA RTX 4090, their measured end-to-end inference latencies are 15.57 and 16.76 ms, compared with 27.39 ms for the uncompressed 512-visual-token policy, yielding $1.76\\times$ and $1.63\\times$ speedups, respectively.",
+        "link": "https://arxiv.org/abs/2612.16444v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.16444v1",
+        "published": "2026-12-10T09:42:20Z",
+        "updated": "2026-12-10T09:42:20Z",
+        "authors": [
+          "Shenli Zheng",
+          "Yu Zhong",
+          "Jiacheng Yang",
+          "Rongyu Zhang",
+          "Zhou Fang",
+          "Enyu Li",
+          "Peiwen Lin",
+          "Chuang Wang"
+        ],
+        "categories": [
+          "cs.CV",
           "cs.RO"
         ],
-        "score": 61,
-        "importanceLevel": "A",
-        "lane": "WAM",
+        "score": 84,
+        "importanceLevel": "S",
+        "lane": "VLA",
         "dimensionScores": {
-          "relevance": 41,
+          "relevance": 78,
           "novelty": 6,
-          "impact": 12,
-          "practicality": 8,
-          "coreAlignment": 26
+          "impact": 9,
+          "practicality": 0,
+          "coreAlignment": 37
         },
-        "oneSentenceSummary": "该论文是偏WAM的重点候选，值得优先阅读。",
-        "summaryCn": "论文核心内容是：In World-Action Models (WAMs), action generation is typically coupled with future prediction.",
-        "whyImportant": "命中WAM、机器人、真实实验主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：Robotic manipulation requires precise visual detail and broader scene context, yet their relevance shifts across camera views as a…",
+        "whyImportant": "命中VLA、机器人主题，分类覆盖cs.CV / cs.RO，并体现较强的新颖性与影响潜力。",
         "reasonTags": [
+          "VLA",
+          "机器人"
+        ],
+        "innovationPoints": [
+          "提出具有跟踪价值的方法设计"
+        ],
+        "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+        "duplicateRisk": "low",
+        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "retrievalGroups": [
+          "vla_core"
+        ],
+        "mergedCount": 1,
+        "mergedTitles": [
+          "FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models"
+        ]
+      },
+      {
+        "id": "2612.17132v1",
+        "title": "Real-Time VLAs with World Model Foresight",
+        "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment.",
+        "summaryRaw": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
+        "link": "https://arxiv.org/abs/2612.17132v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.17132v1",
+        "published": "2026-12-10T17:13:33Z",
+        "updated": "2026-12-10T17:13:33Z",
+        "authors": [
+          "Kangye Ji",
+          "Lei Bai",
+          "Huanan Liu",
+          "Ye Li",
+          "Hanyun Cui",
+          "Liuyang Song",
+          "Chenglei Wu",
+          "Hongbo Zhang"
+        ],
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.CV"
+        ],
+        "score": 78,
+        "importanceLevel": "S",
+        "lane": "VLA",
+        "dimensionScores": {
+          "relevance": 65,
+          "novelty": 7,
+          "impact": 18,
+          "practicality": 0,
+          "coreAlignment": 40
+        },
+        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control.",
+        "whyImportant": "命中VLA、WAM、机器人、真实实验主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+        "reasonTags": [
+          "VLA",
           "WAM",
           "机器人",
           "真实实验"
@@ -2861,34 +1547,3309 @@ window.PAPERS_SITE_DATA = {
         ],
         "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
         "duplicateRisk": "low",
-        "dedupeNote": "该论文在WAM方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
         "retrievalGroups": [
-          "robotics",
-          "wam_core"
+          "vla_core"
         ],
         "mergedCount": 1,
         "mergedTitles": [
-          "PAD-WAM: Predict As Needed in World Action Model"
+          "Real-Time VLAs with World Model Foresight"
+        ]
+      },
+      {
+        "id": "2612.16706v1",
+        "title": "Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning",
+        "summary": "Vision-language-action (VLA) policies must keep acquiring skills after deployment, but fine-tuning them on a new task can erase the skills they already have. We present, to the best of our knowledge, the first study of weight-space programming (WSP) for continual learning of VLA manipulation policies, in which a language-model agent read…",
+        "summaryRaw": "Vision-language-action (VLA) policies must keep acquiring skills after deployment, but fine-tuning them on a new task can erase the skills they already have. We present, to the best of our knowledge, the first study of weight-space programming (WSP) for continual learning of VLA manipulation policies, in which a language-model agent reads and edits network weights directly. In our learn-then-edit method, ALTER (Agent-Led Tuning-free Editing for Robots), gradient-based LoRA fine-tuning learns the new task; an LLM agent, GPT-6 Astra, then writes a short, gradient-free program that keeps the low-rank update active on new-task inputs and suppresses it on old-task inputs, using seven tools and a fixed budget of closed-loop practice rollouts. On $π_{0.5}$ with LIBERO-PRO tasks that swap the objects of a known instruction, LoRA raises new-task success from 20.0% to 73.7% but lowers old-task success from 97.5% to 26.0%. In four independent agent sessions of under one hour each, editing cuts this forgetting by 88-94%. Fixed editing programs retain 30-58 points more old-task success than EWC-, O-LoRA- and InfLoRA-style training at comparable new-task success, and the effect holds across tasks, seeds and a two-task sequence.",
+        "link": "https://arxiv.org/abs/2612.16706v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.16706v1",
+        "published": "2026-12-10T13:03:37Z",
+        "updated": "2026-12-10T13:03:37Z",
+        "authors": [
+          "Zirui Li",
+          "Zhiqi Mao",
+          "Dongming Wu",
+          "Qihang Huang",
+          "Yangang Ren",
+          "Boyu Ma",
+          "Ziwei Liu",
+          "Chen Lv"
+        ],
+        "categories": [
+          "cs.RO"
+        ],
+        "score": 77,
+        "importanceLevel": "S",
+        "lane": "VLA",
+        "dimensionScores": {
+          "relevance": 62,
+          "novelty": 10,
+          "impact": 6,
+          "practicality": 5,
+          "coreAlignment": 34
+        },
+        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：Vision-language-action (VLA) policies must keep acquiring skills after deployment, but fine-tuning them on a new task can erase the…",
+        "whyImportant": "命中VLA、机器人主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+        "reasonTags": [
+          "VLA",
+          "机器人"
+        ],
+        "innovationPoints": [
+          "提出具有跟踪价值的方法设计"
+        ],
+        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+        "duplicateRisk": "low",
+        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "retrievalGroups": [
+          "vla_core"
+        ],
+        "mergedCount": 1,
+        "mergedTitles": [
+          "Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning"
+        ]
+      },
+      {
+        "id": "2612.17206v1",
+        "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+        "summary": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-…",
+        "summaryRaw": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-conditioned control. We present WarpGeo-VLA, which combines VLA instruction understanding with geometric prediction and action refinement. To support future prediction under large UAV viewpoint changes, we use current depth and a VLA motion proposal to warp the observed RGB image into a candidate future view. A shared geometric backbone estimates current depth and processes the warped view together with instruction-conditioned action tokens transferred from the VLA. The future stream jointly predicts depth and updates these tokens to generate a refined action chunk. Joint action and depth supervision connects instruction-conditioned control with future geometric reasoning. On UAV-Flow-Sim, WarpGeo-VLA achieves 83.88% overall SR and 82.34% mean SR, outperforming the previous state-of-the-art method WorldVLN by 5.86 and 8.96 percentage points, respectively. On IndoorUAV-VLA, it achieves 61.13% SR and 21.28% NDTW, improving over WorldVLN by 19.37 and 7.80 points, respectively. Ablations and qualitative analyses support the benefits of geometric prediction and action refinement, while training curves show faster convergence.",
+        "link": "https://arxiv.org/abs/2612.17206v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.17206v1",
+        "published": "2026-12-10T17:59:09Z",
+        "updated": "2026-12-10T17:59:09Z",
+        "authors": [
+          "Le Liu",
+          "Yuhang Yang",
+          "Xuan Gao",
+          "Zefan Tian",
+          "Yiheng Zhang",
+          "Yuteng Ye",
+          "Xueqiang Lv",
+          "Di Xu"
+        ],
+        "categories": [
+          "cs.RO"
+        ],
+        "score": 74,
+        "importanceLevel": "A",
+        "lane": "Both",
+        "dimensionScores": {
+          "relevance": 51,
+          "novelty": 12,
+          "impact": 14,
+          "practicality": 3,
+          "coreAlignment": 31
+        },
+        "oneSentenceSummary": "该论文是偏VLA/WAM的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences.",
+        "whyImportant": "命中VLA、WAM、机器人、通用框架主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+        "reasonTags": [
+          "VLA",
+          "WAM",
+          "机器人",
+          "通用框架"
+        ],
+        "innovationPoints": [
+          "提出具有跟踪价值的方法设计"
+        ],
+        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+        "duplicateRisk": "low",
+        "dedupeNote": "该论文在Both方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "retrievalGroups": [
+          "vla_core"
+        ],
+        "mergedCount": 1,
+        "mergedTitles": [
+          "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation"
+        ]
+      },
+      {
+        "id": "2612.17172v1",
+        "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+        "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation.",
+        "summaryRaw": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
+        "link": "https://arxiv.org/abs/2612.17172v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.17172v1",
+        "published": "2026-12-10T17:37:58Z",
+        "updated": "2026-12-10T17:37:58Z",
+        "authors": [
+          "Ruiyang Si",
+          "Guodong Lv",
+          "Jiayu Huang",
+          "Haoqing Wang",
+          "Xiaoyi Zhang",
+          "Kewei Zhang",
+          "Feixiang Ruan",
+          "Yintianrun Zhang"
+        ],
+        "categories": [
+          "cs.RO"
+        ],
+        "score": 70,
+        "importanceLevel": "A",
+        "lane": "Both",
+        "dimensionScores": {
+          "relevance": 43,
+          "novelty": 16,
+          "impact": 14,
+          "practicality": 3,
+          "coreAlignment": 26
+        },
+        "oneSentenceSummary": "该论文是偏VLA/WAM的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization.",
+        "whyImportant": "命中VLA、WAM、机器人、新基准主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+        "reasonTags": [
+          "VLA",
+          "WAM",
+          "机器人",
+          "新基准"
+        ],
+        "innovationPoints": [
+          "包含新基准或新数据评测"
+        ],
+        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+        "duplicateRisk": "low",
+        "dedupeNote": "该论文在Both方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "retrievalGroups": [
+          "vla_core"
+        ],
+        "mergedCount": 1,
+        "mergedTitles": [
+          "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent"
+        ]
+      },
+      {
+        "id": "2612.16633v1",
+        "title": "PhAIL: Real-Robot Policy Benchmarking from First Principles",
+        "summary": "Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical trilemma: fixed task suites require re-running every prior model when tasks are added, pairwise arenas discard tied runs and output shifting Elo scores instead of task completion rates, and raw averages confoun…",
+        "summaryRaw": "Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical trilemma: fixed task suites require re-running every prior model when tasks are added, pairwise arenas discard tied runs and output shifting Elo scores instead of task completion rates, and raw averages confound policy skill with lucky task or session draws. We address this from first principles with a closed-loop real-robot benchmarking framework, deployed as PhAIL (https://phail.ai). By running multi-policy batches on shared tabletop setups, an $L_2$-regularized additive log-odds model separates policy capability from task complexity and session variation, producing calibrated completion rates and 95% confidence intervals across sparse, unequal runs -- even when policies specialize across skills. Using those uncertainty estimates, an active scheduler selects which task and policy subset to run next by maximizing expected information gained per minute of lab time, automatically pairing new models and unseen tasks with fast calibrated reference policies (anchors). Validated on a 10,000-run simulation bank and deployed across 3,800 physical trials on 289 DROID tasks, PhAIL places eight robot policies, four zero-shot large language models, and human teleoperation (95.6%) on one completion scale. Video- and world-action models (61-68%) outperform standard vision-language-action policies (37-52%) across every skill family, and zero-shot OpenAI GPT-6.2 Astra leads autonomous models at 81.1%, yet every autonomous paradigm stays at or below 37% on multi-step tasks. Meanwhile, public simulator leaderboards correlate weakly with physical rankings (Kendall $τ= 0.42$-$0.50$), underscoring why continuous real-robot evaluation is essential.",
+        "link": "https://arxiv.org/abs/2612.16633v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.16633v1",
+        "published": "2026-12-10T12:16:22Z",
+        "updated": "2026-12-10T12:16:22Z",
+        "authors": [
+          "Sergey Arkhangelskiy",
+          "Dmitry Matov",
+          "Vladimir Yakunin",
+          "Alexander Sobol"
+        ],
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "score": 64,
+        "importanceLevel": "A",
+        "lane": "VLA",
+        "dimensionScores": {
+          "relevance": 48,
+          "novelty": 11,
+          "impact": 16,
+          "practicality": 0,
+          "coreAlignment": 31
+        },
+        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical tr…",
+        "whyImportant": "命中VLA、机器人、新基准主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+        "reasonTags": [
+          "VLA",
+          "机器人",
+          "新基准"
+        ],
+        "innovationPoints": [
+          "包含新基准或新数据评测"
+        ],
+        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+        "duplicateRisk": "low",
+        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "retrievalGroups": [
+          "vla_core"
+        ],
+        "mergedCount": 1,
+        "mergedTitles": [
+          "PhAIL: Real-Robot Policy Benchmarking from First Principles"
+        ]
+      },
+      {
+        "id": "2612.17072v1",
+        "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+        "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights.",
+        "summaryRaw": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost ($0.88 vs. $192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
+        "link": "https://arxiv.org/abs/2612.17072v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.17072v1",
+        "published": "2026-12-10T16:48:52Z",
+        "updated": "2026-12-10T16:48:52Z",
+        "authors": [
+          "Peiyan Li",
+          "Tianyi Xia",
+          "Yunfan Lou",
+          "Yutao Wang",
+          "Xiyu Zhu",
+          "Tianle Jin",
+          "Chengdong Xu",
+          "Zihan Wang"
+        ],
+        "categories": [
+          "cs.RO"
+        ],
+        "score": 60,
+        "importanceLevel": "A",
+        "lane": "Both",
+        "dimensionScores": {
+          "relevance": 39,
+          "novelty": 7,
+          "impact": 13,
+          "practicality": 7,
+          "coreAlignment": 26
+        },
+        "oneSentenceSummary": "该论文是偏VLA/WAM的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：Robot developers accumulate valuable experience when implementing and debugging tasks.",
+        "whyImportant": "命中VLA、WAM、机器人、真实实验主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+        "reasonTags": [
+          "VLA",
+          "WAM",
+          "机器人",
+          "真实实验"
+        ],
+        "innovationPoints": [
+          "提供真实场景实验验证"
+        ],
+        "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+        "duplicateRisk": "low",
+        "dedupeNote": "该论文在Both方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "retrievalGroups": [
+          "vla_core"
+        ],
+        "mergedCount": 1,
+        "mergedTitles": [
+          "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills"
+        ]
+      },
+      {
+        "id": "2612.16070v1",
+        "title": "FedVLA: Resource-Aware Sparse Attention for VLA Inference over Distributed Networks",
+        "summary": "The development of embodied intelligence is pushing vision-language-action (VLA) models from single-device execution toward distributed collaborative inference, where clients with heterogeneous local observations jointly support action decisions. Exchanging intermediate key-value (KV) representations provides a practical way to incorpora…",
+        "summaryRaw": "The development of embodied intelligence is pushing vision-language-action (VLA) models from single-device execution toward distributed collaborative inference, where clients with heterogeneous local observations jointly support action decisions. Exchanging intermediate key-value (KV) representations provides a practical way to incorporate cross-client context during local attention without directly centralizing raw observations. However, full cross-client KV representation exchange is inefficient because useful cross-client context is receiver-dependent and action-relevant, while clients are constrained by heterogeneous communication, computation, and memory resources. To address these challenges, this paper proposes FedVLA, a resource-aware sparse attention method for VLA inference over distributed networks. We first introduce the sparse cross-client KV representation exchange process for distributed VLA inference. Based on this process, we model the communication, computation, and memory costs, and formulate a constrained sparse KV selection problem. Then, we develop error-guided sparse attention approximation and receiver-specific KV relevance modeling to identify receiver-relevant cross-client KV representations. Furthermore, we construct a redundancy-aware submodular utility and develop a heterogeneity-aware sparse KV projection algorithm to obtain resource-feasible KV exchange decisions. Finally, experiments with OpenVLA on LIBERO demonstrate that FedVLA improves attention output fidelity and resource efficiency, reduces latency, and preserves task success rate.",
+        "link": "https://arxiv.org/abs/2612.16070v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.16070v1",
+        "published": "2026-12-10T03:58:08Z",
+        "updated": "2026-12-10T03:58:08Z",
+        "authors": [
+          "Gaochang Xie",
+          "Xiumei Deng",
+          "Renchao Xie",
+          "Zehui Xiong",
+          "Tao Huang"
+        ],
+        "categories": [],
+        "score": 57,
+        "importanceLevel": "A",
+        "lane": "VLA",
+        "dimensionScores": {
+          "relevance": 47,
+          "novelty": 6,
+          "impact": 0,
+          "practicality": 4,
+          "coreAlignment": 27
+        },
+        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：The development of embodied intelligence is pushing vision-language-action (VLA) models from single-device execution toward distrib…",
+        "whyImportant": "命中VLA、机器人主题，分类覆盖，并体现较强的新颖性与影响潜力。",
+        "reasonTags": [
+          "VLA",
+          "机器人"
+        ],
+        "innovationPoints": [
+          "提出具有跟踪价值的方法设计"
+        ],
+        "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+        "duplicateRisk": "low",
+        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "retrievalGroups": [
+          "vla_core"
+        ],
+        "mergedCount": 1,
+        "mergedTitles": [
+          "FedVLA: Resource-Aware Sparse Attention for VLA Inference over Distributed Networks"
+        ]
+      }
+    ],
+    "vla": [
+      {
+        "id": "2612.16278v1",
+        "title": "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery",
+        "summary": "Recent advances in vision-language-action (VLA) models have demonstrated strong generalization in robotic manipulation, yet long-horizon execution remains vulnerable to perception and control disturbances. Existing monitors detect anomalies but lack physical attribution, while rollback recovery can discard valid progress.",
+        "summaryRaw": "Recent advances in vision-language-action (VLA) models have demonstrated strong generalization in robotic manipulation, yet long-horizon execution remains vulnerable to perception and control disturbances. Existing monitors detect anomalies but lack physical attribution, while rollback recovery can discard valid progress. Moreover, failure annotations remain costly despite the availability of successful demonstrations. To address these challenges, we propose a runtime diagnosis-to-recovery framework, that leverages successful executions as both priors for learning execution consistency and references for corrective recovery. We construct pseudo-inconsistent samples from successful trajectories to learn joint execution consistency, while independently modeling factor-wise marginal deviations. At runtime, joint consistency scoring detects execution anomalies, while calibrated marginal evidence identifies the affected physical factors. The resulting diagnosis guides recovery target selection from successful execution experience, enabling targeted local corrections while preserving valid task progress. Extensive experiments on LIBERO-10, SimplerEnv, and real-world manipulation tasks demonstrate that SAVER achieves 92.70\\% ROC-AUC on LIBERO-10, outperforming the strongest reported baseline by 12.50 percentage points, and 84.13\\% factor-level attribution accuracy, while improving end-to-end task success from 85.46\\% to 92.24\\% without retraining the underlying VLA policy.",
+        "link": "https://arxiv.org/abs/2612.16278v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.16278v1",
+        "published": "2026-12-10T07:42:23Z",
+        "updated": "2026-12-10T07:42:23Z",
+        "authors": [
+          "Boxiang Wang",
+          "Huizhi Chen",
+          "Zhiquan Wang",
+          "Zhaolin Yuan",
+          "Chao Yao"
+        ],
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.CV"
+        ],
+        "score": 97,
+        "importanceLevel": "S",
+        "lane": "VLA",
+        "dimensionScores": {
+          "relevance": 81,
+          "novelty": 10,
+          "impact": 18,
+          "practicality": 0,
+          "coreAlignment": 40
+        },
+        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：Recent advances in vision-language-action (VLA) models have demonstrated strong generalization in robotic manipulation, yet long-ho…",
+        "whyImportant": "命中VLA、机器人、真实实验主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+        "reasonTags": [
+          "VLA",
+          "机器人",
+          "真实实验"
+        ],
+        "innovationPoints": [
+          "提供真实场景实验验证"
+        ],
+        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+        "duplicateRisk": "low",
+        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "retrievalGroups": [
+          "vla_core"
+        ],
+        "mergedCount": 1,
+        "mergedTitles": [
+          "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery"
+        ]
+      },
+      {
+        "id": "2612.16143v1",
+        "title": "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures",
+        "summary": "Vision-Language-Action (VLA) models may enable general-purpose robotic manipulation, yet current state of the arts are often trapped in loops of ineffective actions, repeating similar actions from nearly unchanged observations until the execution budget runs out, leading to task failure. Existing approaches to detect or recover from fail…",
+        "summaryRaw": "Vision-Language-Action (VLA) models may enable general-purpose robotic manipulation, yet current state of the arts are often trapped in loops of ineffective actions, repeating similar actions from nearly unchanged observations until the execution budget runs out, leading to task failure. Existing approaches to detect or recover from failures typically rely on auxiliary models, labeled failure data, or repeated policy forward passes, limiting their practicality at deployment. In such loops, we instead look inside the policy and observe that its visual state and action-related visual attention jointly change little across decisions, a phenomenon we coin Visual State-Attention Stagnation (VSAS). Building on this, we propose a training-free failure detector that accumulates a per-decision VSAS score over time and raises a failure alarm when VSAS persists. To break these loops, we further propose AVS (Amplified Visual State), a training-free method that amplifies the small differences in the visual state, gated by the stagnation score, aiming to make the outcome of the policy's attempts stand out and shift its attention and, with it, its action. Experiments with four VLA policies show that our detector outperforms existing failure detectors, including training-based ones, and that AVS improves task success in in-distribution and out-of-distribution settings and on a real robot, rivaling training-based mitigation methods, both with a single forward pass per decision.",
+        "link": "https://arxiv.org/abs/2612.16143v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.16143v1",
+        "published": "2026-12-10T05:19:56Z",
+        "updated": "2026-12-10T05:19:56Z",
+        "authors": [
+          "Hyeonbeom Choi",
+          "Daechul Ahn",
+          "Taewook Kang",
+          "Jonghyun Choi"
+        ],
+        "categories": [
+          "cs.RO",
+          "cs.CV",
+          "cs.LG"
+        ],
+        "score": 100,
+        "importanceLevel": "S",
+        "lane": "VLA",
+        "dimensionScores": {
+          "relevance": 80,
+          "novelty": 6,
+          "impact": 23,
+          "practicality": 12,
+          "coreAlignment": 39
+        },
+        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models may enable general-purpose robotic manipulation, yet current state of the arts are often trappe…",
+        "whyImportant": "命中VLA、机器人、通用框架、真实实验主题，分类覆盖cs.RO / cs.CV，并体现较强的新颖性与影响潜力。",
+        "reasonTags": [
+          "VLA",
+          "机器人",
+          "通用框架",
+          "真实实验"
+        ],
+        "innovationPoints": [
+          "提供真实场景实验验证"
+        ],
+        "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+        "duplicateRisk": "low",
+        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "retrievalGroups": [
+          "vla_core"
+        ],
+        "mergedCount": 1,
+        "mergedTitles": [
+          "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures"
+        ]
+      },
+      {
+        "id": "2612.16918v1",
+        "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+        "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling.",
+        "summaryRaw": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2) scale-specific constraints can reshape this distribution, and the coarsest scale is the only placement with no upstream path for action leakage, which yields the clearest localization. MiDiVLA therefore applies a degeneration constraint to concentrate temporally critical dynamics at the coarsest scale, where compression suppresses appearance-specific information while preserving action-relevant transitions. A temporal composition branch further promotes reusable transition dynamics over frame-specific artifacts. The resulting latent actions provide pseudo-labels for VLA pretraining on Internet videos, followed by adaptation with limited robot data. We evaluate MiDiVLA on LARY, SimplerEnv, and four real-world Franka manipulation tasks. MiDiVLA achieves competitive average representation quality on LARY, with particular strength on robot-centric splits. With EgoDex pretraining, it improves average success from 52.1\\% to 64.6\\% in SimplerEnv and from 38.7\\% to 61.7\\% on the Franka tasks.",
+        "link": "https://arxiv.org/abs/2612.16918v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.16918v1",
+        "published": "2026-12-10T15:22:19Z",
+        "updated": "2026-12-10T15:22:19Z",
+        "authors": [
+          "Weiyu Zhao",
+          "Haozhe Xie",
+          "Shuo Yang",
+          "Sizhe Zhao",
+          "Huan Wang",
+          "Shuigen Wang",
+          "Qinglin Liu",
+          "Chenyang Wang"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.RO"
+        ],
+        "score": 100,
+        "importanceLevel": "S",
+        "lane": "VLA",
+        "dimensionScores": {
+          "relevance": 74,
+          "novelty": 12,
+          "impact": 25,
+          "practicality": 0,
+          "coreAlignment": 37
+        },
+        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleo…",
+        "whyImportant": "命中VLA、机器人、通用框架、真实实验主题，分类覆盖cs.CV / cs.RO，并体现较强的新颖性与影响潜力。",
+        "reasonTags": [
+          "VLA",
+          "机器人",
+          "通用框架",
+          "真实实验"
+        ],
+        "innovationPoints": [
+          "涉及新的训练或预训练范式",
+          "提供真实场景实验验证"
+        ],
+        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+        "duplicateRisk": "low",
+        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "retrievalGroups": [
+          "vla_core"
+        ],
+        "mergedCount": 1,
+        "mergedTitles": [
+          "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos"
+        ]
+      },
+      {
+        "id": "2612.15996v1",
+        "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+        "summary": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computa…",
+        "summaryRaw": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computation during training and inference. We propose \\textbf{Edge-Expert VLA (EE-VLA)}, an efficient and scalable framework that preserves the host VLA's original vision--language pathway while assigning lightweight visual experts to additional cameras. Each expert extracts a single compact token that directly conditions action generation, reducing visual encoding and action-side costs while bypassing the large VLM. These decoupled experts can operate in parallel with the host VLA's vision--language processing or be deployed near their respective cameras to further reduce central computational load. Across three manipulation benchmarks using GR00T N1.7 and $π_{0.5}$ models, EE-VLA achieves comparable or improved performance over conventional full multi-view processing. On RoboCasa-GR1-Tabletop-Tasks, five-camera EE-VLA achieves 66.3\\% success rate with GR00T N1.7, compared with 66.1\\% for conventional processing and 51.2\\% for the single-camera baseline. With $π_{0.5}$, EE-VLA achieves 59.2\\% versus 45.2\\% for conventional processing. Scaling from one to five cameras increases inference FLOPs by only 25.0\\% with EE-VLA, compared with 214.5\\% conventionally, while also reducing training costs and inference latency. Further analyses reveal how complementary viewpoints improve robustness to camera disruptions and policy learning efficiency, and characterize the contribution of individual views to action prediction. Overall, EE-VLA provides a scalable approach to leveraging multi-view perception in VLA models with substantially reduced computational overhead.",
+        "link": "https://arxiv.org/abs/2612.15996v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.15996v1",
+        "published": "2026-12-10T02:04:45Z",
+        "updated": "2026-12-10T02:04:45Z",
+        "authors": [
+          "Sohyun An",
+          "Jieyu Lin",
+          "Anxhelo Diko",
+          "Ziyun Li",
+          "Vikas Natesh",
+          "Gianmarco Ottavi",
+          "Ennio Salemi",
+          "Cho-Jui Hsieh"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "score": 94,
+        "importanceLevel": "S",
+        "lane": "VLA",
+        "dimensionScores": {
+          "relevance": 75,
+          "novelty": 11,
+          "impact": 6,
+          "practicality": 8,
+          "coreAlignment": 34
+        },
+        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robo…",
+        "whyImportant": "命中VLA、机器人、新基准主题，分类覆盖cs.CV / cs.AI，并体现较强的新颖性与影响潜力。",
+        "reasonTags": [
+          "VLA",
+          "机器人",
+          "新基准"
+        ],
+        "innovationPoints": [
+          "包含新基准或新数据评测"
+        ],
+        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+        "duplicateRisk": "low",
+        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "retrievalGroups": [
+          "vla_core"
+        ],
+        "mergedCount": 1,
+        "mergedTitles": [
+          "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models"
+        ]
+      },
+      {
+        "id": "2612.16438v1",
+        "title": "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models",
+        "summary": "Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation. However, their visual representations often lack explicit modeling and supervision of 3D spatial structure and geometric relations, which results in degraded performance under environmental perturbations and insufficient precision…",
+        "summaryRaw": "Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation. However, their visual representations often lack explicit modeling and supervision of 3D spatial structure and geometric relations, which results in degraded performance under environmental perturbations and insufficient precision for contact-rich, fine-grained tasks. While recent geometry-aware VLA methods incorporate geometric information into policy learning, they are often tightly coupled to backbone-specific architectures and cannot be easily adapted to different base VLAs. To address this limitation, we introduce GeoRefiner, a geometry-conditioned plug-and-play framework for inference-time action refinement. It leverages task-relevant geometric features to predict residual action corrections and employs a staged training strategy that progressively establishes geometry-aware representations and enables lightweight adaptation to new systems. Extensive experiments across multiple benchmarks and diverse base VLA models demonstrate that GeoRefiner consistently improves performance and can be adapted across architectures with limited additional training.",
+        "link": "https://arxiv.org/abs/2612.16438v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.16438v1",
+        "published": "2026-12-10T09:39:50Z",
+        "updated": "2026-12-10T09:39:50Z",
+        "authors": [
+          "Haijier Chen",
+          "Shoujian Zhang",
+          "Xiaoquan Sun",
+          "Bo Chen",
+          "Ziyi Ding",
+          "Jiahui Chen",
+          "Jiarun Zhu",
+          "Huanzhang Hu"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "score": 91,
+        "importanceLevel": "S",
+        "lane": "VLA",
+        "dimensionScores": {
+          "relevance": 75,
+          "novelty": 11,
+          "impact": 11,
+          "practicality": 0,
+          "coreAlignment": 34
+        },
+        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation.",
+        "whyImportant": "命中VLA、机器人、新基准、通用框架主题，分类覆盖cs.CV / cs.AI，并体现较强的新颖性与影响潜力。",
+        "reasonTags": [
+          "VLA",
+          "机器人",
+          "新基准",
+          "通用框架"
+        ],
+        "innovationPoints": [
+          "包含新基准或新数据评测"
+        ],
+        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+        "duplicateRisk": "low",
+        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "retrievalGroups": [
+          "vla_core"
+        ],
+        "mergedCount": 1,
+        "mergedTitles": [
+          "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models"
+        ]
+      },
+      {
+        "id": "2612.17024v1",
+        "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+        "summary": "Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging. Existing runtime safety filters typically enforce geometric constraints by minimizing deviations from nominal actions, yet lack explicit guidance for advancing the…",
+        "summaryRaw": "Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging. Existing runtime safety filters typically enforce geometric constraints by minimizing deviations from nominal actions, yet lack explicit guidance for advancing the task when those actions are obstructed. To address this limitation, we propose DoS-VLA, a two-stage framework comprising task-guided safety teacher construction and event-aware policy distillation. In the first stage, the teacher incorporates stage-dependent geometric goals into a control barrier function-based quadratic program to promote task progress under safety constraints. A reinforcement learning policy adaptively adjusts the guidance strength to balance adherence to nominal actions with progress toward these goals. In the second stage, event-aware flow matching distills the teacher's executed actions from successful, collision-free trajectories into a VLA student. The resulting student generates actions directly from observations and language instructions, without requiring privileged geometric information or online safety optimization. On SafeLIBERO, the adaptive teacher achieves a $64.25\\%$ safe success rate (SSR) across 32 task--level configurations. Event-aware sampling achieves $66.94\\%$ student SSR, compared with $64.50\\%$ for uniform sampling, while attaining an $81.00\\%$ task success rate.",
+        "link": "https://arxiv.org/abs/2612.17024v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.17024v1",
+        "published": "2026-12-10T16:15:30Z",
+        "updated": "2026-12-10T16:15:30Z",
+        "authors": [
+          "Diyuan Hou",
+          "Yifan Tang",
+          "Zhicheng Li",
+          "MingMing Yu",
+          "Yuxin Lin",
+          "Jiabin Lou",
+          "Jie Luo",
+          "Zhaoxin Fan"
+        ],
+        "categories": [
+          "cs.RO",
+          "cs.AI"
+        ],
+        "score": 89,
+        "importanceLevel": "S",
+        "lane": "VLA",
+        "dimensionScores": {
+          "relevance": 78,
+          "novelty": 7,
+          "impact": 9,
+          "practicality": 4,
+          "coreAlignment": 37
+        },
+        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while mainta…",
+        "whyImportant": "命中VLA、机器人主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+        "reasonTags": [
+          "VLA",
+          "机器人"
+        ],
+        "innovationPoints": [
+          "提出具有跟踪价值的方法设计"
+        ],
+        "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+        "duplicateRisk": "low",
+        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "retrievalGroups": [
+          "vla_core"
+        ],
+        "mergedCount": 1,
+        "mergedTitles": [
+          "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models"
+        ]
+      }
+    ],
+    "wam": [
+      {
+        "id": "2612.17206v1",
+        "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+        "summary": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-…",
+        "summaryRaw": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-conditioned control. We present WarpGeo-VLA, which combines VLA instruction understanding with geometric prediction and action refinement. To support future prediction under large UAV viewpoint changes, we use current depth and a VLA motion proposal to warp the observed RGB image into a candidate future view. A shared geometric backbone estimates current depth and processes the warped view together with instruction-conditioned action tokens transferred from the VLA. The future stream jointly predicts depth and updates these tokens to generate a refined action chunk. Joint action and depth supervision connects instruction-conditioned control with future geometric reasoning. On UAV-Flow-Sim, WarpGeo-VLA achieves 83.88% overall SR and 82.34% mean SR, outperforming the previous state-of-the-art method WorldVLN by 5.86 and 8.96 percentage points, respectively. On IndoorUAV-VLA, it achieves 61.13% SR and 21.28% NDTW, improving over WorldVLN by 19.37 and 7.80 points, respectively. Ablations and qualitative analyses support the benefits of geometric prediction and action refinement, while training curves show faster convergence.",
+        "link": "https://arxiv.org/abs/2612.17206v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.17206v1",
+        "published": "2026-12-10T17:59:09Z",
+        "updated": "2026-12-10T17:59:09Z",
+        "authors": [
+          "Le Liu",
+          "Yuhang Yang",
+          "Xuan Gao",
+          "Zefan Tian",
+          "Yiheng Zhang",
+          "Yuteng Ye",
+          "Xueqiang Lv",
+          "Di Xu"
+        ],
+        "categories": [
+          "cs.RO"
+        ],
+        "score": 74,
+        "importanceLevel": "A",
+        "lane": "Both",
+        "dimensionScores": {
+          "relevance": 51,
+          "novelty": 12,
+          "impact": 14,
+          "practicality": 3,
+          "coreAlignment": 31
+        },
+        "oneSentenceSummary": "该论文是偏VLA/WAM的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences.",
+        "whyImportant": "命中VLA、WAM、机器人、通用框架主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+        "reasonTags": [
+          "VLA",
+          "WAM",
+          "机器人",
+          "通用框架"
+        ],
+        "innovationPoints": [
+          "提出具有跟踪价值的方法设计"
+        ],
+        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+        "duplicateRisk": "low",
+        "dedupeNote": "该论文在Both方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "retrievalGroups": [
+          "vla_core"
+        ],
+        "mergedCount": 1,
+        "mergedTitles": [
+          "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation"
+        ]
+      },
+      {
+        "id": "2612.17132v1",
+        "title": "Real-Time VLAs with World Model Foresight",
+        "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment.",
+        "summaryRaw": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
+        "link": "https://arxiv.org/abs/2612.17132v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.17132v1",
+        "published": "2026-12-10T17:13:33Z",
+        "updated": "2026-12-10T17:13:33Z",
+        "authors": [
+          "Kangye Ji",
+          "Lei Bai",
+          "Huanan Liu",
+          "Ye Li",
+          "Hanyun Cui",
+          "Liuyang Song",
+          "Chenglei Wu",
+          "Hongbo Zhang"
+        ],
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.CV"
+        ],
+        "score": 78,
+        "importanceLevel": "S",
+        "lane": "VLA",
+        "dimensionScores": {
+          "relevance": 65,
+          "novelty": 7,
+          "impact": 18,
+          "practicality": 0,
+          "coreAlignment": 40
+        },
+        "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control.",
+        "whyImportant": "命中VLA、WAM、机器人、真实实验主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+        "reasonTags": [
+          "VLA",
+          "WAM",
+          "机器人",
+          "真实实验"
+        ],
+        "innovationPoints": [
+          "提供真实场景实验验证"
+        ],
+        "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+        "duplicateRisk": "low",
+        "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "retrievalGroups": [
+          "vla_core"
+        ],
+        "mergedCount": 1,
+        "mergedTitles": [
+          "Real-Time VLAs with World Model Foresight"
+        ]
+      },
+      {
+        "id": "2612.17172v1",
+        "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+        "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation.",
+        "summaryRaw": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
+        "link": "https://arxiv.org/abs/2612.17172v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.17172v1",
+        "published": "2026-12-10T17:37:58Z",
+        "updated": "2026-12-10T17:37:58Z",
+        "authors": [
+          "Ruiyang Si",
+          "Guodong Lv",
+          "Jiayu Huang",
+          "Haoqing Wang",
+          "Xiaoyi Zhang",
+          "Kewei Zhang",
+          "Feixiang Ruan",
+          "Yintianrun Zhang"
+        ],
+        "categories": [
+          "cs.RO"
+        ],
+        "score": 70,
+        "importanceLevel": "A",
+        "lane": "Both",
+        "dimensionScores": {
+          "relevance": 43,
+          "novelty": 16,
+          "impact": 14,
+          "practicality": 3,
+          "coreAlignment": 26
+        },
+        "oneSentenceSummary": "该论文是偏VLA/WAM的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization.",
+        "whyImportant": "命中VLA、WAM、机器人、新基准主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+        "reasonTags": [
+          "VLA",
+          "WAM",
+          "机器人",
+          "新基准"
+        ],
+        "innovationPoints": [
+          "包含新基准或新数据评测"
+        ],
+        "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+        "duplicateRisk": "low",
+        "dedupeNote": "该论文在Both方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "retrievalGroups": [
+          "vla_core"
+        ],
+        "mergedCount": 1,
+        "mergedTitles": [
+          "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent"
+        ]
+      },
+      {
+        "id": "2612.17072v1",
+        "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+        "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights.",
+        "summaryRaw": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost ($0.88 vs. $192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
+        "link": "https://arxiv.org/abs/2612.17072v1",
+        "pdfLink": "https://arxiv.org/pdf/2612.17072v1",
+        "published": "2026-12-10T16:48:52Z",
+        "updated": "2026-12-10T16:48:52Z",
+        "authors": [
+          "Peiyan Li",
+          "Tianyi Xia",
+          "Yunfan Lou",
+          "Yutao Wang",
+          "Xiyu Zhu",
+          "Tianle Jin",
+          "Chengdong Xu",
+          "Zihan Wang"
+        ],
+        "categories": [
+          "cs.RO"
+        ],
+        "score": 60,
+        "importanceLevel": "A",
+        "lane": "Both",
+        "dimensionScores": {
+          "relevance": 39,
+          "novelty": 7,
+          "impact": 13,
+          "practicality": 7,
+          "coreAlignment": 26
+        },
+        "oneSentenceSummary": "该论文是偏VLA/WAM的重点候选，值得优先阅读。",
+        "summaryCn": "论文核心内容是：Robot developers accumulate valuable experience when implementing and debugging tasks.",
+        "whyImportant": "命中VLA、WAM、机器人、真实实验主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+        "reasonTags": [
+          "VLA",
+          "WAM",
+          "机器人",
+          "真实实验"
+        ],
+        "innovationPoints": [
+          "提供真实场景实验验证"
+        ],
+        "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+        "duplicateRisk": "low",
+        "dedupeNote": "该论文在Both方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+        "retrievalGroups": [
+          "vla_core"
+        ],
+        "mergedCount": 1,
+        "mergedTitles": [
+          "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills"
         ]
       }
     ]
   },
   "dailyBrief": {
-    "overall": "今日总榜优先覆盖最新且高影响潜力的 VLA/WAM/机器人论文，共筛出 20 篇。",
+    "overall": "今日总榜优先覆盖最新且高影响潜力的 VLA/WAM/机器人论文，共筛出 17 篇。",
     "vla": "VLA 榜更强调通用策略、语言条件动作与具身控制，当前聚焦 6 篇。",
-    "wam": "WAM 榜更强调世界模型、事件级建模与动作预测，当前聚焦 6 篇。",
+    "wam": "WAM 榜更强调世界模型、事件级建模与动作预测，当前聚焦 4 篇。",
     "retrieval": "当前采用宽召回检索，再由多维评分进行重排与去重复判断。"
   },
   "trendBrief": {
     "windowDays": 7,
-    "dateRange": "2026-12-01 - 2026-12-10",
-    "overview": "近 7 天累计归档 124 篇总榜论文，主航道重心偏向 VLA，其中 S 级高优先级论文共 108 篇。",
+    "dateRange": "2026-12-02 - 2026-12-11",
+    "overview": "近 7 天累计归档 137 篇总榜论文，主航道重心偏向 VLA，其中 S 级高优先级论文共 119 篇。",
     "hotspots": "高频主题主要集中在 机器人、VLA、新基准，系统共自动合并 0 篇近似工作，减少了重复阅读负担。",
-    "vla": "VLA 方向在近几天约占总榜的 29%，重点仍落在通用策略、语言条件动作与具身控制。",
-    "wam": "WAM 方向在近几天约占总榜的 31%，更集中于世界模型、动作条件预测与规划建模。",
+    "vla": "VLA 方向在近几天约占总榜的 31%，重点仍落在通用策略、语言条件动作与具身控制。",
+    "wam": "WAM 方向在近几天约占总榜的 29%，更集中于世界模型、动作条件预测与规划建模。",
     "watchlist": "建议优先连续跟踪 机器人、VLA、新基准 相关工作，尤其关注同时具备高新颖性与高落地性的代表论文。"
   },
   "archives": [
+    {
+      "dateKey": "20261211",
+      "dateLabel": "2026-12-11",
+      "generatedAt": "2026-12-11T13:14:11.603622+00:00",
+      "paperCount": 17,
+      "papers": [
+        {
+          "id": "2612.16143v1",
+          "title": "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures",
+          "summary": "Vision-Language-Action (VLA) models may enable general-purpose robotic manipulation, yet current state of the arts are often trapped in loops of ineffective actions, repeating similar actions from nearly unchanged observations until the execution budget runs out, leading to task failure. Existing approaches to detect or recover from fail…",
+          "summaryRaw": "Vision-Language-Action (VLA) models may enable general-purpose robotic manipulation, yet current state of the arts are often trapped in loops of ineffective actions, repeating similar actions from nearly unchanged observations until the execution budget runs out, leading to task failure. Existing approaches to detect or recover from failures typically rely on auxiliary models, labeled failure data, or repeated policy forward passes, limiting their practicality at deployment. In such loops, we instead look inside the policy and observe that its visual state and action-related visual attention jointly change little across decisions, a phenomenon we coin Visual State-Attention Stagnation (VSAS). Building on this, we propose a training-free failure detector that accumulates a per-decision VSAS score over time and raises a failure alarm when VSAS persists. To break these loops, we further propose AVS (Amplified Visual State), a training-free method that amplifies the small differences in the visual state, gated by the stagnation score, aiming to make the outcome of the policy's attempts stand out and shift its attention and, with it, its action. Experiments with four VLA policies show that our detector outperforms existing failure detectors, including training-based ones, and that AVS improves task success in in-distribution and out-of-distribution settings and on a real robot, rivaling training-based mitigation methods, both with a single forward pass per decision.",
+          "link": "https://arxiv.org/abs/2612.16143v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.16143v1",
+          "published": "2026-12-10T05:19:56Z",
+          "updated": "2026-12-10T05:19:56Z",
+          "authors": [
+            "Hyeonbeom Choi",
+            "Daechul Ahn",
+            "Taewook Kang",
+            "Jonghyun Choi"
+          ],
+          "categories": [
+            "cs.RO",
+            "cs.CV",
+            "cs.LG"
+          ],
+          "score": 100,
+          "importanceLevel": "S",
+          "lane": "VLA",
+          "dimensionScores": {
+            "relevance": 80,
+            "novelty": 6,
+            "impact": 23,
+            "practicality": 12,
+            "coreAlignment": 39
+          },
+          "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+          "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models may enable general-purpose robotic manipulation, yet current state of the arts are often trappe…",
+          "whyImportant": "命中VLA、机器人、通用框架、真实实验主题，分类覆盖cs.RO / cs.CV，并体现较强的新颖性与影响潜力。",
+          "reasonTags": [
+            "VLA",
+            "机器人",
+            "通用框架",
+            "真实实验"
+          ],
+          "innovationPoints": [
+            "提供真实场景实验验证"
+          ],
+          "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+          "duplicateRisk": "low",
+          "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+          "retrievalGroups": [
+            "vla_core"
+          ],
+          "mergedCount": 1,
+          "mergedTitles": [
+            "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures"
+          ]
+        },
+        {
+          "id": "2612.16918v1",
+          "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+          "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling.",
+          "summaryRaw": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2) scale-specific constraints can reshape this distribution, and the coarsest scale is the only placement with no upstream path for action leakage, which yields the clearest localization. MiDiVLA therefore applies a degeneration constraint to concentrate temporally critical dynamics at the coarsest scale, where compression suppresses appearance-specific information while preserving action-relevant transitions. A temporal composition branch further promotes reusable transition dynamics over frame-specific artifacts. The resulting latent actions provide pseudo-labels for VLA pretraining on Internet videos, followed by adaptation with limited robot data. We evaluate MiDiVLA on LARY, SimplerEnv, and four real-world Franka manipulation tasks. MiDiVLA achieves competitive average representation quality on LARY, with particular strength on robot-centric splits. With EgoDex pretraining, it improves average success from 52.1\\% to 64.6\\% in SimplerEnv and from 38.7\\% to 61.7\\% on the Franka tasks.",
+          "link": "https://arxiv.org/abs/2612.16918v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.16918v1",
+          "published": "2026-12-10T15:22:19Z",
+          "updated": "2026-12-10T15:22:19Z",
+          "authors": [
+            "Weiyu Zhao",
+            "Haozhe Xie",
+            "Shuo Yang",
+            "Sizhe Zhao",
+            "Huan Wang",
+            "Shuigen Wang",
+            "Qinglin Liu",
+            "Chenyang Wang"
+          ],
+          "categories": [
+            "cs.CV",
+            "cs.RO"
+          ],
+          "score": 100,
+          "importanceLevel": "S",
+          "lane": "VLA",
+          "dimensionScores": {
+            "relevance": 74,
+            "novelty": 12,
+            "impact": 25,
+            "practicality": 0,
+            "coreAlignment": 37
+          },
+          "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+          "summaryCn": "论文核心内容是：Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleo…",
+          "whyImportant": "命中VLA、机器人、通用框架、真实实验主题，分类覆盖cs.CV / cs.RO，并体现较强的新颖性与影响潜力。",
+          "reasonTags": [
+            "VLA",
+            "机器人",
+            "通用框架",
+            "真实实验"
+          ],
+          "innovationPoints": [
+            "涉及新的训练或预训练范式",
+            "提供真实场景实验验证"
+          ],
+          "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+          "duplicateRisk": "low",
+          "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+          "retrievalGroups": [
+            "vla_core"
+          ],
+          "mergedCount": 1,
+          "mergedTitles": [
+            "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos"
+          ]
+        },
+        {
+          "id": "2612.16278v1",
+          "title": "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery",
+          "summary": "Recent advances in vision-language-action (VLA) models have demonstrated strong generalization in robotic manipulation, yet long-horizon execution remains vulnerable to perception and control disturbances. Existing monitors detect anomalies but lack physical attribution, while rollback recovery can discard valid progress.",
+          "summaryRaw": "Recent advances in vision-language-action (VLA) models have demonstrated strong generalization in robotic manipulation, yet long-horizon execution remains vulnerable to perception and control disturbances. Existing monitors detect anomalies but lack physical attribution, while rollback recovery can discard valid progress. Moreover, failure annotations remain costly despite the availability of successful demonstrations. To address these challenges, we propose a runtime diagnosis-to-recovery framework, that leverages successful executions as both priors for learning execution consistency and references for corrective recovery. We construct pseudo-inconsistent samples from successful trajectories to learn joint execution consistency, while independently modeling factor-wise marginal deviations. At runtime, joint consistency scoring detects execution anomalies, while calibrated marginal evidence identifies the affected physical factors. The resulting diagnosis guides recovery target selection from successful execution experience, enabling targeted local corrections while preserving valid task progress. Extensive experiments on LIBERO-10, SimplerEnv, and real-world manipulation tasks demonstrate that SAVER achieves 92.70\\% ROC-AUC on LIBERO-10, outperforming the strongest reported baseline by 12.50 percentage points, and 84.13\\% factor-level attribution accuracy, while improving end-to-end task success from 85.46\\% to 92.24\\% without retraining the underlying VLA policy.",
+          "link": "https://arxiv.org/abs/2612.16278v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.16278v1",
+          "published": "2026-12-10T07:42:23Z",
+          "updated": "2026-12-10T07:42:23Z",
+          "authors": [
+            "Boxiang Wang",
+            "Huizhi Chen",
+            "Zhiquan Wang",
+            "Zhaolin Yuan",
+            "Chao Yao"
+          ],
+          "categories": [
+            "cs.RO",
+            "cs.AI",
+            "cs.CV"
+          ],
+          "score": 97,
+          "importanceLevel": "S",
+          "lane": "VLA",
+          "dimensionScores": {
+            "relevance": 81,
+            "novelty": 10,
+            "impact": 18,
+            "practicality": 0,
+            "coreAlignment": 40
+          },
+          "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+          "summaryCn": "论文核心内容是：Recent advances in vision-language-action (VLA) models have demonstrated strong generalization in robotic manipulation, yet long-ho…",
+          "whyImportant": "命中VLA、机器人、真实实验主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+          "reasonTags": [
+            "VLA",
+            "机器人",
+            "真实实验"
+          ],
+          "innovationPoints": [
+            "提供真实场景实验验证"
+          ],
+          "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+          "duplicateRisk": "low",
+          "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+          "retrievalGroups": [
+            "vla_core"
+          ],
+          "mergedCount": 1,
+          "mergedTitles": [
+            "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery"
+          ]
+        },
+        {
+          "id": "2612.16123v1",
+          "title": "How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies",
+          "summary": "In vision-language-action (VLA) models, action chunking is a key technique for improving robotic manipulation capabilities. However, longer action chunks slow the model's response to new information, whereas shorter chunks are more prone to motion discontinuities due to mode switching.",
+          "summaryRaw": "In vision-language-action (VLA) models, action chunking is a key technique for improving robotic manipulation capabilities. However, longer action chunks slow the model's response to new information, whereas shorter chunks are more prone to motion discontinuities due to mode switching. Therefore, selecting the optimal chunk length remains a major challenge. Existing methods based on empirically selected chunk lengths constrain the performance and scalability of VLA models across different manipulation tasks during inference. To address this issue, we propose Interaction-Guided Action Chunking (IGAC), an adaptive action chunking strategy. This strategy determines the initial execution horizon based on the degree of disagreement among candidate actions and uses gripper feedback and wrist-view visual observations to drive a hidden semi-Markov model that adaptively adjusts the execution horizon. Results across multiple simulation environments and real robots demonstrate that our method significantly outperforms existing state-of-the-art methods. The source code and pretrained models will be publicly released upon acceptance.",
+          "link": "https://arxiv.org/abs/2612.16123v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.16123v1",
+          "published": "2026-12-10T04:53:33Z",
+          "updated": "2026-12-10T04:53:33Z",
+          "authors": [
+            "Ruoyu Wang",
+            "Mingyu Ma",
+            "Xintong Liu",
+            "Shengyao Zhou",
+            "Ying Wang",
+            "Rui Qian",
+            "Dawen Tian",
+            "Wenqi Ren"
+          ],
+          "categories": [
+            "cs.RO"
+          ],
+          "score": 100,
+          "importanceLevel": "S",
+          "lane": "VLA",
+          "dimensionScores": {
+            "relevance": 71,
+            "novelty": 6,
+            "impact": 21,
+            "practicality": 10,
+            "coreAlignment": 34
+          },
+          "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+          "summaryCn": "论文核心内容是：In vision-language-action (VLA) models, action chunking is a key technique for improving robotic manipulation capabilities.",
+          "whyImportant": "命中VLA、机器人、真实实验主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+          "reasonTags": [
+            "VLA",
+            "机器人",
+            "真实实验"
+          ],
+          "innovationPoints": [
+            "提供真实场景实验验证"
+          ],
+          "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+          "duplicateRisk": "low",
+          "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+          "retrievalGroups": [
+            "vla_core"
+          ],
+          "mergedCount": 1,
+          "mergedTitles": [
+            "How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies"
+          ]
+        },
+        {
+          "id": "2612.15996v1",
+          "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+          "summary": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computa…",
+          "summaryRaw": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computation during training and inference. We propose \\textbf{Edge-Expert VLA (EE-VLA)}, an efficient and scalable framework that preserves the host VLA's original vision--language pathway while assigning lightweight visual experts to additional cameras. Each expert extracts a single compact token that directly conditions action generation, reducing visual encoding and action-side costs while bypassing the large VLM. These decoupled experts can operate in parallel with the host VLA's vision--language processing or be deployed near their respective cameras to further reduce central computational load. Across three manipulation benchmarks using GR00T N1.7 and $π_{0.5}$ models, EE-VLA achieves comparable or improved performance over conventional full multi-view processing. On RoboCasa-GR1-Tabletop-Tasks, five-camera EE-VLA achieves 66.3\\% success rate with GR00T N1.7, compared with 66.1\\% for conventional processing and 51.2\\% for the single-camera baseline. With $π_{0.5}$, EE-VLA achieves 59.2\\% versus 45.2\\% for conventional processing. Scaling from one to five cameras increases inference FLOPs by only 25.0\\% with EE-VLA, compared with 214.5\\% conventionally, while also reducing training costs and inference latency. Further analyses reveal how complementary viewpoints improve robustness to camera disruptions and policy learning efficiency, and characterize the contribution of individual views to action prediction. Overall, EE-VLA provides a scalable approach to leveraging multi-view perception in VLA models with substantially reduced computational overhead.",
+          "link": "https://arxiv.org/abs/2612.15996v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.15996v1",
+          "published": "2026-12-10T02:04:45Z",
+          "updated": "2026-12-10T02:04:45Z",
+          "authors": [
+            "Sohyun An",
+            "Jieyu Lin",
+            "Anxhelo Diko",
+            "Ziyun Li",
+            "Vikas Natesh",
+            "Gianmarco Ottavi",
+            "Ennio Salemi",
+            "Cho-Jui Hsieh"
+          ],
+          "categories": [
+            "cs.CV",
+            "cs.AI"
+          ],
+          "score": 94,
+          "importanceLevel": "S",
+          "lane": "VLA",
+          "dimensionScores": {
+            "relevance": 75,
+            "novelty": 11,
+            "impact": 6,
+            "practicality": 8,
+            "coreAlignment": 34
+          },
+          "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+          "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robo…",
+          "whyImportant": "命中VLA、机器人、新基准主题，分类覆盖cs.CV / cs.AI，并体现较强的新颖性与影响潜力。",
+          "reasonTags": [
+            "VLA",
+            "机器人",
+            "新基准"
+          ],
+          "innovationPoints": [
+            "包含新基准或新数据评测"
+          ],
+          "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+          "duplicateRisk": "low",
+          "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+          "retrievalGroups": [
+            "vla_core"
+          ],
+          "mergedCount": 1,
+          "mergedTitles": [
+            "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models"
+          ]
+        },
+        {
+          "id": "2612.17024v1",
+          "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+          "summary": "Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging. Existing runtime safety filters typically enforce geometric constraints by minimizing deviations from nominal actions, yet lack explicit guidance for advancing the…",
+          "summaryRaw": "Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging. Existing runtime safety filters typically enforce geometric constraints by minimizing deviations from nominal actions, yet lack explicit guidance for advancing the task when those actions are obstructed. To address this limitation, we propose DoS-VLA, a two-stage framework comprising task-guided safety teacher construction and event-aware policy distillation. In the first stage, the teacher incorporates stage-dependent geometric goals into a control barrier function-based quadratic program to promote task progress under safety constraints. A reinforcement learning policy adaptively adjusts the guidance strength to balance adherence to nominal actions with progress toward these goals. In the second stage, event-aware flow matching distills the teacher's executed actions from successful, collision-free trajectories into a VLA student. The resulting student generates actions directly from observations and language instructions, without requiring privileged geometric information or online safety optimization. On SafeLIBERO, the adaptive teacher achieves a $64.25\\%$ safe success rate (SSR) across 32 task--level configurations. Event-aware sampling achieves $66.94\\%$ student SSR, compared with $64.50\\%$ for uniform sampling, while attaining an $81.00\\%$ task success rate.",
+          "link": "https://arxiv.org/abs/2612.17024v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.17024v1",
+          "published": "2026-12-10T16:15:30Z",
+          "updated": "2026-12-10T16:15:30Z",
+          "authors": [
+            "Diyuan Hou",
+            "Yifan Tang",
+            "Zhicheng Li",
+            "MingMing Yu",
+            "Yuxin Lin",
+            "Jiabin Lou",
+            "Jie Luo",
+            "Zhaoxin Fan"
+          ],
+          "categories": [
+            "cs.RO",
+            "cs.AI"
+          ],
+          "score": 89,
+          "importanceLevel": "S",
+          "lane": "VLA",
+          "dimensionScores": {
+            "relevance": 78,
+            "novelty": 7,
+            "impact": 9,
+            "practicality": 4,
+            "coreAlignment": 37
+          },
+          "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+          "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while mainta…",
+          "whyImportant": "命中VLA、机器人主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+          "reasonTags": [
+            "VLA",
+            "机器人"
+          ],
+          "innovationPoints": [
+            "提出具有跟踪价值的方法设计"
+          ],
+          "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+          "duplicateRisk": "low",
+          "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+          "retrievalGroups": [
+            "vla_core"
+          ],
+          "mergedCount": 1,
+          "mergedTitles": [
+            "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models"
+          ]
+        },
+        {
+          "id": "2612.16438v1",
+          "title": "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models",
+          "summary": "Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation. However, their visual representations often lack explicit modeling and supervision of 3D spatial structure and geometric relations, which results in degraded performance under environmental perturbations and insufficient precision…",
+          "summaryRaw": "Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation. However, their visual representations often lack explicit modeling and supervision of 3D spatial structure and geometric relations, which results in degraded performance under environmental perturbations and insufficient precision for contact-rich, fine-grained tasks. While recent geometry-aware VLA methods incorporate geometric information into policy learning, they are often tightly coupled to backbone-specific architectures and cannot be easily adapted to different base VLAs. To address this limitation, we introduce GeoRefiner, a geometry-conditioned plug-and-play framework for inference-time action refinement. It leverages task-relevant geometric features to predict residual action corrections and employs a staged training strategy that progressively establishes geometry-aware representations and enables lightweight adaptation to new systems. Extensive experiments across multiple benchmarks and diverse base VLA models demonstrate that GeoRefiner consistently improves performance and can be adapted across architectures with limited additional training.",
+          "link": "https://arxiv.org/abs/2612.16438v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.16438v1",
+          "published": "2026-12-10T09:39:50Z",
+          "updated": "2026-12-10T09:39:50Z",
+          "authors": [
+            "Haijier Chen",
+            "Shoujian Zhang",
+            "Xiaoquan Sun",
+            "Bo Chen",
+            "Ziyi Ding",
+            "Jiahui Chen",
+            "Jiarun Zhu",
+            "Huanzhang Hu"
+          ],
+          "categories": [
+            "cs.CV",
+            "cs.AI"
+          ],
+          "score": 91,
+          "importanceLevel": "S",
+          "lane": "VLA",
+          "dimensionScores": {
+            "relevance": 75,
+            "novelty": 11,
+            "impact": 11,
+            "practicality": 0,
+            "coreAlignment": 34
+          },
+          "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+          "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation.",
+          "whyImportant": "命中VLA、机器人、新基准、通用框架主题，分类覆盖cs.CV / cs.AI，并体现较强的新颖性与影响潜力。",
+          "reasonTags": [
+            "VLA",
+            "机器人",
+            "新基准",
+            "通用框架"
+          ],
+          "innovationPoints": [
+            "包含新基准或新数据评测"
+          ],
+          "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+          "duplicateRisk": "low",
+          "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+          "retrievalGroups": [
+            "vla_core"
+          ],
+          "mergedCount": 1,
+          "mergedTitles": [
+            "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models"
+          ]
+        },
+        {
+          "id": "2612.16461v1",
+          "title": "Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control",
+          "summary": "Monolithic vision-language-action (VLA) models keep a multi-billion-parameter decoder inside the control loop, where batch-one DRAM bandwidth bounds the decision rate: a 3B-parameter FP16 autoregressive decoder on a 68 GB/s edge module needs at least 353 ms for one four-token command. Vision-Predictor-Action (VPA) and Aero-VPA remove lan…",
+          "summaryRaw": "Monolithic vision-language-action (VLA) models keep a multi-billion-parameter decoder inside the control loop, where batch-one DRAM bandwidth bounds the decision rate: a 3B-parameter FP16 autoregressive decoder on a 68 GB/s edge module needs at least 353 ms for one four-token command. Vision-Predictor-Action (VPA) and Aero-VPA remove language decoding from the loop and run a sub-20M-parameter latent predictor with a two-step flow-matching solver, but their preprints show that such a loop is neither a semantic planner nor safe without a deterministic shield. We therefore treat VPA as a subcortical-cerebellar co-processor and specify the rest of the brain around it. We contribute (i) Brain-VPA, a unified eight-part cortico-cerebellar architecture with an end-to-end multi-rate dataflow, explicit tensor interfaces, a three-bus asynchronous contract, and a bandwidth-schedulability condition for the whole pipeline; (ii) a sharp-wave-ripple-inspired offline consolidation loop that distills cortex-solved recoveries into skill-gated cerebellar primitives with exact non-interference and into verified finite-state rules for the basal ganglia; (iii) a hypothalamic allostasis governor that enters energy, thermal and compute budgets into the runtime objective as barrier constraints and gives a compute-aware safe-speed bound; and (iv) remedies for VPA's open issues (multi-milestone phase resets, the mini-batch VICReg rank floor, copycat causal confusion, sim-to-real transfer) and for two integration bottlenecks (cross-frequency jitter, shield-versus-replanning arbitration). The paper reports no new robot or training experiments and closes with a pre-registered evaluation protocol.",
+          "link": "https://arxiv.org/abs/2612.16461v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.16461v1",
+          "published": "2026-12-10T09:55:24Z",
+          "updated": "2026-12-10T09:55:24Z",
+          "authors": [
+            "Yeonseok Lee"
+          ],
+          "categories": [
+            "cs.RO",
+            "cs.AI"
+          ],
+          "score": 86,
+          "importanceLevel": "S",
+          "lane": "VLA",
+          "dimensionScores": {
+            "relevance": 65,
+            "novelty": 11,
+            "impact": 12,
+            "practicality": 7,
+            "coreAlignment": 37
+          },
+          "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+          "summaryCn": "论文核心内容是：Monolithic vision-language-action (VLA) models keep a multi-billion-parameter decoder inside the control loop, where batch-one DRAM…",
+          "whyImportant": "命中VLA、机器人、新基准、通用框架主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+          "reasonTags": [
+            "VLA",
+            "机器人",
+            "新基准",
+            "通用框架"
+          ],
+          "innovationPoints": [
+            "提出具有跟踪价值的方法设计"
+          ],
+          "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+          "duplicateRisk": "low",
+          "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+          "retrievalGroups": [
+            "vla_core"
+          ],
+          "mergedCount": 1,
+          "mergedTitles": [
+            "Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control"
+          ]
+        },
+        {
+          "id": "2612.16579v1",
+          "title": "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation",
+          "summary": "A dexterous hand can change how it holds a tool after picking it up, and tool use often requires it: a claw hammer picked for striking must be rotated in the hand before it can pry, closed scissors must be opened before cutting, and a pencil held eraser-end forward must be flipped before writing. Task-oriented grasping chooses a grasp on…",
+          "summaryRaw": "A dexterous hand can change how it holds a tool after picking it up, and tool use often requires it: a claw hammer picked for striking must be rotated in the hand before it can pry, closed scissors must be opened before cutting, and a pencil held eraser-end forward must be flipped before writing. Task-oriented grasping chooses a grasp once, before the pick; in-hand reorientation is given its goal. Neither judges whether the grasp already in the hand fits the instructed use. We study task-conditioned in-hand regrasping: given the use and the current grasp, judge whether the grasp affords the use, and if not, change it in hand. We present REUSE (REgrasping for USE) and a simulated benchmark with three tools. A vision-language model (VLM), fine-tuned on grasp states labeled by simulator predicates, makes the judgment from a third-person and a wrist view; reinforcement-learning teachers, chained backward from the final use, pick, regrasp, and use the tools; and the regrasp is distilled into a vision-language-action (VLA) policy. We test the step by the use that follows it. From grasps that a teacher delivers, using the tool directly succeeds from 50.2% of the hammer and 46.7% of the pencil starts, and always regrasping from 50.0% and 44.3%; judging first raises this to 99.7% and 89.7%, within 1.3 points of an oracle decision. The hammer is always delivered in the strike grasp, so the instruction alone decides; the pencil grasp must be read from the images, and without the wrist view the pencil falls to 42.8%. When the VLA takes the step by itself, the use succeeds from 97.0% and 75.9%. For scissors, whose regrasp is harmless when it is not needed, always opening the jaw is best (98.9% against 94.3% without the step). A general-purpose multimodal model answers 28.9% of the planner's test questions, the planner 77.1%.",
+          "link": "https://arxiv.org/abs/2612.16579v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.16579v1",
+          "published": "2026-12-10T11:38:35Z",
+          "updated": "2026-12-10T11:38:35Z",
+          "authors": [
+            "Wolin Liang",
+            "Yirui Yuan",
+            "Chenxu Zhang",
+            "Zhoutou Liu",
+            "Yang Gao",
+            "Zhanpeng Jin"
+          ],
+          "categories": [
+            "cs.RO",
+            "cs.AI",
+            "cs.CV",
+            "cs.LG"
+          ],
+          "score": 81,
+          "importanceLevel": "S",
+          "lane": "VLA",
+          "dimensionScores": {
+            "relevance": 65,
+            "novelty": 11,
+            "impact": 19,
+            "practicality": 0,
+            "coreAlignment": 42
+          },
+          "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+          "summaryCn": "论文核心内容是：A dexterous hand can change how it holds a tool after picking it up, and tool use often requires it: a claw hammer picked for strik…",
+          "whyImportant": "命中VLA、机器人、新基准、通用框架主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+          "reasonTags": [
+            "VLA",
+            "机器人",
+            "新基准",
+            "通用框架"
+          ],
+          "innovationPoints": [
+            "包含新基准或新数据评测"
+          ],
+          "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+          "duplicateRisk": "low",
+          "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+          "retrievalGroups": [
+            "vla_core"
+          ],
+          "mergedCount": 1,
+          "mergedTitles": [
+            "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation"
+          ]
+        },
+        {
+          "id": "2612.16444v1",
+          "title": "FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models",
+          "summary": "Robotic manipulation requires precise visual detail and broader scene context, yet their relevance shifts across camera views as a task unfolds. Vision-language-action (VLA) models typically pass dense visual tokens from every view to the policy backbone at each planning step, incurring computation for both task-relevant evidence and red…",
+          "summaryRaw": "Robotic manipulation requires precise visual detail and broader scene context, yet their relevance shifts across camera views as a task unfolds. Vision-language-action (VLA) models typically pass dense visual tokens from every view to the policy backbone at each planning step, incurring computation for both task-relevant evidence and redundant regions. We present FocalRoute, a task-conditioned visual routing framework that balances explicit detail with compressed context. A Visual Token Selector branch jointly selects task-relevant visual tokens across views, while a Visual Token Aggregator branch combines all valid visual tokens into a small set of aggregated tokens, retaining a path to information beyond the selected regions. At each planning step, FocalRoute reallocates a fixed visual budget across views based on the current observation and instruction. Offline semantic annotations calibrate the selection budget and supervise the Selector, while the Aggregator learns from action prediction. With 64 and 128 visual tokens, FocalRoute-equipped $π_{0.5}$ achieves 95.60% and 97.05% success on LIBERO, respectively. On an NVIDIA RTX 4090, their measured end-to-end inference latencies are 15.57 and 16.76 ms, compared with 27.39 ms for the uncompressed 512-visual-token policy, yielding $1.76\\times$ and $1.63\\times$ speedups, respectively.",
+          "link": "https://arxiv.org/abs/2612.16444v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.16444v1",
+          "published": "2026-12-10T09:42:20Z",
+          "updated": "2026-12-10T09:42:20Z",
+          "authors": [
+            "Shenli Zheng",
+            "Yu Zhong",
+            "Jiacheng Yang",
+            "Rongyu Zhang",
+            "Zhou Fang",
+            "Enyu Li",
+            "Peiwen Lin",
+            "Chuang Wang"
+          ],
+          "categories": [
+            "cs.CV",
+            "cs.RO"
+          ],
+          "score": 84,
+          "importanceLevel": "S",
+          "lane": "VLA",
+          "dimensionScores": {
+            "relevance": 78,
+            "novelty": 6,
+            "impact": 9,
+            "practicality": 0,
+            "coreAlignment": 37
+          },
+          "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+          "summaryCn": "论文核心内容是：Robotic manipulation requires precise visual detail and broader scene context, yet their relevance shifts across camera views as a…",
+          "whyImportant": "命中VLA、机器人主题，分类覆盖cs.CV / cs.RO，并体现较强的新颖性与影响潜力。",
+          "reasonTags": [
+            "VLA",
+            "机器人"
+          ],
+          "innovationPoints": [
+            "提出具有跟踪价值的方法设计"
+          ],
+          "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+          "duplicateRisk": "low",
+          "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+          "retrievalGroups": [
+            "vla_core"
+          ],
+          "mergedCount": 1,
+          "mergedTitles": [
+            "FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models"
+          ]
+        },
+        {
+          "id": "2612.17132v1",
+          "title": "Real-Time VLAs with World Model Foresight",
+          "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment.",
+          "summaryRaw": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
+          "link": "https://arxiv.org/abs/2612.17132v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.17132v1",
+          "published": "2026-12-10T17:13:33Z",
+          "updated": "2026-12-10T17:13:33Z",
+          "authors": [
+            "Kangye Ji",
+            "Lei Bai",
+            "Huanan Liu",
+            "Ye Li",
+            "Hanyun Cui",
+            "Liuyang Song",
+            "Chenglei Wu",
+            "Hongbo Zhang"
+          ],
+          "categories": [
+            "cs.RO",
+            "cs.AI",
+            "cs.CV"
+          ],
+          "score": 78,
+          "importanceLevel": "S",
+          "lane": "VLA",
+          "dimensionScores": {
+            "relevance": 65,
+            "novelty": 7,
+            "impact": 18,
+            "practicality": 0,
+            "coreAlignment": 40
+          },
+          "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+          "summaryCn": "论文核心内容是：The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control.",
+          "whyImportant": "命中VLA、WAM、机器人、真实实验主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+          "reasonTags": [
+            "VLA",
+            "WAM",
+            "机器人",
+            "真实实验"
+          ],
+          "innovationPoints": [
+            "提供真实场景实验验证"
+          ],
+          "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+          "duplicateRisk": "low",
+          "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+          "retrievalGroups": [
+            "vla_core"
+          ],
+          "mergedCount": 1,
+          "mergedTitles": [
+            "Real-Time VLAs with World Model Foresight"
+          ]
+        },
+        {
+          "id": "2612.16706v1",
+          "title": "Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning",
+          "summary": "Vision-language-action (VLA) policies must keep acquiring skills after deployment, but fine-tuning them on a new task can erase the skills they already have. We present, to the best of our knowledge, the first study of weight-space programming (WSP) for continual learning of VLA manipulation policies, in which a language-model agent read…",
+          "summaryRaw": "Vision-language-action (VLA) policies must keep acquiring skills after deployment, but fine-tuning them on a new task can erase the skills they already have. We present, to the best of our knowledge, the first study of weight-space programming (WSP) for continual learning of VLA manipulation policies, in which a language-model agent reads and edits network weights directly. In our learn-then-edit method, ALTER (Agent-Led Tuning-free Editing for Robots), gradient-based LoRA fine-tuning learns the new task; an LLM agent, GPT-6 Astra, then writes a short, gradient-free program that keeps the low-rank update active on new-task inputs and suppresses it on old-task inputs, using seven tools and a fixed budget of closed-loop practice rollouts. On $π_{0.5}$ with LIBERO-PRO tasks that swap the objects of a known instruction, LoRA raises new-task success from 20.0% to 73.7% but lowers old-task success from 97.5% to 26.0%. In four independent agent sessions of under one hour each, editing cuts this forgetting by 88-94%. Fixed editing programs retain 30-58 points more old-task success than EWC-, O-LoRA- and InfLoRA-style training at comparable new-task success, and the effect holds across tasks, seeds and a two-task sequence.",
+          "link": "https://arxiv.org/abs/2612.16706v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.16706v1",
+          "published": "2026-12-10T13:03:37Z",
+          "updated": "2026-12-10T13:03:37Z",
+          "authors": [
+            "Zirui Li",
+            "Zhiqi Mao",
+            "Dongming Wu",
+            "Qihang Huang",
+            "Yangang Ren",
+            "Boyu Ma",
+            "Ziwei Liu",
+            "Chen Lv"
+          ],
+          "categories": [
+            "cs.RO"
+          ],
+          "score": 77,
+          "importanceLevel": "S",
+          "lane": "VLA",
+          "dimensionScores": {
+            "relevance": 62,
+            "novelty": 10,
+            "impact": 6,
+            "practicality": 5,
+            "coreAlignment": 34
+          },
+          "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+          "summaryCn": "论文核心内容是：Vision-language-action (VLA) policies must keep acquiring skills after deployment, but fine-tuning them on a new task can erase the…",
+          "whyImportant": "命中VLA、机器人主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+          "reasonTags": [
+            "VLA",
+            "机器人"
+          ],
+          "innovationPoints": [
+            "提出具有跟踪价值的方法设计"
+          ],
+          "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+          "duplicateRisk": "low",
+          "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+          "retrievalGroups": [
+            "vla_core"
+          ],
+          "mergedCount": 1,
+          "mergedTitles": [
+            "Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning"
+          ]
+        },
+        {
+          "id": "2612.17206v1",
+          "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+          "summary": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-…",
+          "summaryRaw": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-conditioned control. We present WarpGeo-VLA, which combines VLA instruction understanding with geometric prediction and action refinement. To support future prediction under large UAV viewpoint changes, we use current depth and a VLA motion proposal to warp the observed RGB image into a candidate future view. A shared geometric backbone estimates current depth and processes the warped view together with instruction-conditioned action tokens transferred from the VLA. The future stream jointly predicts depth and updates these tokens to generate a refined action chunk. Joint action and depth supervision connects instruction-conditioned control with future geometric reasoning. On UAV-Flow-Sim, WarpGeo-VLA achieves 83.88% overall SR and 82.34% mean SR, outperforming the previous state-of-the-art method WorldVLN by 5.86 and 8.96 percentage points, respectively. On IndoorUAV-VLA, it achieves 61.13% SR and 21.28% NDTW, improving over WorldVLN by 19.37 and 7.80 points, respectively. Ablations and qualitative analyses support the benefits of geometric prediction and action refinement, while training curves show faster convergence.",
+          "link": "https://arxiv.org/abs/2612.17206v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.17206v1",
+          "published": "2026-12-10T17:59:09Z",
+          "updated": "2026-12-10T17:59:09Z",
+          "authors": [
+            "Le Liu",
+            "Yuhang Yang",
+            "Xuan Gao",
+            "Zefan Tian",
+            "Yiheng Zhang",
+            "Yuteng Ye",
+            "Xueqiang Lv",
+            "Di Xu"
+          ],
+          "categories": [
+            "cs.RO"
+          ],
+          "score": 74,
+          "importanceLevel": "A",
+          "lane": "Both",
+          "dimensionScores": {
+            "relevance": 51,
+            "novelty": 12,
+            "impact": 14,
+            "practicality": 3,
+            "coreAlignment": 31
+          },
+          "oneSentenceSummary": "该论文是偏VLA/WAM的重点候选，值得优先阅读。",
+          "summaryCn": "论文核心内容是：Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences.",
+          "whyImportant": "命中VLA、WAM、机器人、通用框架主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+          "reasonTags": [
+            "VLA",
+            "WAM",
+            "机器人",
+            "通用框架"
+          ],
+          "innovationPoints": [
+            "提出具有跟踪价值的方法设计"
+          ],
+          "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+          "duplicateRisk": "low",
+          "dedupeNote": "该论文在Both方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+          "retrievalGroups": [
+            "vla_core"
+          ],
+          "mergedCount": 1,
+          "mergedTitles": [
+            "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation"
+          ]
+        },
+        {
+          "id": "2612.17172v1",
+          "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+          "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation.",
+          "summaryRaw": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
+          "link": "https://arxiv.org/abs/2612.17172v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.17172v1",
+          "published": "2026-12-10T17:37:58Z",
+          "updated": "2026-12-10T17:37:58Z",
+          "authors": [
+            "Ruiyang Si",
+            "Guodong Lv",
+            "Jiayu Huang",
+            "Haoqing Wang",
+            "Xiaoyi Zhang",
+            "Kewei Zhang",
+            "Feixiang Ruan",
+            "Yintianrun Zhang"
+          ],
+          "categories": [
+            "cs.RO"
+          ],
+          "score": 70,
+          "importanceLevel": "A",
+          "lane": "Both",
+          "dimensionScores": {
+            "relevance": 43,
+            "novelty": 16,
+            "impact": 14,
+            "practicality": 3,
+            "coreAlignment": 26
+          },
+          "oneSentenceSummary": "该论文是偏VLA/WAM的重点候选，值得优先阅读。",
+          "summaryCn": "论文核心内容是：Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization.",
+          "whyImportant": "命中VLA、WAM、机器人、新基准主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+          "reasonTags": [
+            "VLA",
+            "WAM",
+            "机器人",
+            "新基准"
+          ],
+          "innovationPoints": [
+            "包含新基准或新数据评测"
+          ],
+          "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+          "duplicateRisk": "low",
+          "dedupeNote": "该论文在Both方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+          "retrievalGroups": [
+            "vla_core"
+          ],
+          "mergedCount": 1,
+          "mergedTitles": [
+            "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent"
+          ]
+        },
+        {
+          "id": "2612.16633v1",
+          "title": "PhAIL: Real-Robot Policy Benchmarking from First Principles",
+          "summary": "Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical trilemma: fixed task suites require re-running every prior model when tasks are added, pairwise arenas discard tied runs and output shifting Elo scores instead of task completion rates, and raw averages confoun…",
+          "summaryRaw": "Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical trilemma: fixed task suites require re-running every prior model when tasks are added, pairwise arenas discard tied runs and output shifting Elo scores instead of task completion rates, and raw averages confound policy skill with lucky task or session draws. We address this from first principles with a closed-loop real-robot benchmarking framework, deployed as PhAIL (https://phail.ai). By running multi-policy batches on shared tabletop setups, an $L_2$-regularized additive log-odds model separates policy capability from task complexity and session variation, producing calibrated completion rates and 95% confidence intervals across sparse, unequal runs -- even when policies specialize across skills. Using those uncertainty estimates, an active scheduler selects which task and policy subset to run next by maximizing expected information gained per minute of lab time, automatically pairing new models and unseen tasks with fast calibrated reference policies (anchors). Validated on a 10,000-run simulation bank and deployed across 3,800 physical trials on 289 DROID tasks, PhAIL places eight robot policies, four zero-shot large language models, and human teleoperation (95.6%) on one completion scale. Video- and world-action models (61-68%) outperform standard vision-language-action policies (37-52%) across every skill family, and zero-shot OpenAI GPT-6.2 Astra leads autonomous models at 81.1%, yet every autonomous paradigm stays at or below 37% on multi-step tasks. Meanwhile, public simulator leaderboards correlate weakly with physical rankings (Kendall $τ= 0.42$-$0.50$), underscoring why continuous real-robot evaluation is essential.",
+          "link": "https://arxiv.org/abs/2612.16633v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.16633v1",
+          "published": "2026-12-10T12:16:22Z",
+          "updated": "2026-12-10T12:16:22Z",
+          "authors": [
+            "Sergey Arkhangelskiy",
+            "Dmitry Matov",
+            "Vladimir Yakunin",
+            "Alexander Sobol"
+          ],
+          "categories": [
+            "cs.RO",
+            "cs.AI",
+            "cs.LG"
+          ],
+          "score": 64,
+          "importanceLevel": "A",
+          "lane": "VLA",
+          "dimensionScores": {
+            "relevance": 48,
+            "novelty": 11,
+            "impact": 16,
+            "practicality": 0,
+            "coreAlignment": 31
+          },
+          "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+          "summaryCn": "论文核心内容是：Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical tr…",
+          "whyImportant": "命中VLA、机器人、新基准主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+          "reasonTags": [
+            "VLA",
+            "机器人",
+            "新基准"
+          ],
+          "innovationPoints": [
+            "包含新基准或新数据评测"
+          ],
+          "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+          "duplicateRisk": "low",
+          "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+          "retrievalGroups": [
+            "vla_core"
+          ],
+          "mergedCount": 1,
+          "mergedTitles": [
+            "PhAIL: Real-Robot Policy Benchmarking from First Principles"
+          ]
+        },
+        {
+          "id": "2612.17072v1",
+          "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+          "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights.",
+          "summaryRaw": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost ($0.88 vs. $192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
+          "link": "https://arxiv.org/abs/2612.17072v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.17072v1",
+          "published": "2026-12-10T16:48:52Z",
+          "updated": "2026-12-10T16:48:52Z",
+          "authors": [
+            "Peiyan Li",
+            "Tianyi Xia",
+            "Yunfan Lou",
+            "Yutao Wang",
+            "Xiyu Zhu",
+            "Tianle Jin",
+            "Chengdong Xu",
+            "Zihan Wang"
+          ],
+          "categories": [
+            "cs.RO"
+          ],
+          "score": 60,
+          "importanceLevel": "A",
+          "lane": "Both",
+          "dimensionScores": {
+            "relevance": 39,
+            "novelty": 7,
+            "impact": 13,
+            "practicality": 7,
+            "coreAlignment": 26
+          },
+          "oneSentenceSummary": "该论文是偏VLA/WAM的重点候选，值得优先阅读。",
+          "summaryCn": "论文核心内容是：Robot developers accumulate valuable experience when implementing and debugging tasks.",
+          "whyImportant": "命中VLA、WAM、机器人、真实实验主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+          "reasonTags": [
+            "VLA",
+            "WAM",
+            "机器人",
+            "真实实验"
+          ],
+          "innovationPoints": [
+            "提供真实场景实验验证"
+          ],
+          "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+          "duplicateRisk": "low",
+          "dedupeNote": "该论文在Both方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+          "retrievalGroups": [
+            "vla_core"
+          ],
+          "mergedCount": 1,
+          "mergedTitles": [
+            "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills"
+          ]
+        },
+        {
+          "id": "2612.16070v1",
+          "title": "FedVLA: Resource-Aware Sparse Attention for VLA Inference over Distributed Networks",
+          "summary": "The development of embodied intelligence is pushing vision-language-action (VLA) models from single-device execution toward distributed collaborative inference, where clients with heterogeneous local observations jointly support action decisions. Exchanging intermediate key-value (KV) representations provides a practical way to incorpora…",
+          "summaryRaw": "The development of embodied intelligence is pushing vision-language-action (VLA) models from single-device execution toward distributed collaborative inference, where clients with heterogeneous local observations jointly support action decisions. Exchanging intermediate key-value (KV) representations provides a practical way to incorporate cross-client context during local attention without directly centralizing raw observations. However, full cross-client KV representation exchange is inefficient because useful cross-client context is receiver-dependent and action-relevant, while clients are constrained by heterogeneous communication, computation, and memory resources. To address these challenges, this paper proposes FedVLA, a resource-aware sparse attention method for VLA inference over distributed networks. We first introduce the sparse cross-client KV representation exchange process for distributed VLA inference. Based on this process, we model the communication, computation, and memory costs, and formulate a constrained sparse KV selection problem. Then, we develop error-guided sparse attention approximation and receiver-specific KV relevance modeling to identify receiver-relevant cross-client KV representations. Furthermore, we construct a redundancy-aware submodular utility and develop a heterogeneity-aware sparse KV projection algorithm to obtain resource-feasible KV exchange decisions. Finally, experiments with OpenVLA on LIBERO demonstrate that FedVLA improves attention output fidelity and resource efficiency, reduces latency, and preserves task success rate.",
+          "link": "https://arxiv.org/abs/2612.16070v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.16070v1",
+          "published": "2026-12-10T03:58:08Z",
+          "updated": "2026-12-10T03:58:08Z",
+          "authors": [
+            "Gaochang Xie",
+            "Xiumei Deng",
+            "Renchao Xie",
+            "Zehui Xiong",
+            "Tao Huang"
+          ],
+          "categories": [],
+          "score": 57,
+          "importanceLevel": "A",
+          "lane": "VLA",
+          "dimensionScores": {
+            "relevance": 47,
+            "novelty": 6,
+            "impact": 0,
+            "practicality": 4,
+            "coreAlignment": 27
+          },
+          "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+          "summaryCn": "论文核心内容是：The development of embodied intelligence is pushing vision-language-action (VLA) models from single-device execution toward distrib…",
+          "whyImportant": "命中VLA、机器人主题，分类覆盖，并体现较强的新颖性与影响潜力。",
+          "reasonTags": [
+            "VLA",
+            "机器人"
+          ],
+          "innovationPoints": [
+            "提出具有跟踪价值的方法设计"
+          ],
+          "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+          "duplicateRisk": "low",
+          "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+          "retrievalGroups": [
+            "vla_core"
+          ],
+          "mergedCount": 1,
+          "mergedTitles": [
+            "FedVLA: Resource-Aware Sparse Attention for VLA Inference over Distributed Networks"
+          ]
+        }
+      ],
+      "paperSets": {
+        "overall": [
+          {
+            "id": "2612.16143v1",
+            "title": "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures",
+            "summary": "Vision-Language-Action (VLA) models may enable general-purpose robotic manipulation, yet current state of the arts are often trapped in loops of ineffective actions, repeating similar actions from nearly unchanged observations until the execution budget runs out, leading to task failure. Existing approaches to detect or recover from fail…",
+            "summaryRaw": "Vision-Language-Action (VLA) models may enable general-purpose robotic manipulation, yet current state of the arts are often trapped in loops of ineffective actions, repeating similar actions from nearly unchanged observations until the execution budget runs out, leading to task failure. Existing approaches to detect or recover from failures typically rely on auxiliary models, labeled failure data, or repeated policy forward passes, limiting their practicality at deployment. In such loops, we instead look inside the policy and observe that its visual state and action-related visual attention jointly change little across decisions, a phenomenon we coin Visual State-Attention Stagnation (VSAS). Building on this, we propose a training-free failure detector that accumulates a per-decision VSAS score over time and raises a failure alarm when VSAS persists. To break these loops, we further propose AVS (Amplified Visual State), a training-free method that amplifies the small differences in the visual state, gated by the stagnation score, aiming to make the outcome of the policy's attempts stand out and shift its attention and, with it, its action. Experiments with four VLA policies show that our detector outperforms existing failure detectors, including training-based ones, and that AVS improves task success in in-distribution and out-of-distribution settings and on a real robot, rivaling training-based mitigation methods, both with a single forward pass per decision.",
+            "link": "https://arxiv.org/abs/2612.16143v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.16143v1",
+            "published": "2026-12-10T05:19:56Z",
+            "updated": "2026-12-10T05:19:56Z",
+            "authors": [
+              "Hyeonbeom Choi",
+              "Daechul Ahn",
+              "Taewook Kang",
+              "Jonghyun Choi"
+            ],
+            "categories": [
+              "cs.RO",
+              "cs.CV",
+              "cs.LG"
+            ],
+            "score": 100,
+            "importanceLevel": "S",
+            "lane": "VLA",
+            "dimensionScores": {
+              "relevance": 80,
+              "novelty": 6,
+              "impact": 23,
+              "practicality": 12,
+              "coreAlignment": 39
+            },
+            "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models may enable general-purpose robotic manipulation, yet current state of the arts are often trappe…",
+            "whyImportant": "命中VLA、机器人、通用框架、真实实验主题，分类覆盖cs.RO / cs.CV，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "机器人",
+              "通用框架",
+              "真实实验"
+            ],
+            "innovationPoints": [
+              "提供真实场景实验验证"
+            ],
+            "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures"
+            ]
+          },
+          {
+            "id": "2612.16918v1",
+            "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+            "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling.",
+            "summaryRaw": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2) scale-specific constraints can reshape this distribution, and the coarsest scale is the only placement with no upstream path for action leakage, which yields the clearest localization. MiDiVLA therefore applies a degeneration constraint to concentrate temporally critical dynamics at the coarsest scale, where compression suppresses appearance-specific information while preserving action-relevant transitions. A temporal composition branch further promotes reusable transition dynamics over frame-specific artifacts. The resulting latent actions provide pseudo-labels for VLA pretraining on Internet videos, followed by adaptation with limited robot data. We evaluate MiDiVLA on LARY, SimplerEnv, and four real-world Franka manipulation tasks. MiDiVLA achieves competitive average representation quality on LARY, with particular strength on robot-centric splits. With EgoDex pretraining, it improves average success from 52.1\\% to 64.6\\% in SimplerEnv and from 38.7\\% to 61.7\\% on the Franka tasks.",
+            "link": "https://arxiv.org/abs/2612.16918v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.16918v1",
+            "published": "2026-12-10T15:22:19Z",
+            "updated": "2026-12-10T15:22:19Z",
+            "authors": [
+              "Weiyu Zhao",
+              "Haozhe Xie",
+              "Shuo Yang",
+              "Sizhe Zhao",
+              "Huan Wang",
+              "Shuigen Wang",
+              "Qinglin Liu",
+              "Chenyang Wang"
+            ],
+            "categories": [
+              "cs.CV",
+              "cs.RO"
+            ],
+            "score": 100,
+            "importanceLevel": "S",
+            "lane": "VLA",
+            "dimensionScores": {
+              "relevance": 74,
+              "novelty": 12,
+              "impact": 25,
+              "practicality": 0,
+              "coreAlignment": 37
+            },
+            "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleo…",
+            "whyImportant": "命中VLA、机器人、通用框架、真实实验主题，分类覆盖cs.CV / cs.RO，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "机器人",
+              "通用框架",
+              "真实实验"
+            ],
+            "innovationPoints": [
+              "涉及新的训练或预训练范式",
+              "提供真实场景实验验证"
+            ],
+            "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos"
+            ]
+          },
+          {
+            "id": "2612.16278v1",
+            "title": "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery",
+            "summary": "Recent advances in vision-language-action (VLA) models have demonstrated strong generalization in robotic manipulation, yet long-horizon execution remains vulnerable to perception and control disturbances. Existing monitors detect anomalies but lack physical attribution, while rollback recovery can discard valid progress.",
+            "summaryRaw": "Recent advances in vision-language-action (VLA) models have demonstrated strong generalization in robotic manipulation, yet long-horizon execution remains vulnerable to perception and control disturbances. Existing monitors detect anomalies but lack physical attribution, while rollback recovery can discard valid progress. Moreover, failure annotations remain costly despite the availability of successful demonstrations. To address these challenges, we propose a runtime diagnosis-to-recovery framework, that leverages successful executions as both priors for learning execution consistency and references for corrective recovery. We construct pseudo-inconsistent samples from successful trajectories to learn joint execution consistency, while independently modeling factor-wise marginal deviations. At runtime, joint consistency scoring detects execution anomalies, while calibrated marginal evidence identifies the affected physical factors. The resulting diagnosis guides recovery target selection from successful execution experience, enabling targeted local corrections while preserving valid task progress. Extensive experiments on LIBERO-10, SimplerEnv, and real-world manipulation tasks demonstrate that SAVER achieves 92.70\\% ROC-AUC on LIBERO-10, outperforming the strongest reported baseline by 12.50 percentage points, and 84.13\\% factor-level attribution accuracy, while improving end-to-end task success from 85.46\\% to 92.24\\% without retraining the underlying VLA policy.",
+            "link": "https://arxiv.org/abs/2612.16278v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.16278v1",
+            "published": "2026-12-10T07:42:23Z",
+            "updated": "2026-12-10T07:42:23Z",
+            "authors": [
+              "Boxiang Wang",
+              "Huizhi Chen",
+              "Zhiquan Wang",
+              "Zhaolin Yuan",
+              "Chao Yao"
+            ],
+            "categories": [
+              "cs.RO",
+              "cs.AI",
+              "cs.CV"
+            ],
+            "score": 97,
+            "importanceLevel": "S",
+            "lane": "VLA",
+            "dimensionScores": {
+              "relevance": 81,
+              "novelty": 10,
+              "impact": 18,
+              "practicality": 0,
+              "coreAlignment": 40
+            },
+            "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Recent advances in vision-language-action (VLA) models have demonstrated strong generalization in robotic manipulation, yet long-ho…",
+            "whyImportant": "命中VLA、机器人、真实实验主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "机器人",
+              "真实实验"
+            ],
+            "innovationPoints": [
+              "提供真实场景实验验证"
+            ],
+            "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery"
+            ]
+          },
+          {
+            "id": "2612.16123v1",
+            "title": "How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies",
+            "summary": "In vision-language-action (VLA) models, action chunking is a key technique for improving robotic manipulation capabilities. However, longer action chunks slow the model's response to new information, whereas shorter chunks are more prone to motion discontinuities due to mode switching.",
+            "summaryRaw": "In vision-language-action (VLA) models, action chunking is a key technique for improving robotic manipulation capabilities. However, longer action chunks slow the model's response to new information, whereas shorter chunks are more prone to motion discontinuities due to mode switching. Therefore, selecting the optimal chunk length remains a major challenge. Existing methods based on empirically selected chunk lengths constrain the performance and scalability of VLA models across different manipulation tasks during inference. To address this issue, we propose Interaction-Guided Action Chunking (IGAC), an adaptive action chunking strategy. This strategy determines the initial execution horizon based on the degree of disagreement among candidate actions and uses gripper feedback and wrist-view visual observations to drive a hidden semi-Markov model that adaptively adjusts the execution horizon. Results across multiple simulation environments and real robots demonstrate that our method significantly outperforms existing state-of-the-art methods. The source code and pretrained models will be publicly released upon acceptance.",
+            "link": "https://arxiv.org/abs/2612.16123v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.16123v1",
+            "published": "2026-12-10T04:53:33Z",
+            "updated": "2026-12-10T04:53:33Z",
+            "authors": [
+              "Ruoyu Wang",
+              "Mingyu Ma",
+              "Xintong Liu",
+              "Shengyao Zhou",
+              "Ying Wang",
+              "Rui Qian",
+              "Dawen Tian",
+              "Wenqi Ren"
+            ],
+            "categories": [
+              "cs.RO"
+            ],
+            "score": 100,
+            "importanceLevel": "S",
+            "lane": "VLA",
+            "dimensionScores": {
+              "relevance": 71,
+              "novelty": 6,
+              "impact": 21,
+              "practicality": 10,
+              "coreAlignment": 34
+            },
+            "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：In vision-language-action (VLA) models, action chunking is a key technique for improving robotic manipulation capabilities.",
+            "whyImportant": "命中VLA、机器人、真实实验主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "机器人",
+              "真实实验"
+            ],
+            "innovationPoints": [
+              "提供真实场景实验验证"
+            ],
+            "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies"
+            ]
+          },
+          {
+            "id": "2612.15996v1",
+            "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+            "summary": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computa…",
+            "summaryRaw": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computation during training and inference. We propose \\textbf{Edge-Expert VLA (EE-VLA)}, an efficient and scalable framework that preserves the host VLA's original vision--language pathway while assigning lightweight visual experts to additional cameras. Each expert extracts a single compact token that directly conditions action generation, reducing visual encoding and action-side costs while bypassing the large VLM. These decoupled experts can operate in parallel with the host VLA's vision--language processing or be deployed near their respective cameras to further reduce central computational load. Across three manipulation benchmarks using GR00T N1.7 and $π_{0.5}$ models, EE-VLA achieves comparable or improved performance over conventional full multi-view processing. On RoboCasa-GR1-Tabletop-Tasks, five-camera EE-VLA achieves 66.3\\% success rate with GR00T N1.7, compared with 66.1\\% for conventional processing and 51.2\\% for the single-camera baseline. With $π_{0.5}$, EE-VLA achieves 59.2\\% versus 45.2\\% for conventional processing. Scaling from one to five cameras increases inference FLOPs by only 25.0\\% with EE-VLA, compared with 214.5\\% conventionally, while also reducing training costs and inference latency. Further analyses reveal how complementary viewpoints improve robustness to camera disruptions and policy learning efficiency, and characterize the contribution of individual views to action prediction. Overall, EE-VLA provides a scalable approach to leveraging multi-view perception in VLA models with substantially reduced computational overhead.",
+            "link": "https://arxiv.org/abs/2612.15996v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.15996v1",
+            "published": "2026-12-10T02:04:45Z",
+            "updated": "2026-12-10T02:04:45Z",
+            "authors": [
+              "Sohyun An",
+              "Jieyu Lin",
+              "Anxhelo Diko",
+              "Ziyun Li",
+              "Vikas Natesh",
+              "Gianmarco Ottavi",
+              "Ennio Salemi",
+              "Cho-Jui Hsieh"
+            ],
+            "categories": [
+              "cs.CV",
+              "cs.AI"
+            ],
+            "score": 94,
+            "importanceLevel": "S",
+            "lane": "VLA",
+            "dimensionScores": {
+              "relevance": 75,
+              "novelty": 11,
+              "impact": 6,
+              "practicality": 8,
+              "coreAlignment": 34
+            },
+            "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robo…",
+            "whyImportant": "命中VLA、机器人、新基准主题，分类覆盖cs.CV / cs.AI，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "机器人",
+              "新基准"
+            ],
+            "innovationPoints": [
+              "包含新基准或新数据评测"
+            ],
+            "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models"
+            ]
+          },
+          {
+            "id": "2612.17024v1",
+            "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+            "summary": "Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging. Existing runtime safety filters typically enforce geometric constraints by minimizing deviations from nominal actions, yet lack explicit guidance for advancing the…",
+            "summaryRaw": "Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging. Existing runtime safety filters typically enforce geometric constraints by minimizing deviations from nominal actions, yet lack explicit guidance for advancing the task when those actions are obstructed. To address this limitation, we propose DoS-VLA, a two-stage framework comprising task-guided safety teacher construction and event-aware policy distillation. In the first stage, the teacher incorporates stage-dependent geometric goals into a control barrier function-based quadratic program to promote task progress under safety constraints. A reinforcement learning policy adaptively adjusts the guidance strength to balance adherence to nominal actions with progress toward these goals. In the second stage, event-aware flow matching distills the teacher's executed actions from successful, collision-free trajectories into a VLA student. The resulting student generates actions directly from observations and language instructions, without requiring privileged geometric information or online safety optimization. On SafeLIBERO, the adaptive teacher achieves a $64.25\\%$ safe success rate (SSR) across 32 task--level configurations. Event-aware sampling achieves $66.94\\%$ student SSR, compared with $64.50\\%$ for uniform sampling, while attaining an $81.00\\%$ task success rate.",
+            "link": "https://arxiv.org/abs/2612.17024v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.17024v1",
+            "published": "2026-12-10T16:15:30Z",
+            "updated": "2026-12-10T16:15:30Z",
+            "authors": [
+              "Diyuan Hou",
+              "Yifan Tang",
+              "Zhicheng Li",
+              "MingMing Yu",
+              "Yuxin Lin",
+              "Jiabin Lou",
+              "Jie Luo",
+              "Zhaoxin Fan"
+            ],
+            "categories": [
+              "cs.RO",
+              "cs.AI"
+            ],
+            "score": 89,
+            "importanceLevel": "S",
+            "lane": "VLA",
+            "dimensionScores": {
+              "relevance": 78,
+              "novelty": 7,
+              "impact": 9,
+              "practicality": 4,
+              "coreAlignment": 37
+            },
+            "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while mainta…",
+            "whyImportant": "命中VLA、机器人主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "机器人"
+            ],
+            "innovationPoints": [
+              "提出具有跟踪价值的方法设计"
+            ],
+            "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models"
+            ]
+          },
+          {
+            "id": "2612.16438v1",
+            "title": "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models",
+            "summary": "Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation. However, their visual representations often lack explicit modeling and supervision of 3D spatial structure and geometric relations, which results in degraded performance under environmental perturbations and insufficient precision…",
+            "summaryRaw": "Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation. However, their visual representations often lack explicit modeling and supervision of 3D spatial structure and geometric relations, which results in degraded performance under environmental perturbations and insufficient precision for contact-rich, fine-grained tasks. While recent geometry-aware VLA methods incorporate geometric information into policy learning, they are often tightly coupled to backbone-specific architectures and cannot be easily adapted to different base VLAs. To address this limitation, we introduce GeoRefiner, a geometry-conditioned plug-and-play framework for inference-time action refinement. It leverages task-relevant geometric features to predict residual action corrections and employs a staged training strategy that progressively establishes geometry-aware representations and enables lightweight adaptation to new systems. Extensive experiments across multiple benchmarks and diverse base VLA models demonstrate that GeoRefiner consistently improves performance and can be adapted across architectures with limited additional training.",
+            "link": "https://arxiv.org/abs/2612.16438v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.16438v1",
+            "published": "2026-12-10T09:39:50Z",
+            "updated": "2026-12-10T09:39:50Z",
+            "authors": [
+              "Haijier Chen",
+              "Shoujian Zhang",
+              "Xiaoquan Sun",
+              "Bo Chen",
+              "Ziyi Ding",
+              "Jiahui Chen",
+              "Jiarun Zhu",
+              "Huanzhang Hu"
+            ],
+            "categories": [
+              "cs.CV",
+              "cs.AI"
+            ],
+            "score": 91,
+            "importanceLevel": "S",
+            "lane": "VLA",
+            "dimensionScores": {
+              "relevance": 75,
+              "novelty": 11,
+              "impact": 11,
+              "practicality": 0,
+              "coreAlignment": 34
+            },
+            "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation.",
+            "whyImportant": "命中VLA、机器人、新基准、通用框架主题，分类覆盖cs.CV / cs.AI，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "机器人",
+              "新基准",
+              "通用框架"
+            ],
+            "innovationPoints": [
+              "包含新基准或新数据评测"
+            ],
+            "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models"
+            ]
+          },
+          {
+            "id": "2612.16461v1",
+            "title": "Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control",
+            "summary": "Monolithic vision-language-action (VLA) models keep a multi-billion-parameter decoder inside the control loop, where batch-one DRAM bandwidth bounds the decision rate: a 3B-parameter FP16 autoregressive decoder on a 68 GB/s edge module needs at least 353 ms for one four-token command. Vision-Predictor-Action (VPA) and Aero-VPA remove lan…",
+            "summaryRaw": "Monolithic vision-language-action (VLA) models keep a multi-billion-parameter decoder inside the control loop, where batch-one DRAM bandwidth bounds the decision rate: a 3B-parameter FP16 autoregressive decoder on a 68 GB/s edge module needs at least 353 ms for one four-token command. Vision-Predictor-Action (VPA) and Aero-VPA remove language decoding from the loop and run a sub-20M-parameter latent predictor with a two-step flow-matching solver, but their preprints show that such a loop is neither a semantic planner nor safe without a deterministic shield. We therefore treat VPA as a subcortical-cerebellar co-processor and specify the rest of the brain around it. We contribute (i) Brain-VPA, a unified eight-part cortico-cerebellar architecture with an end-to-end multi-rate dataflow, explicit tensor interfaces, a three-bus asynchronous contract, and a bandwidth-schedulability condition for the whole pipeline; (ii) a sharp-wave-ripple-inspired offline consolidation loop that distills cortex-solved recoveries into skill-gated cerebellar primitives with exact non-interference and into verified finite-state rules for the basal ganglia; (iii) a hypothalamic allostasis governor that enters energy, thermal and compute budgets into the runtime objective as barrier constraints and gives a compute-aware safe-speed bound; and (iv) remedies for VPA's open issues (multi-milestone phase resets, the mini-batch VICReg rank floor, copycat causal confusion, sim-to-real transfer) and for two integration bottlenecks (cross-frequency jitter, shield-versus-replanning arbitration). The paper reports no new robot or training experiments and closes with a pre-registered evaluation protocol.",
+            "link": "https://arxiv.org/abs/2612.16461v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.16461v1",
+            "published": "2026-12-10T09:55:24Z",
+            "updated": "2026-12-10T09:55:24Z",
+            "authors": [
+              "Yeonseok Lee"
+            ],
+            "categories": [
+              "cs.RO",
+              "cs.AI"
+            ],
+            "score": 86,
+            "importanceLevel": "S",
+            "lane": "VLA",
+            "dimensionScores": {
+              "relevance": 65,
+              "novelty": 11,
+              "impact": 12,
+              "practicality": 7,
+              "coreAlignment": 37
+            },
+            "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Monolithic vision-language-action (VLA) models keep a multi-billion-parameter decoder inside the control loop, where batch-one DRAM…",
+            "whyImportant": "命中VLA、机器人、新基准、通用框架主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "机器人",
+              "新基准",
+              "通用框架"
+            ],
+            "innovationPoints": [
+              "提出具有跟踪价值的方法设计"
+            ],
+            "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control"
+            ]
+          },
+          {
+            "id": "2612.16579v1",
+            "title": "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation",
+            "summary": "A dexterous hand can change how it holds a tool after picking it up, and tool use often requires it: a claw hammer picked for striking must be rotated in the hand before it can pry, closed scissors must be opened before cutting, and a pencil held eraser-end forward must be flipped before writing. Task-oriented grasping chooses a grasp on…",
+            "summaryRaw": "A dexterous hand can change how it holds a tool after picking it up, and tool use often requires it: a claw hammer picked for striking must be rotated in the hand before it can pry, closed scissors must be opened before cutting, and a pencil held eraser-end forward must be flipped before writing. Task-oriented grasping chooses a grasp once, before the pick; in-hand reorientation is given its goal. Neither judges whether the grasp already in the hand fits the instructed use. We study task-conditioned in-hand regrasping: given the use and the current grasp, judge whether the grasp affords the use, and if not, change it in hand. We present REUSE (REgrasping for USE) and a simulated benchmark with three tools. A vision-language model (VLM), fine-tuned on grasp states labeled by simulator predicates, makes the judgment from a third-person and a wrist view; reinforcement-learning teachers, chained backward from the final use, pick, regrasp, and use the tools; and the regrasp is distilled into a vision-language-action (VLA) policy. We test the step by the use that follows it. From grasps that a teacher delivers, using the tool directly succeeds from 50.2% of the hammer and 46.7% of the pencil starts, and always regrasping from 50.0% and 44.3%; judging first raises this to 99.7% and 89.7%, within 1.3 points of an oracle decision. The hammer is always delivered in the strike grasp, so the instruction alone decides; the pencil grasp must be read from the images, and without the wrist view the pencil falls to 42.8%. When the VLA takes the step by itself, the use succeeds from 97.0% and 75.9%. For scissors, whose regrasp is harmless when it is not needed, always opening the jaw is best (98.9% against 94.3% without the step). A general-purpose multimodal model answers 28.9% of the planner's test questions, the planner 77.1%.",
+            "link": "https://arxiv.org/abs/2612.16579v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.16579v1",
+            "published": "2026-12-10T11:38:35Z",
+            "updated": "2026-12-10T11:38:35Z",
+            "authors": [
+              "Wolin Liang",
+              "Yirui Yuan",
+              "Chenxu Zhang",
+              "Zhoutou Liu",
+              "Yang Gao",
+              "Zhanpeng Jin"
+            ],
+            "categories": [
+              "cs.RO",
+              "cs.AI",
+              "cs.CV",
+              "cs.LG"
+            ],
+            "score": 81,
+            "importanceLevel": "S",
+            "lane": "VLA",
+            "dimensionScores": {
+              "relevance": 65,
+              "novelty": 11,
+              "impact": 19,
+              "practicality": 0,
+              "coreAlignment": 42
+            },
+            "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：A dexterous hand can change how it holds a tool after picking it up, and tool use often requires it: a claw hammer picked for strik…",
+            "whyImportant": "命中VLA、机器人、新基准、通用框架主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "机器人",
+              "新基准",
+              "通用框架"
+            ],
+            "innovationPoints": [
+              "包含新基准或新数据评测"
+            ],
+            "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation"
+            ]
+          },
+          {
+            "id": "2612.16444v1",
+            "title": "FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models",
+            "summary": "Robotic manipulation requires precise visual detail and broader scene context, yet their relevance shifts across camera views as a task unfolds. Vision-language-action (VLA) models typically pass dense visual tokens from every view to the policy backbone at each planning step, incurring computation for both task-relevant evidence and red…",
+            "summaryRaw": "Robotic manipulation requires precise visual detail and broader scene context, yet their relevance shifts across camera views as a task unfolds. Vision-language-action (VLA) models typically pass dense visual tokens from every view to the policy backbone at each planning step, incurring computation for both task-relevant evidence and redundant regions. We present FocalRoute, a task-conditioned visual routing framework that balances explicit detail with compressed context. A Visual Token Selector branch jointly selects task-relevant visual tokens across views, while a Visual Token Aggregator branch combines all valid visual tokens into a small set of aggregated tokens, retaining a path to information beyond the selected regions. At each planning step, FocalRoute reallocates a fixed visual budget across views based on the current observation and instruction. Offline semantic annotations calibrate the selection budget and supervise the Selector, while the Aggregator learns from action prediction. With 64 and 128 visual tokens, FocalRoute-equipped $π_{0.5}$ achieves 95.60% and 97.05% success on LIBERO, respectively. On an NVIDIA RTX 4090, their measured end-to-end inference latencies are 15.57 and 16.76 ms, compared with 27.39 ms for the uncompressed 512-visual-token policy, yielding $1.76\\times$ and $1.63\\times$ speedups, respectively.",
+            "link": "https://arxiv.org/abs/2612.16444v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.16444v1",
+            "published": "2026-12-10T09:42:20Z",
+            "updated": "2026-12-10T09:42:20Z",
+            "authors": [
+              "Shenli Zheng",
+              "Yu Zhong",
+              "Jiacheng Yang",
+              "Rongyu Zhang",
+              "Zhou Fang",
+              "Enyu Li",
+              "Peiwen Lin",
+              "Chuang Wang"
+            ],
+            "categories": [
+              "cs.CV",
+              "cs.RO"
+            ],
+            "score": 84,
+            "importanceLevel": "S",
+            "lane": "VLA",
+            "dimensionScores": {
+              "relevance": 78,
+              "novelty": 6,
+              "impact": 9,
+              "practicality": 0,
+              "coreAlignment": 37
+            },
+            "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Robotic manipulation requires precise visual detail and broader scene context, yet their relevance shifts across camera views as a…",
+            "whyImportant": "命中VLA、机器人主题，分类覆盖cs.CV / cs.RO，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "机器人"
+            ],
+            "innovationPoints": [
+              "提出具有跟踪价值的方法设计"
+            ],
+            "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models"
+            ]
+          },
+          {
+            "id": "2612.17132v1",
+            "title": "Real-Time VLAs with World Model Foresight",
+            "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment.",
+            "summaryRaw": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
+            "link": "https://arxiv.org/abs/2612.17132v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.17132v1",
+            "published": "2026-12-10T17:13:33Z",
+            "updated": "2026-12-10T17:13:33Z",
+            "authors": [
+              "Kangye Ji",
+              "Lei Bai",
+              "Huanan Liu",
+              "Ye Li",
+              "Hanyun Cui",
+              "Liuyang Song",
+              "Chenglei Wu",
+              "Hongbo Zhang"
+            ],
+            "categories": [
+              "cs.RO",
+              "cs.AI",
+              "cs.CV"
+            ],
+            "score": 78,
+            "importanceLevel": "S",
+            "lane": "VLA",
+            "dimensionScores": {
+              "relevance": 65,
+              "novelty": 7,
+              "impact": 18,
+              "practicality": 0,
+              "coreAlignment": 40
+            },
+            "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control.",
+            "whyImportant": "命中VLA、WAM、机器人、真实实验主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "WAM",
+              "机器人",
+              "真实实验"
+            ],
+            "innovationPoints": [
+              "提供真实场景实验验证"
+            ],
+            "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "Real-Time VLAs with World Model Foresight"
+            ]
+          },
+          {
+            "id": "2612.16706v1",
+            "title": "Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning",
+            "summary": "Vision-language-action (VLA) policies must keep acquiring skills after deployment, but fine-tuning them on a new task can erase the skills they already have. We present, to the best of our knowledge, the first study of weight-space programming (WSP) for continual learning of VLA manipulation policies, in which a language-model agent read…",
+            "summaryRaw": "Vision-language-action (VLA) policies must keep acquiring skills after deployment, but fine-tuning them on a new task can erase the skills they already have. We present, to the best of our knowledge, the first study of weight-space programming (WSP) for continual learning of VLA manipulation policies, in which a language-model agent reads and edits network weights directly. In our learn-then-edit method, ALTER (Agent-Led Tuning-free Editing for Robots), gradient-based LoRA fine-tuning learns the new task; an LLM agent, GPT-6 Astra, then writes a short, gradient-free program that keeps the low-rank update active on new-task inputs and suppresses it on old-task inputs, using seven tools and a fixed budget of closed-loop practice rollouts. On $π_{0.5}$ with LIBERO-PRO tasks that swap the objects of a known instruction, LoRA raises new-task success from 20.0% to 73.7% but lowers old-task success from 97.5% to 26.0%. In four independent agent sessions of under one hour each, editing cuts this forgetting by 88-94%. Fixed editing programs retain 30-58 points more old-task success than EWC-, O-LoRA- and InfLoRA-style training at comparable new-task success, and the effect holds across tasks, seeds and a two-task sequence.",
+            "link": "https://arxiv.org/abs/2612.16706v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.16706v1",
+            "published": "2026-12-10T13:03:37Z",
+            "updated": "2026-12-10T13:03:37Z",
+            "authors": [
+              "Zirui Li",
+              "Zhiqi Mao",
+              "Dongming Wu",
+              "Qihang Huang",
+              "Yangang Ren",
+              "Boyu Ma",
+              "Ziwei Liu",
+              "Chen Lv"
+            ],
+            "categories": [
+              "cs.RO"
+            ],
+            "score": 77,
+            "importanceLevel": "S",
+            "lane": "VLA",
+            "dimensionScores": {
+              "relevance": 62,
+              "novelty": 10,
+              "impact": 6,
+              "practicality": 5,
+              "coreAlignment": 34
+            },
+            "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Vision-language-action (VLA) policies must keep acquiring skills after deployment, but fine-tuning them on a new task can erase the…",
+            "whyImportant": "命中VLA、机器人主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "机器人"
+            ],
+            "innovationPoints": [
+              "提出具有跟踪价值的方法设计"
+            ],
+            "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning"
+            ]
+          },
+          {
+            "id": "2612.17206v1",
+            "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+            "summary": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-…",
+            "summaryRaw": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-conditioned control. We present WarpGeo-VLA, which combines VLA instruction understanding with geometric prediction and action refinement. To support future prediction under large UAV viewpoint changes, we use current depth and a VLA motion proposal to warp the observed RGB image into a candidate future view. A shared geometric backbone estimates current depth and processes the warped view together with instruction-conditioned action tokens transferred from the VLA. The future stream jointly predicts depth and updates these tokens to generate a refined action chunk. Joint action and depth supervision connects instruction-conditioned control with future geometric reasoning. On UAV-Flow-Sim, WarpGeo-VLA achieves 83.88% overall SR and 82.34% mean SR, outperforming the previous state-of-the-art method WorldVLN by 5.86 and 8.96 percentage points, respectively. On IndoorUAV-VLA, it achieves 61.13% SR and 21.28% NDTW, improving over WorldVLN by 19.37 and 7.80 points, respectively. Ablations and qualitative analyses support the benefits of geometric prediction and action refinement, while training curves show faster convergence.",
+            "link": "https://arxiv.org/abs/2612.17206v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.17206v1",
+            "published": "2026-12-10T17:59:09Z",
+            "updated": "2026-12-10T17:59:09Z",
+            "authors": [
+              "Le Liu",
+              "Yuhang Yang",
+              "Xuan Gao",
+              "Zefan Tian",
+              "Yiheng Zhang",
+              "Yuteng Ye",
+              "Xueqiang Lv",
+              "Di Xu"
+            ],
+            "categories": [
+              "cs.RO"
+            ],
+            "score": 74,
+            "importanceLevel": "A",
+            "lane": "Both",
+            "dimensionScores": {
+              "relevance": 51,
+              "novelty": 12,
+              "impact": 14,
+              "practicality": 3,
+              "coreAlignment": 31
+            },
+            "oneSentenceSummary": "该论文是偏VLA/WAM的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences.",
+            "whyImportant": "命中VLA、WAM、机器人、通用框架主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "WAM",
+              "机器人",
+              "通用框架"
+            ],
+            "innovationPoints": [
+              "提出具有跟踪价值的方法设计"
+            ],
+            "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在Both方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation"
+            ]
+          },
+          {
+            "id": "2612.17172v1",
+            "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+            "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation.",
+            "summaryRaw": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
+            "link": "https://arxiv.org/abs/2612.17172v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.17172v1",
+            "published": "2026-12-10T17:37:58Z",
+            "updated": "2026-12-10T17:37:58Z",
+            "authors": [
+              "Ruiyang Si",
+              "Guodong Lv",
+              "Jiayu Huang",
+              "Haoqing Wang",
+              "Xiaoyi Zhang",
+              "Kewei Zhang",
+              "Feixiang Ruan",
+              "Yintianrun Zhang"
+            ],
+            "categories": [
+              "cs.RO"
+            ],
+            "score": 70,
+            "importanceLevel": "A",
+            "lane": "Both",
+            "dimensionScores": {
+              "relevance": 43,
+              "novelty": 16,
+              "impact": 14,
+              "practicality": 3,
+              "coreAlignment": 26
+            },
+            "oneSentenceSummary": "该论文是偏VLA/WAM的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization.",
+            "whyImportant": "命中VLA、WAM、机器人、新基准主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "WAM",
+              "机器人",
+              "新基准"
+            ],
+            "innovationPoints": [
+              "包含新基准或新数据评测"
+            ],
+            "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在Both方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent"
+            ]
+          },
+          {
+            "id": "2612.16633v1",
+            "title": "PhAIL: Real-Robot Policy Benchmarking from First Principles",
+            "summary": "Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical trilemma: fixed task suites require re-running every prior model when tasks are added, pairwise arenas discard tied runs and output shifting Elo scores instead of task completion rates, and raw averages confoun…",
+            "summaryRaw": "Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical trilemma: fixed task suites require re-running every prior model when tasks are added, pairwise arenas discard tied runs and output shifting Elo scores instead of task completion rates, and raw averages confound policy skill with lucky task or session draws. We address this from first principles with a closed-loop real-robot benchmarking framework, deployed as PhAIL (https://phail.ai). By running multi-policy batches on shared tabletop setups, an $L_2$-regularized additive log-odds model separates policy capability from task complexity and session variation, producing calibrated completion rates and 95% confidence intervals across sparse, unequal runs -- even when policies specialize across skills. Using those uncertainty estimates, an active scheduler selects which task and policy subset to run next by maximizing expected information gained per minute of lab time, automatically pairing new models and unseen tasks with fast calibrated reference policies (anchors). Validated on a 10,000-run simulation bank and deployed across 3,800 physical trials on 289 DROID tasks, PhAIL places eight robot policies, four zero-shot large language models, and human teleoperation (95.6%) on one completion scale. Video- and world-action models (61-68%) outperform standard vision-language-action policies (37-52%) across every skill family, and zero-shot OpenAI GPT-6.2 Astra leads autonomous models at 81.1%, yet every autonomous paradigm stays at or below 37% on multi-step tasks. Meanwhile, public simulator leaderboards correlate weakly with physical rankings (Kendall $τ= 0.42$-$0.50$), underscoring why continuous real-robot evaluation is essential.",
+            "link": "https://arxiv.org/abs/2612.16633v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.16633v1",
+            "published": "2026-12-10T12:16:22Z",
+            "updated": "2026-12-10T12:16:22Z",
+            "authors": [
+              "Sergey Arkhangelskiy",
+              "Dmitry Matov",
+              "Vladimir Yakunin",
+              "Alexander Sobol"
+            ],
+            "categories": [
+              "cs.RO",
+              "cs.AI",
+              "cs.LG"
+            ],
+            "score": 64,
+            "importanceLevel": "A",
+            "lane": "VLA",
+            "dimensionScores": {
+              "relevance": 48,
+              "novelty": 11,
+              "impact": 16,
+              "practicality": 0,
+              "coreAlignment": 31
+            },
+            "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical tr…",
+            "whyImportant": "命中VLA、机器人、新基准主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "机器人",
+              "新基准"
+            ],
+            "innovationPoints": [
+              "包含新基准或新数据评测"
+            ],
+            "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "PhAIL: Real-Robot Policy Benchmarking from First Principles"
+            ]
+          },
+          {
+            "id": "2612.17072v1",
+            "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+            "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights.",
+            "summaryRaw": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost ($0.88 vs. $192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
+            "link": "https://arxiv.org/abs/2612.17072v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.17072v1",
+            "published": "2026-12-10T16:48:52Z",
+            "updated": "2026-12-10T16:48:52Z",
+            "authors": [
+              "Peiyan Li",
+              "Tianyi Xia",
+              "Yunfan Lou",
+              "Yutao Wang",
+              "Xiyu Zhu",
+              "Tianle Jin",
+              "Chengdong Xu",
+              "Zihan Wang"
+            ],
+            "categories": [
+              "cs.RO"
+            ],
+            "score": 60,
+            "importanceLevel": "A",
+            "lane": "Both",
+            "dimensionScores": {
+              "relevance": 39,
+              "novelty": 7,
+              "impact": 13,
+              "practicality": 7,
+              "coreAlignment": 26
+            },
+            "oneSentenceSummary": "该论文是偏VLA/WAM的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Robot developers accumulate valuable experience when implementing and debugging tasks.",
+            "whyImportant": "命中VLA、WAM、机器人、真实实验主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "WAM",
+              "机器人",
+              "真实实验"
+            ],
+            "innovationPoints": [
+              "提供真实场景实验验证"
+            ],
+            "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在Both方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills"
+            ]
+          },
+          {
+            "id": "2612.16070v1",
+            "title": "FedVLA: Resource-Aware Sparse Attention for VLA Inference over Distributed Networks",
+            "summary": "The development of embodied intelligence is pushing vision-language-action (VLA) models from single-device execution toward distributed collaborative inference, where clients with heterogeneous local observations jointly support action decisions. Exchanging intermediate key-value (KV) representations provides a practical way to incorpora…",
+            "summaryRaw": "The development of embodied intelligence is pushing vision-language-action (VLA) models from single-device execution toward distributed collaborative inference, where clients with heterogeneous local observations jointly support action decisions. Exchanging intermediate key-value (KV) representations provides a practical way to incorporate cross-client context during local attention without directly centralizing raw observations. However, full cross-client KV representation exchange is inefficient because useful cross-client context is receiver-dependent and action-relevant, while clients are constrained by heterogeneous communication, computation, and memory resources. To address these challenges, this paper proposes FedVLA, a resource-aware sparse attention method for VLA inference over distributed networks. We first introduce the sparse cross-client KV representation exchange process for distributed VLA inference. Based on this process, we model the communication, computation, and memory costs, and formulate a constrained sparse KV selection problem. Then, we develop error-guided sparse attention approximation and receiver-specific KV relevance modeling to identify receiver-relevant cross-client KV representations. Furthermore, we construct a redundancy-aware submodular utility and develop a heterogeneity-aware sparse KV projection algorithm to obtain resource-feasible KV exchange decisions. Finally, experiments with OpenVLA on LIBERO demonstrate that FedVLA improves attention output fidelity and resource efficiency, reduces latency, and preserves task success rate.",
+            "link": "https://arxiv.org/abs/2612.16070v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.16070v1",
+            "published": "2026-12-10T03:58:08Z",
+            "updated": "2026-12-10T03:58:08Z",
+            "authors": [
+              "Gaochang Xie",
+              "Xiumei Deng",
+              "Renchao Xie",
+              "Zehui Xiong",
+              "Tao Huang"
+            ],
+            "categories": [],
+            "score": 57,
+            "importanceLevel": "A",
+            "lane": "VLA",
+            "dimensionScores": {
+              "relevance": 47,
+              "novelty": 6,
+              "impact": 0,
+              "practicality": 4,
+              "coreAlignment": 27
+            },
+            "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：The development of embodied intelligence is pushing vision-language-action (VLA) models from single-device execution toward distrib…",
+            "whyImportant": "命中VLA、机器人主题，分类覆盖，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "机器人"
+            ],
+            "innovationPoints": [
+              "提出具有跟踪价值的方法设计"
+            ],
+            "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "FedVLA: Resource-Aware Sparse Attention for VLA Inference over Distributed Networks"
+            ]
+          }
+        ],
+        "vla": [
+          {
+            "id": "2612.16278v1",
+            "title": "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery",
+            "summary": "Recent advances in vision-language-action (VLA) models have demonstrated strong generalization in robotic manipulation, yet long-horizon execution remains vulnerable to perception and control disturbances. Existing monitors detect anomalies but lack physical attribution, while rollback recovery can discard valid progress.",
+            "summaryRaw": "Recent advances in vision-language-action (VLA) models have demonstrated strong generalization in robotic manipulation, yet long-horizon execution remains vulnerable to perception and control disturbances. Existing monitors detect anomalies but lack physical attribution, while rollback recovery can discard valid progress. Moreover, failure annotations remain costly despite the availability of successful demonstrations. To address these challenges, we propose a runtime diagnosis-to-recovery framework, that leverages successful executions as both priors for learning execution consistency and references for corrective recovery. We construct pseudo-inconsistent samples from successful trajectories to learn joint execution consistency, while independently modeling factor-wise marginal deviations. At runtime, joint consistency scoring detects execution anomalies, while calibrated marginal evidence identifies the affected physical factors. The resulting diagnosis guides recovery target selection from successful execution experience, enabling targeted local corrections while preserving valid task progress. Extensive experiments on LIBERO-10, SimplerEnv, and real-world manipulation tasks demonstrate that SAVER achieves 92.70\\% ROC-AUC on LIBERO-10, outperforming the strongest reported baseline by 12.50 percentage points, and 84.13\\% factor-level attribution accuracy, while improving end-to-end task success from 85.46\\% to 92.24\\% without retraining the underlying VLA policy.",
+            "link": "https://arxiv.org/abs/2612.16278v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.16278v1",
+            "published": "2026-12-10T07:42:23Z",
+            "updated": "2026-12-10T07:42:23Z",
+            "authors": [
+              "Boxiang Wang",
+              "Huizhi Chen",
+              "Zhiquan Wang",
+              "Zhaolin Yuan",
+              "Chao Yao"
+            ],
+            "categories": [
+              "cs.RO",
+              "cs.AI",
+              "cs.CV"
+            ],
+            "score": 97,
+            "importanceLevel": "S",
+            "lane": "VLA",
+            "dimensionScores": {
+              "relevance": 81,
+              "novelty": 10,
+              "impact": 18,
+              "practicality": 0,
+              "coreAlignment": 40
+            },
+            "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Recent advances in vision-language-action (VLA) models have demonstrated strong generalization in robotic manipulation, yet long-ho…",
+            "whyImportant": "命中VLA、机器人、真实实验主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "机器人",
+              "真实实验"
+            ],
+            "innovationPoints": [
+              "提供真实场景实验验证"
+            ],
+            "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery"
+            ]
+          },
+          {
+            "id": "2612.16143v1",
+            "title": "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures",
+            "summary": "Vision-Language-Action (VLA) models may enable general-purpose robotic manipulation, yet current state of the arts are often trapped in loops of ineffective actions, repeating similar actions from nearly unchanged observations until the execution budget runs out, leading to task failure. Existing approaches to detect or recover from fail…",
+            "summaryRaw": "Vision-Language-Action (VLA) models may enable general-purpose robotic manipulation, yet current state of the arts are often trapped in loops of ineffective actions, repeating similar actions from nearly unchanged observations until the execution budget runs out, leading to task failure. Existing approaches to detect or recover from failures typically rely on auxiliary models, labeled failure data, or repeated policy forward passes, limiting their practicality at deployment. In such loops, we instead look inside the policy and observe that its visual state and action-related visual attention jointly change little across decisions, a phenomenon we coin Visual State-Attention Stagnation (VSAS). Building on this, we propose a training-free failure detector that accumulates a per-decision VSAS score over time and raises a failure alarm when VSAS persists. To break these loops, we further propose AVS (Amplified Visual State), a training-free method that amplifies the small differences in the visual state, gated by the stagnation score, aiming to make the outcome of the policy's attempts stand out and shift its attention and, with it, its action. Experiments with four VLA policies show that our detector outperforms existing failure detectors, including training-based ones, and that AVS improves task success in in-distribution and out-of-distribution settings and on a real robot, rivaling training-based mitigation methods, both with a single forward pass per decision.",
+            "link": "https://arxiv.org/abs/2612.16143v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.16143v1",
+            "published": "2026-12-10T05:19:56Z",
+            "updated": "2026-12-10T05:19:56Z",
+            "authors": [
+              "Hyeonbeom Choi",
+              "Daechul Ahn",
+              "Taewook Kang",
+              "Jonghyun Choi"
+            ],
+            "categories": [
+              "cs.RO",
+              "cs.CV",
+              "cs.LG"
+            ],
+            "score": 100,
+            "importanceLevel": "S",
+            "lane": "VLA",
+            "dimensionScores": {
+              "relevance": 80,
+              "novelty": 6,
+              "impact": 23,
+              "practicality": 12,
+              "coreAlignment": 39
+            },
+            "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models may enable general-purpose robotic manipulation, yet current state of the arts are often trappe…",
+            "whyImportant": "命中VLA、机器人、通用框架、真实实验主题，分类覆盖cs.RO / cs.CV，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "机器人",
+              "通用框架",
+              "真实实验"
+            ],
+            "innovationPoints": [
+              "提供真实场景实验验证"
+            ],
+            "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures"
+            ]
+          },
+          {
+            "id": "2612.16918v1",
+            "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+            "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling.",
+            "summaryRaw": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2) scale-specific constraints can reshape this distribution, and the coarsest scale is the only placement with no upstream path for action leakage, which yields the clearest localization. MiDiVLA therefore applies a degeneration constraint to concentrate temporally critical dynamics at the coarsest scale, where compression suppresses appearance-specific information while preserving action-relevant transitions. A temporal composition branch further promotes reusable transition dynamics over frame-specific artifacts. The resulting latent actions provide pseudo-labels for VLA pretraining on Internet videos, followed by adaptation with limited robot data. We evaluate MiDiVLA on LARY, SimplerEnv, and four real-world Franka manipulation tasks. MiDiVLA achieves competitive average representation quality on LARY, with particular strength on robot-centric splits. With EgoDex pretraining, it improves average success from 52.1\\% to 64.6\\% in SimplerEnv and from 38.7\\% to 61.7\\% on the Franka tasks.",
+            "link": "https://arxiv.org/abs/2612.16918v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.16918v1",
+            "published": "2026-12-10T15:22:19Z",
+            "updated": "2026-12-10T15:22:19Z",
+            "authors": [
+              "Weiyu Zhao",
+              "Haozhe Xie",
+              "Shuo Yang",
+              "Sizhe Zhao",
+              "Huan Wang",
+              "Shuigen Wang",
+              "Qinglin Liu",
+              "Chenyang Wang"
+            ],
+            "categories": [
+              "cs.CV",
+              "cs.RO"
+            ],
+            "score": 100,
+            "importanceLevel": "S",
+            "lane": "VLA",
+            "dimensionScores": {
+              "relevance": 74,
+              "novelty": 12,
+              "impact": 25,
+              "practicality": 0,
+              "coreAlignment": 37
+            },
+            "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleo…",
+            "whyImportant": "命中VLA、机器人、通用框架、真实实验主题，分类覆盖cs.CV / cs.RO，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "机器人",
+              "通用框架",
+              "真实实验"
+            ],
+            "innovationPoints": [
+              "涉及新的训练或预训练范式",
+              "提供真实场景实验验证"
+            ],
+            "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos"
+            ]
+          },
+          {
+            "id": "2612.15996v1",
+            "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+            "summary": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computa…",
+            "summaryRaw": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computation during training and inference. We propose \\textbf{Edge-Expert VLA (EE-VLA)}, an efficient and scalable framework that preserves the host VLA's original vision--language pathway while assigning lightweight visual experts to additional cameras. Each expert extracts a single compact token that directly conditions action generation, reducing visual encoding and action-side costs while bypassing the large VLM. These decoupled experts can operate in parallel with the host VLA's vision--language processing or be deployed near their respective cameras to further reduce central computational load. Across three manipulation benchmarks using GR00T N1.7 and $π_{0.5}$ models, EE-VLA achieves comparable or improved performance over conventional full multi-view processing. On RoboCasa-GR1-Tabletop-Tasks, five-camera EE-VLA achieves 66.3\\% success rate with GR00T N1.7, compared with 66.1\\% for conventional processing and 51.2\\% for the single-camera baseline. With $π_{0.5}$, EE-VLA achieves 59.2\\% versus 45.2\\% for conventional processing. Scaling from one to five cameras increases inference FLOPs by only 25.0\\% with EE-VLA, compared with 214.5\\% conventionally, while also reducing training costs and inference latency. Further analyses reveal how complementary viewpoints improve robustness to camera disruptions and policy learning efficiency, and characterize the contribution of individual views to action prediction. Overall, EE-VLA provides a scalable approach to leveraging multi-view perception in VLA models with substantially reduced computational overhead.",
+            "link": "https://arxiv.org/abs/2612.15996v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.15996v1",
+            "published": "2026-12-10T02:04:45Z",
+            "updated": "2026-12-10T02:04:45Z",
+            "authors": [
+              "Sohyun An",
+              "Jieyu Lin",
+              "Anxhelo Diko",
+              "Ziyun Li",
+              "Vikas Natesh",
+              "Gianmarco Ottavi",
+              "Ennio Salemi",
+              "Cho-Jui Hsieh"
+            ],
+            "categories": [
+              "cs.CV",
+              "cs.AI"
+            ],
+            "score": 94,
+            "importanceLevel": "S",
+            "lane": "VLA",
+            "dimensionScores": {
+              "relevance": 75,
+              "novelty": 11,
+              "impact": 6,
+              "practicality": 8,
+              "coreAlignment": 34
+            },
+            "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robo…",
+            "whyImportant": "命中VLA、机器人、新基准主题，分类覆盖cs.CV / cs.AI，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "机器人",
+              "新基准"
+            ],
+            "innovationPoints": [
+              "包含新基准或新数据评测"
+            ],
+            "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models"
+            ]
+          },
+          {
+            "id": "2612.16438v1",
+            "title": "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models",
+            "summary": "Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation. However, their visual representations often lack explicit modeling and supervision of 3D spatial structure and geometric relations, which results in degraded performance under environmental perturbations and insufficient precision…",
+            "summaryRaw": "Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation. However, their visual representations often lack explicit modeling and supervision of 3D spatial structure and geometric relations, which results in degraded performance under environmental perturbations and insufficient precision for contact-rich, fine-grained tasks. While recent geometry-aware VLA methods incorporate geometric information into policy learning, they are often tightly coupled to backbone-specific architectures and cannot be easily adapted to different base VLAs. To address this limitation, we introduce GeoRefiner, a geometry-conditioned plug-and-play framework for inference-time action refinement. It leverages task-relevant geometric features to predict residual action corrections and employs a staged training strategy that progressively establishes geometry-aware representations and enables lightweight adaptation to new systems. Extensive experiments across multiple benchmarks and diverse base VLA models demonstrate that GeoRefiner consistently improves performance and can be adapted across architectures with limited additional training.",
+            "link": "https://arxiv.org/abs/2612.16438v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.16438v1",
+            "published": "2026-12-10T09:39:50Z",
+            "updated": "2026-12-10T09:39:50Z",
+            "authors": [
+              "Haijier Chen",
+              "Shoujian Zhang",
+              "Xiaoquan Sun",
+              "Bo Chen",
+              "Ziyi Ding",
+              "Jiahui Chen",
+              "Jiarun Zhu",
+              "Huanzhang Hu"
+            ],
+            "categories": [
+              "cs.CV",
+              "cs.AI"
+            ],
+            "score": 91,
+            "importanceLevel": "S",
+            "lane": "VLA",
+            "dimensionScores": {
+              "relevance": 75,
+              "novelty": 11,
+              "impact": 11,
+              "practicality": 0,
+              "coreAlignment": 34
+            },
+            "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation.",
+            "whyImportant": "命中VLA、机器人、新基准、通用框架主题，分类覆盖cs.CV / cs.AI，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "机器人",
+              "新基准",
+              "通用框架"
+            ],
+            "innovationPoints": [
+              "包含新基准或新数据评测"
+            ],
+            "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models"
+            ]
+          },
+          {
+            "id": "2612.17024v1",
+            "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+            "summary": "Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging. Existing runtime safety filters typically enforce geometric constraints by minimizing deviations from nominal actions, yet lack explicit guidance for advancing the…",
+            "summaryRaw": "Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging. Existing runtime safety filters typically enforce geometric constraints by minimizing deviations from nominal actions, yet lack explicit guidance for advancing the task when those actions are obstructed. To address this limitation, we propose DoS-VLA, a two-stage framework comprising task-guided safety teacher construction and event-aware policy distillation. In the first stage, the teacher incorporates stage-dependent geometric goals into a control barrier function-based quadratic program to promote task progress under safety constraints. A reinforcement learning policy adaptively adjusts the guidance strength to balance adherence to nominal actions with progress toward these goals. In the second stage, event-aware flow matching distills the teacher's executed actions from successful, collision-free trajectories into a VLA student. The resulting student generates actions directly from observations and language instructions, without requiring privileged geometric information or online safety optimization. On SafeLIBERO, the adaptive teacher achieves a $64.25\\%$ safe success rate (SSR) across 32 task--level configurations. Event-aware sampling achieves $66.94\\%$ student SSR, compared with $64.50\\%$ for uniform sampling, while attaining an $81.00\\%$ task success rate.",
+            "link": "https://arxiv.org/abs/2612.17024v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.17024v1",
+            "published": "2026-12-10T16:15:30Z",
+            "updated": "2026-12-10T16:15:30Z",
+            "authors": [
+              "Diyuan Hou",
+              "Yifan Tang",
+              "Zhicheng Li",
+              "MingMing Yu",
+              "Yuxin Lin",
+              "Jiabin Lou",
+              "Jie Luo",
+              "Zhaoxin Fan"
+            ],
+            "categories": [
+              "cs.RO",
+              "cs.AI"
+            ],
+            "score": 89,
+            "importanceLevel": "S",
+            "lane": "VLA",
+            "dimensionScores": {
+              "relevance": 78,
+              "novelty": 7,
+              "impact": 9,
+              "practicality": 4,
+              "coreAlignment": 37
+            },
+            "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while mainta…",
+            "whyImportant": "命中VLA、机器人主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "机器人"
+            ],
+            "innovationPoints": [
+              "提出具有跟踪价值的方法设计"
+            ],
+            "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models"
+            ]
+          }
+        ],
+        "wam": [
+          {
+            "id": "2612.17206v1",
+            "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+            "summary": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-…",
+            "summaryRaw": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-conditioned control. We present WarpGeo-VLA, which combines VLA instruction understanding with geometric prediction and action refinement. To support future prediction under large UAV viewpoint changes, we use current depth and a VLA motion proposal to warp the observed RGB image into a candidate future view. A shared geometric backbone estimates current depth and processes the warped view together with instruction-conditioned action tokens transferred from the VLA. The future stream jointly predicts depth and updates these tokens to generate a refined action chunk. Joint action and depth supervision connects instruction-conditioned control with future geometric reasoning. On UAV-Flow-Sim, WarpGeo-VLA achieves 83.88% overall SR and 82.34% mean SR, outperforming the previous state-of-the-art method WorldVLN by 5.86 and 8.96 percentage points, respectively. On IndoorUAV-VLA, it achieves 61.13% SR and 21.28% NDTW, improving over WorldVLN by 19.37 and 7.80 points, respectively. Ablations and qualitative analyses support the benefits of geometric prediction and action refinement, while training curves show faster convergence.",
+            "link": "https://arxiv.org/abs/2612.17206v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.17206v1",
+            "published": "2026-12-10T17:59:09Z",
+            "updated": "2026-12-10T17:59:09Z",
+            "authors": [
+              "Le Liu",
+              "Yuhang Yang",
+              "Xuan Gao",
+              "Zefan Tian",
+              "Yiheng Zhang",
+              "Yuteng Ye",
+              "Xueqiang Lv",
+              "Di Xu"
+            ],
+            "categories": [
+              "cs.RO"
+            ],
+            "score": 74,
+            "importanceLevel": "A",
+            "lane": "Both",
+            "dimensionScores": {
+              "relevance": 51,
+              "novelty": 12,
+              "impact": 14,
+              "practicality": 3,
+              "coreAlignment": 31
+            },
+            "oneSentenceSummary": "该论文是偏VLA/WAM的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences.",
+            "whyImportant": "命中VLA、WAM、机器人、通用框架主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "WAM",
+              "机器人",
+              "通用框架"
+            ],
+            "innovationPoints": [
+              "提出具有跟踪价值的方法设计"
+            ],
+            "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在Both方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation"
+            ]
+          },
+          {
+            "id": "2612.17132v1",
+            "title": "Real-Time VLAs with World Model Foresight",
+            "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment.",
+            "summaryRaw": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
+            "link": "https://arxiv.org/abs/2612.17132v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.17132v1",
+            "published": "2026-12-10T17:13:33Z",
+            "updated": "2026-12-10T17:13:33Z",
+            "authors": [
+              "Kangye Ji",
+              "Lei Bai",
+              "Huanan Liu",
+              "Ye Li",
+              "Hanyun Cui",
+              "Liuyang Song",
+              "Chenglei Wu",
+              "Hongbo Zhang"
+            ],
+            "categories": [
+              "cs.RO",
+              "cs.AI",
+              "cs.CV"
+            ],
+            "score": 78,
+            "importanceLevel": "S",
+            "lane": "VLA",
+            "dimensionScores": {
+              "relevance": 65,
+              "novelty": 7,
+              "impact": 18,
+              "practicality": 0,
+              "coreAlignment": 40
+            },
+            "oneSentenceSummary": "该论文是偏VLA的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control.",
+            "whyImportant": "命中VLA、WAM、机器人、真实实验主题，分类覆盖cs.RO / cs.AI，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "WAM",
+              "机器人",
+              "真实实验"
+            ],
+            "innovationPoints": [
+              "提供真实场景实验验证"
+            ],
+            "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在VLA方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "Real-Time VLAs with World Model Foresight"
+            ]
+          },
+          {
+            "id": "2612.17172v1",
+            "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+            "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation.",
+            "summaryRaw": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
+            "link": "https://arxiv.org/abs/2612.17172v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.17172v1",
+            "published": "2026-12-10T17:37:58Z",
+            "updated": "2026-12-10T17:37:58Z",
+            "authors": [
+              "Ruiyang Si",
+              "Guodong Lv",
+              "Jiayu Huang",
+              "Haoqing Wang",
+              "Xiaoyi Zhang",
+              "Kewei Zhang",
+              "Feixiang Ruan",
+              "Yintianrun Zhang"
+            ],
+            "categories": [
+              "cs.RO"
+            ],
+            "score": 70,
+            "importanceLevel": "A",
+            "lane": "Both",
+            "dimensionScores": {
+              "relevance": 43,
+              "novelty": 16,
+              "impact": 14,
+              "practicality": 3,
+              "coreAlignment": 26
+            },
+            "oneSentenceSummary": "该论文是偏VLA/WAM的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization.",
+            "whyImportant": "命中VLA、WAM、机器人、新基准主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "WAM",
+              "机器人",
+              "新基准"
+            ],
+            "innovationPoints": [
+              "包含新基准或新数据评测"
+            ],
+            "noveltyVerdict": "创新点清晰，属于值得重点跟进的增量改进。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在Both方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent"
+            ]
+          },
+          {
+            "id": "2612.17072v1",
+            "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+            "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights.",
+            "summaryRaw": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost ($0.88 vs. $192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
+            "link": "https://arxiv.org/abs/2612.17072v1",
+            "pdfLink": "https://arxiv.org/pdf/2612.17072v1",
+            "published": "2026-12-10T16:48:52Z",
+            "updated": "2026-12-10T16:48:52Z",
+            "authors": [
+              "Peiyan Li",
+              "Tianyi Xia",
+              "Yunfan Lou",
+              "Yutao Wang",
+              "Xiyu Zhu",
+              "Tianle Jin",
+              "Chengdong Xu",
+              "Zihan Wang"
+            ],
+            "categories": [
+              "cs.RO"
+            ],
+            "score": 60,
+            "importanceLevel": "A",
+            "lane": "Both",
+            "dimensionScores": {
+              "relevance": 39,
+              "novelty": 7,
+              "impact": 13,
+              "practicality": 7,
+              "coreAlignment": 26
+            },
+            "oneSentenceSummary": "该论文是偏VLA/WAM的重点候选，值得优先阅读。",
+            "summaryCn": "论文核心内容是：Robot developers accumulate valuable experience when implementing and debugging tasks.",
+            "whyImportant": "命中VLA、WAM、机器人、真实实验主题，分类覆盖cs.RO，并体现较强的新颖性与影响潜力。",
+            "reasonTags": [
+              "VLA",
+              "WAM",
+              "机器人",
+              "真实实验"
+            ],
+            "innovationPoints": [
+              "提供真实场景实验验证"
+            ],
+            "noveltyVerdict": "更偏实用推进型工作，适合结合上下文继续判断。",
+            "duplicateRisk": "low",
+            "dedupeNote": "该论文在Both方向上具备独立问题设置或代表性贡献，可作为当日候选保留。",
+            "retrievalGroups": [
+              "vla_core"
+            ],
+            "mergedCount": 1,
+            "mergedTitles": [
+              "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills"
+            ]
+          }
+        ]
+      },
+      "dailyBrief": {
+        "overall": "今日总榜优先覆盖最新且高影响潜力的 VLA/WAM/机器人论文，共筛出 17 篇。",
+        "vla": "VLA 榜更强调通用策略、语言条件动作与具身控制，当前聚焦 6 篇。",
+        "wam": "WAM 榜更强调世界模型、事件级建模与动作预测，当前聚焦 4 篇。",
+        "retrieval": "当前采用宽召回检索，再由多维评分进行重排与去重复判断。"
+      }
+    },
     {
       "dateKey": "20261210",
       "dateLabel": "2026-12-10",
@@ -99195,2846 +101156,6 @@ window.PAPERS_SITE_DATA = {
         "vla": "VLA方面，触觉预训练(H-Tac)从人类数据学习精细操作，动作组合训练(ACT-VLA)扩展行为库，单样本域适应(DART)降低部署门槛，家具组装(FurnitureVLA)拓展长程双手任务。",
         "wam": "WAM方面，ABot-M0.5实现移动操作三层对齐世界动作模型，结构化4D预测模型引入3D几何，RoboWorld加速策略评估，教程厘清世界模型到动作模型演化路径。",
         "retrieval": "今日检索覆盖VLA和WAM核心论文，筛选出8篇重要工作，涵盖策略学习、世界建模、评估验证等领域，质量较高，无重复风险。"
-      }
-    },
-    {
-      "dateKey": "20260701",
-      "dateLabel": "2026-07-01",
-      "generatedAt": "2026-07-01T02:53:32.271473+00:00",
-      "paperCount": 20,
-      "papers": [
-        {
-          "id": "2606.31329v1",
-          "title": "3D HAMSTER: Bridging Planning and Control in Hierarchical Vision Language Action Models through 3D Trajectory Guidance",
-          "summary": "Hierarchical Vision-Language-Action (VLA) models decouple high-level planning from low-level control to improve generalization in robot manipulation. Recent work in this paradigm uses 2D end-effector trajectories predicted by a Vision-Language Model (VLM) as explicit guidance for a downstream policy.",
-          "summaryRaw": "Hierarchical Vision-Language-Action (VLA) models decouple high-level planning from low-level control to improve generalization in robot manipulation. Recent work in this paradigm uses 2D end-effector trajectories predicted by a Vision-Language Model (VLM) as explicit guidance for a downstream policy. However, state-of-the-art low-level policies operate in 3D metric space on point clouds, and feeding them 2D guidance that lacks depth forces each waypoint to be assigned the depth of whatever scene surface lies beneath it, producing geometrically distorted trajectories. We propose 3D HAMSTER, a hierarchical framework that closes this gap by having the planner directly output metrically reliable 3D trajectories. We augment a VLM with a dedicated depth encoder and a dense depth reconstruction objective to predict 3D waypoint sequences, which are directly integrated into a pointcloudbased low-level policy. Across 3D trajectory prediction, simulation, and real-world manipulation, 3D HAMSTER consistently outperforms proprietary VLMs and 2D-guided baselines, with the largest gains under appearance-altering shifts and unseen language, spatial, and visual conditions. The project page is available at https://davian-robotics.github.io/3D_HAMSTER/.",
-          "link": "https://arxiv.org/abs/2606.31329v1",
-          "pdfLink": "https://arxiv.org/pdf/2606.31329v1",
-          "published": "2026-06-30T08:31:35Z",
-          "updated": "2026-06-30T08:31:35Z",
-          "authors": [
-            "Dongyoon Hwang",
-            "Byungkun Lee",
-            "Dongjin Kim",
-            "Hyojin Jang",
-            "Hoiyeong Jin",
-            "Jueun Mun",
-            "Minho Park",
-            "Hojoon Lee"
-          ],
-          "categories": [
-            "cs.AI",
-            "cs.RO"
-          ],
-          "score": 95,
-          "importanceLevel": "S",
-          "lane": "VLA",
-          "dimensionScores": {
-            "relevance": 94,
-            "novelty": 85,
-            "impact": 90,
-            "practicality": 85,
-            "coreAlignment": 96
-          },
-          "oneSentenceSummary": "层次VLA中首次用3D轨迹桥接高层规划与低层控制，消除2D几何错位。",
-          "summaryCn": "针对层次VLA中2D轨迹指导缺乏深度导致几何扭曲的问题，提出3D HAMSTER框架，通过专用深度编码器和密集深度重建目标预测3D航点序列，直接集成到点云低层策略，在操作任务上优于2D指导方法。",
-          "whyImportant": "填补了层次VLA中3D规划与控制之间的关键空白，提升几何一致性。",
-          "reasonTags": [
-            "3D轨迹",
-            "层次VLA",
-            "规划控制桥接"
-          ],
-          "innovationPoints": [
-            "深度编码器与密集深度重建预测3D航点",
-            "3D轨迹直接馈入点云低层策略"
-          ],
-          "noveltyVerdict": "通过预测度量准确的3D轨迹，填补了层次VLA的关键空白。",
-          "duplicateRisk": "low",
-          "dedupeNote": "专注于3D轨迹生成，与其他VLA改良方向（如时序推理、触觉）互补。",
-          "retrievalGroups": [
-            "category",
-            "robotics",
-            "vla_core"
-          ],
-          "mergedCount": 1,
-          "mergedTitles": [
-            "3D HAMSTER: Bridging Planning and Control in Hierarchical Vision Language Action Models through 3D Trajectory Guidance"
-          ]
-        },
-        {
-          "id": "2606.31723v1",
-          "title": "UniTacVLA: Unified Tactile Understanding and Prediction in Vision Language Action Models",
-          "summary": "Vision-language-action (VLA) models have achieved strong performance in many robotic manipulation tasks, yet remain limited in contact-rich dexterous manipulation. To overcome this limitation, recent vision-tactile-language-action (VTLA) methods incorporate tactile sensing into VLA models to provide direct contact information.",
-          "summaryRaw": "Vision-language-action (VLA) models have achieved strong performance in many robotic manipulation tasks, yet remain limited in contact-rich dexterous manipulation. To overcome this limitation, recent vision-tactile-language-action (VTLA) methods incorporate tactile sensing into VLA models to provide direct contact information. However, they typically treat tactile signals as passive auxiliary inputs, making it difficult to model tactile semantics and future physical interactions. To this end, we propose a unified tactile learning framework for contact-rich manipulation that models tactile signals as dynamic interaction cues for both contact understanding and prediction. Specifically, we construct a unified tactile latent space and jointly model current tactile states and future contact changes through tactile chain-of-thought reasoning and coarse-to-fine future tactile prediction, thereby forming a state-aware and dynamics-aware tactile prior. Based on this prior, we introduce a tactile-action mixed controller that combines real-time and predicted tactile feedback to refine low-frequency action chunks with high-frequency corrections. Real-world experiments on four categories of contact-rich tasks, including adjustment, insertion, wiping, and assembly, under both clean and externally perturbed settings, show that our method improves success rate, manipulation accuracy, and contact robustness over existing methods, demonstrating its effectiveness in dexterous physical interaction.",
-          "link": "https://arxiv.org/abs/2606.31723v1",
-          "pdfLink": "https://arxiv.org/pdf/2606.31723v1",
-          "published": "2026-06-30T14:24:00Z",
-          "updated": "2026-06-30T14:24:00Z",
-          "authors": [
-            "Xidong Zhang",
-            "Yichi Zhang",
-            "Jiaxin Shi",
-            "Fucai Zhu",
-            "Siyu Zhu",
-            "Michael Yu Wang",
-            "Xiaojun Wu",
-            "Weihao Yuan"
-          ],
-          "categories": [
-            "cs.RO"
-          ],
-          "score": 93,
-          "importanceLevel": "S",
-          "lane": "VLA",
-          "dimensionScores": {
-            "relevance": 92,
-            "novelty": 90,
-            "impact": 88,
-            "practicality": 80,
-            "coreAlignment": 95
-          },
-          "oneSentenceSummary": "首款统一触觉理解与预测的VLA，以主动触觉链推理提升灵巧操作。",
-          "summaryCn": "针对VLA在接触式灵巧操作中的局限，提出UniTacVLA框架，构建统一触觉潜在空间，联合建模当前触觉状态与未来接触变化，通过触觉链式推理和粗到细预测增强物理交互，在多项接触式任务中取得显著提升。",
-          "whyImportant": "将触觉从被动输入变为可预测的交互线索，拓展VLA感知与规划能力。",
-          "reasonTags": [
-            "统一触觉",
-            "触觉预测",
-            "灵巧操作VLA"
-          ],
-          "innovationPoints": [
-            "统一触觉潜在空间建模",
-            "触觉思维链推理与未来触觉预测"
-          ],
-          "noveltyVerdict": "首次在VLA中联合建模触觉理解与预测，突破被动输入限制。",
-          "duplicateRisk": "low",
-          "dedupeNote": "与仅利用触觉作为辅助输入的VTLA方法不同，强调触觉的动态交互与预测。",
-          "retrievalGroups": [
-            "category",
-            "robotics",
-            "vla_core"
-          ],
-          "mergedCount": 1,
-          "mergedTitles": [
-            "UniTacVLA: Unified Tactile Understanding and Prediction in Vision Language Action Models"
-          ]
-        },
-        {
-          "id": "2606.31167v1",
-          "title": "MIRTH: Mutual-Information Reasoning with Temporal Hubs for Vision-Language-Action Agents",
-          "summary": "VLA models have emerged as a powerful paradigm for transferring semantic knowledge from web-scale data to physical robotic control. However, current single-frame architectures suffer from intrinsic limitations: temporal myopia that discards historical dynamics, reasoning gaps between high-level instructions and low-level motor commands,…",
-          "summaryRaw": "VLA models have emerged as a powerful paradigm for transferring semantic knowledge from web-scale data to physical robotic control. However, current single-frame architectures suffer from intrinsic limitations: temporal myopia that discards historical dynamics, reasoning gaps between high-level instructions and low-level motor commands, and inference inefficiency due to autoregressive scalar decoding. In this work, we propose MIRTH, a unified framework designed to address these challenges. MIRTH augments a pretrained VLA backbone with three key innovations: (1) dual-scale temporal memory hubs that compress long-term scene evolution and short-term motion trends into compact embeddings; (2) latent reasoning tokens optimized via a mutual-information objective carving out a semantic plan space to align multimodal context with action trajectories; and (3) a parallel action decoding scheme that replaces autoregressive generation with vector-wise prediction to maximize control throughput. Extensive evaluations on the LIBERO simulation benchmark and a real-world LeRobot platform demonstrate that MIRTH achieves state-of-the-art performance and exhibiting emergent error recovery capabilities. The codes and collected datasets are released at http://github.com/kiva12138/mirth.",
-          "link": "https://arxiv.org/abs/2606.31167v1",
-          "pdfLink": "https://arxiv.org/pdf/2606.31167v1",
-          "published": "2026-06-30T05:57:13Z",
-          "updated": "2026-06-30T05:57:13Z",
-          "authors": [
-            "Hao Sun",
-            "Yu Song",
-            "Shiyu Teng",
-            "Ziwei Niu",
-            "Yen-Wei Chen"
-          ],
-          "categories": [
-            "cs.AI",
-            "cs.RO"
-          ],
-          "score": 92,
-          "importanceLevel": "S",
-          "lane": "VLA",
-          "dimensionScores": {
-            "relevance": 88,
-            "novelty": 92,
-            "impact": 90,
-            "practicality": 78,
-            "coreAlignment": 94
-          },
-          "oneSentenceSummary": "MIRTH引入双尺度时间记忆与互信息推理，破解VLA时间短视与推理断层。",
-          "summaryCn": "为解决当前VLA的单帧时间局限和高低层推理鸿沟，提出MIRTH框架，利用双尺度时间记忆中心压缩历史动态，通过互信息目标优化潜推理令牌规划语义空间，并采用并行动作解码加速，在多项基准上表现优异。",
-          "whyImportant": "创新地结合记忆压缩与互信息规划，显著提升VLA时序推理和效率。",
-          "reasonTags": [
-            "时间记忆",
-            "互信息推理",
-            "并行解码"
-          ],
-          "innovationPoints": [
-            "双尺度时间记忆中心压缩长期与短期动态",
-            "互信息驱动的潜推理令牌规划语义",
-            "并行动作解码方案"
-          ],
-          "noveltyVerdict": "创新地结合记忆压缩与互信息规划，显著提升VLA时序推理。",
-          "duplicateRisk": "low",
-          "dedupeNote": "侧重通过时间记忆和推理优化解决VLA内部表征与效率问题，区别于外部轨迹改进。",
-          "retrievalGroups": [
-            "category",
-            "robotics",
-            "vla_core"
-          ],
-          "mergedCount": 1,
-          "mergedTitles": [
-            "MIRTH: Mutual-Information Reasoning with Temporal Hubs for Vision-Language-Action Agents"
-          ]
-        },
-        {
-          "id": "2606.31846v1",
-          "title": "Z-1: Efficient Reinforcement Learning for Vision-Language-Action Models",
-          "summary": "Vision-Language-Action (VLA) models offer a promising framework for robotic manipulation by connecting language instructions, visual observations, and continuous control. However, most existing policies remain limited by behavior cloning or supervised fine-tuning (SFT) from fixed demonstrations, which provides limited opportunity to impr…",
-          "summaryRaw": "Vision-Language-Action (VLA) models offer a promising framework for robotic manipulation by connecting language instructions, visual observations, and continuous control. However, most existing policies remain limited by behavior cloning or supervised fine-tuning (SFT) from fixed demonstrations, which provides limited opportunity to improve from the policy's own failures. In this paper, we present Z-1, a reinforcement learning (RL) post-training framework for flow-based VLA models. Built on top of $π_{0.5}$, Z-1 uses only publicly released RoboCasa demonstrations for SFT and then applies a task-wise Group Relative Policy Optimization (GRPO) strategy across $24$ standard RoboCasa tasks. To improve the efficiency and stability of online optimization, Z-1 combines shared-prefix rollout construction, tree-structured trajectory branching, completion-aware reward calibration, and selective joint training of VLM and Action Expert. Across all $24$ RoboCasa tasks, Z-1 achieves an average success rate of $80.6\\%$, improving over its SFT initialization by $13.2\\%$ points and outperforms the published sota models. These results show that systematic GRPO post-training can substantially improve flow-based VLA policies without additional private demonstrations.",
-          "link": "https://arxiv.org/abs/2606.31846v1",
-          "pdfLink": "https://arxiv.org/pdf/2606.31846v1",
-          "published": "2026-06-30T15:46:57Z",
-          "updated": "2026-06-30T15:46:57Z",
-          "authors": [
-            "Lang Cao",
-            "Renhong Chen",
-            "Luyi Li",
-            "Peng Wang",
-            "Mofan Peng",
-            "Yitong Li"
-          ],
-          "categories": [
-            "cs.AI",
-            "cs.RO"
-          ],
-          "score": 85,
-          "importanceLevel": "A",
-          "lane": "VLA",
-          "dimensionScores": {
-            "relevance": 80,
-            "novelty": 75,
-            "impact": 82,
-            "practicality": 85,
-            "coreAlignment": 88
-          },
-          "oneSentenceSummary": "Z-1首次将GRPO强化学习用于流匹配VLA的后训练，从失败中自我提升。",
-          "summaryCn": "基于π_0.5的流匹配VLA，Z-1利用公开演示进行监督微调后，采用任务分组GRPO策略在24个标准任务上进行在线优化，结合共享前缀rollout、树形分支和奖励校准等技术，实现高效稳定的强化学习提升。",
-          "whyImportant": "为VLA提供了可行的在线RL微调范式，验证从失败经验中学习的效果。",
-          "reasonTags": [
-            "VLA加固化学习",
-            "GRPO",
-            "后训练"
-          ],
-          "innovationPoints": [
-            "将GRPO应用于流匹配VLA",
-            "共享前缀与树形轨迹分支的探索效率优化"
-          ],
-          "noveltyVerdict": "为VLA提供了高效的在线RL微调范式，但核心技术较成熟。",
-          "duplicateRisk": "medium",
-          "dedupeNote": "聚焦RL后训练，区别于纯架构创新或仿真到真实迁移的VLA工作。",
-          "retrievalGroups": [
-            "category",
-            "robotics",
-            "vla_core"
-          ],
-          "mergedCount": 1,
-          "mergedTitles": [
-            "Z-1: Efficient Reinforcement Learning for Vision-Language-Action Models"
-          ]
-        },
-        {
-          "id": "2606.32009v1",
-          "title": "Human-as-Humanoid: Enabling Zero-Shot Humanoid Learning from Ego-Exo Human Videos with Human-Aligned Embodiments",
-          "summary": "Vision-language-action (VLA) models across robot embodiments require high-quality observation--action supervision to learn deployable action distributions, yet scaling such robot data remains difficult, especially for high-DoF humanoids. Teleoperation provides controller-aligned supervision, while human egocentric videos capture diverse…",
-          "summaryRaw": "Vision-language-action (VLA) models across robot embodiments require high-quality observation--action supervision to learn deployable action distributions, yet scaling such robot data remains difficult, especially for high-DoF humanoids. Teleoperation provides controller-aligned supervision, while human egocentric videos capture diverse bimanual manipulation but do not directly provide executable robot actions. We introduce Human-as-Humanoid, a human-to-humanoid supervision framework that enables near-real-time human-centric action generation, making human demonstrations usable for high-DoF humanoid VLA training by jointly aligning the robot embodiment, the sensing setup, and the action-label interface. Built on PrimeU, a human-aligned 60-DoF upper-body humanoid, Human-as-Humanoid uses synchronized ego-exo videos to pair deployment-aligned egocentric observations with exocentric motion recovery, retargets the recovered human motion through staged Inverse Kinematics (IK) into controller-aligned 60-DoF action chunks, and trains the VLA model with Forward Kinematics (FK)-aware supervision to preserve wrist and fingertip task-space geometry. This converts large-scale human demonstrations from visual observations into executable observation--action supervision for the target humanoid. Experiments validate the conversion chain at the motion-recovery, robot-action-space, and real-robot deployment levels. Human-as-Humanoid yields a 4.8--7.2x raw demonstration-throughput gain over humanoid teleoperation in our data-collection analysis, and on several downstream tasks, policies post-trained only with the converted human labels generalize to real-robot deployment without target-task robot demonstrations. The official project website is available at https://zgc-embodyai.github.io/Human-as-Humanoid.",
-          "link": "https://arxiv.org/abs/2606.32009v1",
-          "pdfLink": "https://arxiv.org/pdf/2606.32009v1",
-          "published": "2026-06-30T17:44:16Z",
-          "updated": "2026-06-30T17:44:16Z",
-          "authors": [
-            "Xiaopeng Lin",
-            "Ruoqi Yang",
-            "Shijie Lian",
-            "Zhaolong Shen",
-            "Bin Yu",
-            "Changti Wu",
-            "Haibao Liu",
-            "Yuxiang Zhang"
-          ],
-          "categories": [
-            "cs.RO"
-          ],
-          "score": 88,
-          "importanceLevel": "A",
-          "lane": "VLA",
-          "dimensionScores": {
-            "relevance": 75,
-            "novelty": 88,
-            "impact": 85,
-            "practicality": 70,
-            "coreAlignment": 86
-          },
-          "oneSentenceSummary": "Human-as-Humanoid利用自我-外部视频对齐，实现人形机器人VLA零样本学习。",
-          "summaryCn": "针对人形机器人VLA训练数据稀缺问题，提出Human-as-Humanoid框架，通过同步的自我-外部视频流，将对齐的感知与动作实现在人形机器人上，无需遥操作即可利用人类演示视频训练VLA，实现零样本策略迁移。",
-          "whyImportant": "打通人类视频到人形机器人动作的直连通路，降低VLA数据获取门槛。",
-          "reasonTags": [
-            "人形机器人",
-            "零样本VLA",
-            "自我-外部对齐"
-          ],
-          "innovationPoints": [
-            "人-人形具身对齐框架，生成可直接执行的机器人动作",
-            "利用自我-外部视频流确保感知-动作一致性"
-          ],
-          "noveltyVerdict": "巧妙利用人类视频生成可直接执行的动作，推动人形VLA发展。",
-          "duplicateRisk": "low",
-          "dedupeNote": "专攻人形机器人VLA训练数据生成，与其他通用VLA架构改进互补。",
-          "retrievalGroups": [
-            "category",
-            "robotics",
-            "vla_core"
-          ],
-          "mergedCount": 1,
-          "mergedTitles": [
-            "Human-as-Humanoid: Enabling Zero-Shot Humanoid Learning from Ego-Exo Human Videos with Human-Aligned Embodiments"
-          ]
-        },
-        {
-          "id": "2606.31958v1",
-          "title": "Adapting Generalist Robot Policies with Semantic Reinforcement Learning",
-          "summary": "Generalist robot policies learn a diverse repertoire of behaviors from large-scale pretraining. In principle, this makes them excellent priors for downstream adaptation via reinforcement learning (RL).",
-          "summaryRaw": "Generalist robot policies learn a diverse repertoire of behaviors from large-scale pretraining. In principle, this makes them excellent priors for downstream adaptation via reinforcement learning (RL). In practice, however, standard RL methods leveraging this prior optimize directly over robot actions, requiring the base policy's action distribution to be close to that of a performant policy from the start. This assumption breaks down for complex or long-horizon tasks that fall outside the pretraining distribution. Our key insight is that, for sufficiently expressive generalist policies, language prompts are an effective alternative space for learning to solve such tasks: modulating language inputs elicits skills already within the policy's repertoire, which can be composed to solve tasks beyond its zero-shot capabilities. We propose Semantic Action Reinforcement Learning (SARL), which learns to optimize this prompt space through online interaction, treating the generalist policy as a controllable skill prior. Importantly, leveraging pretrained skills rather than learning new ones from scratch yields structured, semantically meaningful exploration and highly efficient online improvement, and learning to modulate prompts through experience grounds them in induced real-world behaviors for robust task-solving. Across real-world settings and simulated benchmarks, we show SARL unlocks fundamentally new capabilities -- adapting VLA behavior to solve complex, long-horizon tasks -- and significantly outperforms existing approaches for improving robot behavior in deployment.",
-          "link": "https://arxiv.org/abs/2606.31958v1",
-          "pdfLink": "https://arxiv.org/pdf/2606.31958v1",
-          "published": "2026-06-30T17:00:33Z",
-          "updated": "2026-06-30T17:00:33Z",
-          "authors": [
-            "Jagdeep Singh Bhatia",
-            "Andrew Wagenmaker",
-            "William Chen",
-            "Sergey Levine"
-          ],
-          "categories": [
-            "cs.RO"
-          ],
-          "score": 86,
-          "importanceLevel": "A",
-          "lane": "VLA",
-          "dimensionScores": {
-            "relevance": 82,
-            "novelty": 90,
-            "impact": 84,
-            "practicality": 82,
-            "coreAlignment": 87
-          },
-          "oneSentenceSummary": "语义强化学习在语言提示空间优化通用策略，组合技能解决长程任务。",
-          "summaryCn": "提出语义动作强化学习（SARL），不直接优化动作参数，而是在语言提示空间进行策略搜索。通过调制语言输入激发策略内部已有技能，组合技能以完成超越零样本能力的复杂长程任务，在多个基准上验证了有效性。",
-          "whyImportant": "将RL动作空间从低级控制提升到语言提示，为通用策略适应开辟新途径。",
-          "reasonTags": [
-            "语义强化学习",
-            "通用策略适应",
-            "语言提示优化"
-          ],
-          "innovationPoints": [
-            "在语言提示空间执行强化学习",
-            "技能组合通过语义动作搜索实现"
-          ],
-          "noveltyVerdict": "将RL动作空间从低级控制提升到语言提示，为通用策略适应开辟新途径。",
-          "duplicateRisk": "low",
-          "dedupeNote": "专注于通过语义操作适应已有通用策略，与从零训练VLA的方法不同。",
-          "retrievalGroups": [
-            "category",
-            "robotics",
-            "vla_core"
-          ],
-          "mergedCount": 1,
-          "mergedTitles": [
-            "Adapting Generalist Robot Policies with Semantic Reinforcement Learning"
-          ]
-        },
-        {
-          "id": "2606.32028v1",
-          "title": "DVG-WM: Disentangled Video Generation Enables Efficient Embodied World Model for Robotic Manipulation",
-          "summary": "Video-based embodied world models provide an appealing substrate for robotic manipulation by predicting future states, yet current approaches remain limited by a fundamental entanglement: accurately modeling dynamics typically requires low-level temporal reasoning, while producing high-resolution frames demands expansive visual synthesis…",
-          "summaryRaw": "Video-based embodied world models provide an appealing substrate for robotic manipulation by predicting future states, yet current approaches remain limited by a fundamental entanglement: accurately modeling dynamics typically requires low-level temporal reasoning, while producing high-resolution frames demands expansive visual synthesis according to high-level semantics. This entanglement results in slow inference speed for iterative planning or too coarse predictions to retain contact-rich details. To solve this dilemma, we present Disentangled Video Generation World Model (DVG-WM), an efficient framework that explicitly decomposes world modeling into dynamics learning and visual synthesis. Conditioned on an initial observation and a language instruction, our model first generates a plausible sequence of intermediate visual states to preview the physical interaction and refines them to obtain high-fidelity videos. Furthermore, an efficient cascading mechanism is proposed, where DVG-WM uses flow matching to directly map the dynamics to video latents, and introduces a latent degradation mechanism to regenerate contact-rich details. Experiments on LIBERO and real-world platforms demonstrate improved video quality with up to 3.97 times acceleration, validating that disentangled video generation can be an efficient embodied world model for robotic manipulation.",
-          "link": "https://arxiv.org/abs/2606.32028v1",
-          "pdfLink": "https://arxiv.org/pdf/2606.32028v1",
-          "published": "2026-06-30T17:54:32Z",
-          "updated": "2026-06-30T17:54:32Z",
-          "authors": [
-            "Ziyu Shan",
-            "Zhenyu Wu",
-            "Xiaofeng Wang",
-            "Zheng Zhu",
-            "Ziwei Wang"
-          ],
-          "categories": [
-            "cs.RO"
-          ],
-          "score": 84,
-          "importanceLevel": "A",
-          "lane": "WAM",
-          "dimensionScores": {
-            "relevance": 78,
-            "novelty": 86,
-            "impact": 80,
-            "practicality": 80,
-            "coreAlignment": 92
-          },
-          "oneSentenceSummary": "DVG-WM解耦动态学习与视觉合成，高效生成操作任务的精细未来帧。",
-          "summaryCn": "针对视频世界模型中动态建模与高分辨率合成的纠缠，提出解耦框架DVG-WM。先基于初始观测和指令生成中间视觉状态序列预测物理交互，再逐级细化生成高保真帧，在机器人操作预测上实现速度与精度平衡。",
-          "whyImportant": "有效解决视频世界模型中精细度与效率的冲突，设计简洁实用。",
-          "reasonTags": [
-            "解耦世界模型",
-            "视频生成",
-            "操作预测"
-          ],
-          "innovationPoints": [
-            "动态学习与视觉合成的显式分离",
-            "先预测物理交互状态再生成高分辨率细节"
-          ],
-          "noveltyVerdict": "有效解决视频世界模型中精细度与效率的冲突，设计简洁。",
-          "duplicateRisk": "low",
-          "dedupeNote": "专注于解耦设计，与端到端生成世界模型或基于扩散的方法路径不同。",
-          "retrievalGroups": [
-            "category",
-            "robotics",
-            "wam_core"
-          ],
-          "mergedCount": 1,
-          "mergedTitles": [
-            "DVG-WM: Disentangled Video Generation Enables Efficient Embodied World Model for Robotic Manipulation"
-          ]
-        },
-        {
-          "id": "2606.31209v1",
-          "title": "Long-term Traffic Simulation via Structured Autoregressive Modeling",
-          "summary": "Interactive traffic simulation is a vital world model for autonomous driving. A central challenge in long-horizon simulation is modeling sustained multi-agent interactions, which is further exacerbated by dynamic token cardinality as agents continuously enter and exit the scene.",
-          "summaryRaw": "Interactive traffic simulation is a vital world model for autonomous driving. A central challenge in long-horizon simulation is modeling sustained multi-agent interactions, which is further exacerbated by dynamic token cardinality as agents continuously enter and exit the scene. In this work, we propose that the solution lies in the synergy between the architectural inductive biases and statistical priors of large-scale sequence models, e.g., Large Language Models (LLMs). Our probing experiments reveal that the transferability of attention mechanisms and the distributional consistency between motion tokens and natural language enable small-scale, heavily frozen LLMs to rapidly adapt to traffic modeling. Building on this insight, we introduce RosettaSim, a unified framework that projects scene topology, agent states, and spawning intents into a structured autoregressive stream with variable length, achieving both strong short-term accuracy and stable long-horizon simulation fidelity. Furthermore, evaluating extended rollouts presents yet another hurdle, as one-to-one agent correspondence inevitably fades over time. To address this, we introduce Retrieval-based Traffic Evaluation (RTE), which retrieves semantically similar real-world scenarios as context-aware reference anchors. Experiments on the Waymo Open Sim Agent Challenge (WOSAC) demonstrate that RosettaSim achieves state-of-the-art performance in both short- and long-term simulation. Furthermore, RTE exhibits a stronger correlation with standard metrics ($r=0.83$) than existing approaches ($r=0.74$), indicating improved alignment with long-horizon simulation fidelity.",
-          "link": "https://arxiv.org/abs/2606.31209v1",
-          "pdfLink": "https://arxiv.org/pdf/2606.31209v1",
-          "published": "2026-06-30T06:41:28Z",
-          "updated": "2026-06-30T06:41:28Z",
-          "authors": [
-            "Lingyu Xiao",
-            "Zexin Feng",
-            "Xintao Yan"
-          ],
-          "categories": [
-            "cs.AI",
-            "cs.RO"
-          ],
-          "score": 82,
-          "importanceLevel": "A",
-          "lane": "WAM",
-          "dimensionScores": {
-            "relevance": 72,
-            "novelty": 88,
-            "impact": 85,
-            "practicality": 70,
-            "coreAlignment": 85
-          },
-          "oneSentenceSummary": "RosettaSim借助LLM结构先验进行长程交通仿真，处理动态实体进出。",
-          "summaryCn": "提出RosettaSim框架，将场景拓扑、智能体状态和生成意图投影为结构化自回归流，利用小规模冻结LLM快速适配交通建模，实现具有动态实体进出的长期交互式交通仿真，在多个数据集上验证了领先性能。",
-          "whyImportant": "创新地借助LLM序列建模能力突破交通仿真长程交互难题。",
-          "reasonTags": [
-            "LLM交通仿真",
-            "结构化自回归",
-            "长程交互"
-          ],
-          "innovationPoints": [
-            "投影场景拓扑为结构化自回归流",
-            "冻结LLM适配交通建模，保持零样本泛化"
-          ],
-          "noveltyVerdict": "创新地借助LLM序列建模能力突破交通仿真长程交互难题。",
-          "duplicateRisk": "low",
-          "dedupeNote": "着重用LLM进行交通场景的长期预测，不同于端到端驱动策略生成。",
-          "retrievalGroups": [
-            "category",
-            "driving",
-            "wam_core"
-          ],
-          "mergedCount": 1,
-          "mergedTitles": [
-            "Long-term Traffic Simulation via Structured Autoregressive Modeling"
-          ]
-        },
-        {
-          "id": "2606.31101v1",
-          "title": "Efficient Sim-to-Real Transfer of World-Action Models from Synthetic Priors",
-          "summary": "Bridging the sim-to-real gap is a core challenge in deploying learned manipulation policies. Sim-to-real learning is attractive because it can replace expensive real robot demonstrations with scalable synthetic data, yet world-action models have not previously been shown to transfer from simulation to real robotic manipulation.",
-          "summaryRaw": "Bridging the sim-to-real gap is a core challenge in deploying learned manipulation policies. Sim-to-real learning is attractive because it can replace expensive real robot demonstrations with scalable synthetic data, yet world-action models have not previously been shown to transfer from simulation to real robotic manipulation. We study whether a world-action model can be trained from synthetic priors and deployed zero-shot in the real world. To this end, we build upon Cosmos Policy, a video diffusion model adapted for visuomotor control. We construct simulation environments with extensive domain randomization and generate demonstrations using the AnyTask motion planning pipeline. We evaluate our approach across object lifting, drawer opening, and pick-and-place tasks using ${\\sim}800$ synthetic demonstrations per task and no real demonstrations. When deployed zero-shot on a Franka Robot, our policy attains a 35\\% average success rate. To our knowledge, this represents the first successful sim-to-real transfer of a world-action model for robotic manipulation.",
-          "link": "https://arxiv.org/abs/2606.31101v1",
-          "pdfLink": "https://arxiv.org/pdf/2606.31101v1",
-          "published": "2026-06-30T03:49:31Z",
-          "updated": "2026-06-30T03:49:31Z",
-          "authors": [
-            "Zixing Wang",
-            "Kausik Sivakumar",
-            "Jinghuan Shang",
-            "Yafei Hu",
-            "Zhaoming Xie",
-            "Ran Gong",
-            "Xiaohan Zhang",
-            "Karl Schmeckpeper"
-          ],
-          "categories": [
-            "cs.RO"
-          ],
-          "score": 83,
-          "importanceLevel": "A",
-          "lane": "WAM",
-          "dimensionScores": {
-            "relevance": 80,
-            "novelty": 82,
-            "impact": 82,
-            "practicality": 88,
-            "coreAlignment": 90
-          },
-          "oneSentenceSummary": "首次实现世界-动作模型从合成数据到真实机器人的零样本迁移。",
-          "summaryCn": "基于Cosmos Policy视频扩散模型，利用域随机化仿真和AnyTask运动规划生成演示，训练世界-动作模型，在没有真实机器人演示的情况下，零样本部署于Franka机器人完成物体搬运、抽屉开启和拾放任务，验证了合成先验的有效性。",
-          "whyImportant": "证明世界-动作模型可脱离真实数据部署，具有重要实用价值。",
-          "reasonTags": [
-            "仿真到真实",
-            "世界动作模型",
-            "零样本迁移"
-          ],
-          "innovationPoints": [
-            "合成先验训练世界-动作模型",
-            "域随机化与AnyTask规划生成多样化演示"
-          ],
-          "noveltyVerdict": "证明世界-动作模型可脱离真实数据部署，具有重要实用价值。",
-          "duplicateRisk": "low",
-          "dedupeNote": "关注视觉运动控制的世界模型迁移，与纯预测或规划世界模型不同。",
-          "retrievalGroups": [
-            "category",
-            "robotics",
-            "wam_core"
-          ],
-          "mergedCount": 1,
-          "mergedTitles": [
-            "Efficient Sim-to-Real Transfer of World-Action Models from Synthetic Priors"
-          ]
-        },
-        {
-          "id": "2606.31734v1",
-          "title": "MemLearner: Learning to Query Context memory for Video World Models",
-          "summary": "Video World Models are interactive video generation models that predict future world states based on user actions and history video frames. A critical challenge in video world models is the lack of memory, causing inconsistent generated scenes over extended durations.",
-          "summaryRaw": "Video World Models are interactive video generation models that predict future world states based on user actions and history video frames. A critical challenge in video world models is the lack of memory, causing inconsistent generated scenes over extended durations. Previous methods explored rule-based context frame retrieval as memory, but they fail to generalize in scenarios with scene occlusions and dynamic objects. We propose MemLearner, a learning-based adaptive context query method using query tokens to bridge context and predicted tokens. By leveraging the video generation model itself for context querying, MemLearner exploits pre-trained visual priors without training additional modules from scratch, and incorporates efficient strategies for training and inference. We collect a dataset of long videos with scene occlusions and dynamic objects, paired with camera pose annotations, and propose a multi-dataset training strategy leveraging both annotated rendered and unannotated real-world videos. Extensive experiments demonstrate that MemLearner significantly outperforms prior video world models in terms of scene consistency and memory, particularly under challenging occlusion and dynamic scenarios.",
-          "link": "https://arxiv.org/abs/2606.31734v1",
-          "pdfLink": "https://arxiv.org/pdf/2606.31734v1",
-          "published": "2026-06-30T14:31:32Z",
-          "updated": "2026-06-30T14:31:32Z",
-          "authors": [
-            "Jiwen Yu",
-            "Jianxiong Gao",
-            "Jianhong Bai",
-            "Yiran Qin",
-            "Kaiyi Huang",
-            "Quande Liu",
-            "Xintao Wang",
-            "Pengfei Wan"
-          ],
-          "categories": [
-            "cs.CV"
-          ],
-          "score": 75,
-          "importanceLevel": "B",
-          "lane": "WAM",
-          "dimensionScores": {
-            "relevance": 70,
-            "novelty": 78,
-            "impact": 70,
-            "practicality": 68,
-            "coreAlignment": 82
-          },
-          "oneSentenceSummary": "MemLearner学习查询上下文记忆，增强视频世界模型的长期生成一致性。",
-          "summaryCn": "针对视频世界模型长视频生成不一致的问题，提出MemLearner，利用视频生成模型本身的先验学习自适应上下文查询，通过查询令牌连接预测帧与上下文帧，在遮挡和动态物体场景中维持场景一致性，优于基于规则的检索方法。",
-          "whyImportant": "将上下文检索与生成模型融合，提升了视频世界模型的长期一致性。",
-          "reasonTags": [
-            "记忆学习",
-            "视频世界模型",
-            "上下文查询"
-          ],
-          "innovationPoints": [
-            "学习型自适应上下文查询方法",
-            "利用生成模型自身视觉先验无需额外训练模块"
-          ],
-          "noveltyVerdict": "将上下文检索与生成模型融合，提升了视频世界模型的长期一致性。",
-          "duplicateRisk": "medium",
-          "dedupeNote": "专攻记忆机制，与解耦或动作敏感世界模型不同，但可能与其他记忆方法重叠。",
-          "retrievalGroups": [
-            "category",
-            "wam_core"
-          ],
-          "mergedCount": 1,
-          "mergedTitles": [
-            "MemLearner: Learning to Query Context memory for Video World Models"
-          ]
-        },
-        {
-          "id": "2606.31232v1",
-          "title": "Delta-JEPA: Learning Action-Sensitive World Models via Latent Difference Decoding",
-          "summary": "Learning visual world models for planning requires compact latent dynamics that remain sensitive to actions, yet reconstruction-free joint-embedding objectives can collapse to action-insensitive representations. We propose Delta-JEPA, an end-to-end reconstruction-free world model that augments latent forward prediction with a Latent Diff…",
-          "summaryRaw": "Learning visual world models for planning requires compact latent dynamics that remain sensitive to actions, yet reconstruction-free joint-embedding objectives can collapse to action-insensitive representations. We propose Delta-JEPA, an end-to-end reconstruction-free world model that augments latent forward prediction with a Latent Difference Action Decoder (LDAD). Unlike inverse decoders that infer actions from concatenated endpoint embeddings, LDAD reconstructs the executed action from the latent displacement between consecutive observations. This displacement-level supervision directly regularizes transition geometry: adjacent embeddings cannot collapse without losing action information, and different actions are encouraged to induce distinguishable latent changes for rollout-based planning. Delta-JEPA uses only latent prediction and action reconstruction, avoiding pixel reconstruction and distribution-matching regularizers. Across four visual continuous-control tasks, Delta-JEPA improves planning over JEPA-based and representation-learning world model baselines. Ablations show that displacement-based action decoding is consistently more effective than endpoint concatenation, and action-sensitivity analyses show clearer action-conditioned latent responses. These results indicate that supervising latent differences is a simple and effective mechanism for collapse-resistant and action-sensitive world model learning.",
-          "link": "https://arxiv.org/abs/2606.31232v1",
-          "pdfLink": "https://arxiv.org/pdf/2606.31232v1",
-          "published": "2026-06-30T07:08:24Z",
-          "updated": "2026-06-30T07:08:24Z",
-          "authors": [
-            "Zhenghao Zhang",
-            "Yuanxiang Wang",
-            "Zhenyu Guan",
-            "Yujia Yang",
-            "Bingkang Shi",
-            "Tianyu Zong",
-            "Hongzhu Yi",
-            "Guoqing Chao"
-          ],
-          "categories": [
-            "cs.AI"
-          ],
-          "score": 70,
-          "importanceLevel": "B",
-          "lane": "WAM",
-          "dimensionScores": {
-            "relevance": 65,
-            "novelty": 80,
-            "impact": 65,
-            "practicality": 60,
-            "coreAlignment": 80
-          },
-          "oneSentenceSummary": "Delta-JEPA用潜位移解码替代重建，学习动作敏感的世界模型。",
-          "summaryCn": "针对重建式世界模型的高成本，提出Delta-JEPA，通过潜差异动作解码器从相邻观测的潜位移重建动作，约束特征空间几何，避免表示坍缩，在无需像素重建的情况下学习动作敏感表征用于规划，在DeepMind Control等上有效。",
-          "whyImportant": "用简洁的位移约束替代重建，为无重建世界模型提供了新思路。",
-          "reasonTags": [
-            "免重建世界模型",
-            "动作敏感表征",
-            "位移监督"
-          ],
-          "innovationPoints": [
-            "潜差异动作解码器以位移级监督约束特征空间",
-            "避免使用像素重建目标，提高训练效率"
-          ],
-          "noveltyVerdict": "用简洁的位移约束替代重建，为无重建世界模型提供了新思路。",
-          "duplicateRisk": "low",
-          "dedupeNote": "专注于免重建的动作敏感学习，与生成式世界模型（如视频扩散）方向不同。",
-          "retrievalGroups": [
-            "wam_core"
-          ],
-          "mergedCount": 1,
-          "mergedTitles": [
-            "Delta-JEPA: Learning Action-Sensitive World Models via Latent Difference Decoding"
-          ]
-        },
-        {
-          "id": "2606.31132v1",
-          "title": "ELASTIC: Efficiently Learning to Adaptively Scale Test-Time Compute for Generative Control Policies",
-          "summary": "Generative control policies (GCPs), such as diffusion policies and flow-based vision-language-action models, enable test-time scaling in robot control. Test-time compute can be allocated along two axes: sequential scaling, which increases denoising steps to refine actions, and parallel scaling, which samples multiple candidate actions to…",
-          "summaryRaw": "Generative control policies (GCPs), such as diffusion policies and flow-based vision-language-action models, enable test-time scaling in robot control. Test-time compute can be allocated along two axes: sequential scaling, which increases denoising steps to refine actions, and parallel scaling, which samples multiple candidate actions to search across modes of the policy distribution. However, the optimal allocation of sequential and parallel compute is hard to know a priori as it is state-, task-, and policy-dependent. For example, early stages of a grasp may benefit from broader parallel exploration, while near-contact phases may require more sequential refinement for precision. We present ELASTIC, an algorithm that learns state-dependent test-time compute schedules for GCPs. We formulate compute allocation as a meta-Markov Decision Process in which a meta-policy interacts with a frozen pretrained robot policy and selects sequential steps and parallel samples at each denoising iteration to maximize task success while minimizing compute. Using reinforcement learning, this meta-policy also learns adaptive compute schedules without access to the GCP's training data. Across simulated manipulation benchmarks with diffusion policies, ELASTIC Pareto-dominates fixed and single-axis scaling baselines at matched compute budgets. On real-world robot manipulation with the $π_{0.5}$ vision-language-action model, ELASTIC matches best-of-$10$ success while reducing wall-clock latency by 34%.",
-          "link": "https://arxiv.org/abs/2606.31132v1",
-          "pdfLink": "https://arxiv.org/pdf/2606.31132v1",
-          "published": "2026-06-30T05:00:32Z",
-          "updated": "2026-06-30T05:00:32Z",
-          "authors": [
-            "Andrew Zou Li",
-            "Gokul Swamy",
-            "Yonatan Bisk",
-            "Andrea Bajcsy"
-          ],
-          "categories": [
-            "cs.RO"
-          ],
-          "score": 78,
-          "importanceLevel": "B",
-          "lane": "VLA",
-          "dimensionScores": {
-            "relevance": 70,
-            "novelty": 85,
-            "impact": 75,
-            "practicality": 78,
-            "coreAlignment": 75
-          },
-          "oneSentenceSummary": "ELASTIC学习自适应调度测试时计算，动态平衡生成策略的探索与精炼。",
-          "summaryCn": "针对生成控制策略（如扩散策略、VLA）测试时计算分配问题，ELASTIC将分配建模为元MDP，学习状态相关的调度策略，动态决定并行采样数或去噪步数，在机器人操作任务中实现更优的性能-计算权衡。",
-          "whyImportant": "从元学习视角优化生成策略的推断计算，提升效率与性能。",
-          "reasonTags": [
-            "测试时计算",
-            "生成控制策略",
-            "元决策"
-          ],
-          "innovationPoints": [
-            "将计算分配问题形式化为元MDP",
-            "学习状态依赖的自适应调度策略"
-          ],
-          "noveltyVerdict": "从元学习视角优化生成策略的推断计算，提升效率与性能。",
-          "duplicateRisk": "medium",
-          "dedupeNote": "适用于包括VLA在内的多种生成策略，但与特定VLA架构改进无直接重叠。",
-          "retrievalGroups": [
-            "category",
-            "robotics",
-            "vla_core"
-          ],
-          "mergedCount": 1,
-          "mergedTitles": [
-            "ELASTIC: Efficiently Learning to Adaptively Scale Test-Time Compute for Generative Control Policies"
-          ]
-        },
-        {
-          "id": "2606.31160v1",
-          "title": "Reasoning-aware Speculative Decoding for Efficient Vision-Language-Action Models in Autonomous Driving",
-          "summary": "Modern Vision-Language-Action (VLA) planners for autonomous driving emit a chain-of-causation (CoC) reasoning step \\emph{before} producing a trajectory. The reasoning is autoregressive and dominates inference latency, while the trajectory head is parallel and cheap.",
-          "summaryRaw": "Modern Vision-Language-Action (VLA) planners for autonomous driving emit a chain-of-causation (CoC) reasoning step \\emph{before} producing a trajectory. The reasoning is autoregressive and dominates inference latency, while the trajectory head is parallel and cheap. Latency is an operational constraint in autonomous driving, so accelerating the reasoning step is the central problem we address. We observe that CoC reasoning has two qualitatively different needs: most tokens continue routine setup that follows naturally from the ego-trajectory history, and a small fraction encode commitments that require fresh visual evidence about an unexpected situation. We split this reasoning into two specialized paths: a \\emph{routine reasoner} that handles the predictable continuation by attending to trajectory history, and a \\emph{deliberative reasoner} (the unmodified VLA target) that handles novel cases by attending to current visual evidence, using the speculative decoding framework as the architectural template for how the two paths cooperate. Unlike standard speculative decoding, our routine reasoner is not a smaller replica of the target; the two reasoners are deliberately specialized to read different parts of the prompt. We propose two techniques to realize this. First, we introduce \\textbf{FlatRoPE}, a 1D rotary positional embedding in the draft that breaks the rotational symmetry of the target's 3D M-RoPE, redirecting attention away from visual tokens and onto trajectory-history tokens. Second, we introduce \\textbf{Action-aware RL (AARL)}, a post-training stage that uses an action-quality reward together with a static-reference KL anchor. Together, our two-reasoner system reduces the reasoning-step running time by approximately $4\\times$ relative to the original Alpamayo planner.",
-          "link": "https://arxiv.org/abs/2606.31160v1",
-          "pdfLink": "https://arxiv.org/pdf/2606.31160v1",
-          "published": "2026-06-30T05:41:25Z",
-          "updated": "2026-06-30T05:41:25Z",
-          "authors": [
-            "Anh Dung Dinh",
-            "Simon Khan",
-            "Flora Salim"
-          ],
-          "categories": [
-            "cs.CV"
-          ],
-          "score": 72,
-          "importanceLevel": "B",
-          "lane": "VLA",
-          "dimensionScores": {
-            "relevance": 68,
-            "novelty": 75,
-            "impact": 65,
-            "practicality": 82,
-            "coreAlignment": 80
-          },
-          "oneSentenceSummary": "推理感知的推测解码加速自动驾驶VLA，将推理拆分为常规与审慎路径。",
-          "summaryCn": "针对自动驾驶VLA中CoC推理延迟问题，提出将推理分离为常规推理（基于轨迹历史）和审慎推理（处理新视觉证据），并应用推测解码加速，在保持规划质量的同时显著降低推断时间，利于实时部署。",
-          "whyImportant": "针对自动驾驶VLA的推断延迟问题，提出务实的推测加速方案。",
-          "reasonTags": [
-            "推测解码",
-            "VLA加速",
-            "自动驾驶"
-          ],
-          "innovationPoints": [
-            "双路推理分流：常规推理与审慎推理",
-            "推理感知的推测解码策略"
-          ],
-          "noveltyVerdict": "针对自动驾驶VLA的推断延迟问题，提出务实的推测加速方案。",
-          "duplicateRisk": "low",
-          "dedupeNote": "专攻自动驾驶场景下的VLA推断加速，与通用VLA架构改进互补。",
-          "retrievalGroups": [
-            "driving",
-            "vla_core"
-          ],
-          "mergedCount": 1,
-          "mergedTitles": [
-            "Reasoning-aware Speculative Decoding for Efficient Vision-Language-Action Models in Autonomous Driving"
-          ]
-        },
-        {
-          "id": "2606.31993v1",
-          "title": "OopsieVerse: A Safety Benchmark with Damage-Aware Simulation for Robot Manipulation",
-          "summary": "While robotic manipulation capabilities have advanced rapidly, physical safety remains a major barrier to deploying household robots: task success is insufficient if the robot damages itself or its surroundings. Simulation offers a harm-free alternative to costly and dangerous real-world training and evaluation, yet existing simulators l…",
-          "summaryRaw": "While robotic manipulation capabilities have advanced rapidly, physical safety remains a major barrier to deploying household robots: task success is insufficient if the robot damages itself or its surroundings. Simulation offers a harm-free alternative to costly and dangerous real-world training and evaluation, yet existing simulators lack general mechanisms to detect, quantify, and represent damage. To address this gap, we introduce OOPSIEVERSE, a unified simulation framework and benchmark for damage-aware household manipulation. OOPSIEVERSE provides damage as an explicit, physically-grounded, and taskagnostic signal by converting sources such as contact forces, temperature changes, and liquid interactions into corresponding mechanical, thermal or fluid damage. OOPSIEVERSE comprises two core elements: (1) DAMAGESIM, a simulator-agnostic framework for detecting and quantifying damage during navigation and manipulation, and (2) a suite of household tasks designed to evaluate common damage modes and distinguish between task completion and safe execution. We demonstrate the generality of our framework by instantiating DAMAGESIM in two simulators with different physics backends, OmniGibson (Nvidia Omniverse) and RoboCasa (MuJoCo). We further showcase the utility of OOPSIEVERSE across multiple use cases, including (1) guiding safer demonstration collection via real-time damage feedback, (2) learning safer manipulation policies through damage-conditioned imitation learning and reinforcement learning, (3) benchmarking the safety of state-of-the-art Vision Language Action policies, and (4) improving real-world safety of sim-to-real transferred policies. Together, our results highlight the potential of OOPSIEVERSE as an open-source foundation for systematic, scalable research on safe robot manipulation. For code and more information, please refer to https://robin-lab.cs.utexas.edu/oopsieverse/",
-          "link": "https://arxiv.org/abs/2606.31993v1",
-          "pdfLink": "https://arxiv.org/pdf/2606.31993v1",
-          "published": "2026-06-30T17:30:05Z",
-          "updated": "2026-06-30T17:30:05Z",
-          "authors": [
-            "Arnav Balaji",
-            "Arpit Bahety",
-            "Sriniket Ambatipudi",
-            "Daniel Lam",
-            "Junhong Xu",
-            "Roberto Martín-Martín"
-          ],
-          "categories": [
-            "cs.RO"
-          ],
-          "score": 76,
-          "importanceLevel": "B",
-          "lane": "Robotics",
-          "dimensionScores": {
-            "relevance": 60,
-            "novelty": 82,
-            "impact": 78,
-            "practicality": 75,
-            "coreAlignment": 50
-          },
-          "oneSentenceSummary": "OopsieVerse在仿真中引入损伤感知机制，构建家庭机器人安全基准。",
-          "summaryCn": "针对机器人操作安全性评估缺失，推出OOPSIEVERSE框架及基准，其中DamageSim检测并量化接触力、温度、液体等导致的机械、热、流体损伤，与多种仿真器兼容，为安全策略训练与评估提供显式物理损伤信号。",
-          "whyImportant": "将物理安全性作为显式信号引入机器人仿真，填补关键空白。",
-          "reasonTags": [
-            "安全基准",
-            "损伤仿真",
-            "机器人操作"
-          ],
-          "innovationPoints": [
-            "不限仿真器的损伤检测与量化框架",
-            "融合多物理源（力、热、液）的损伤表示"
-          ],
-          "noveltyVerdict": "将物理安全性作为显式信号引入机器人仿真，填补关键空白。",
-          "duplicateRisk": "low",
-          "dedupeNote": "专注于安全评估的仿真环境，非策略学习本身，与其他基准互补。",
-          "retrievalGroups": [
-            "category",
-            "robotics",
-            "vla_core"
-          ],
-          "mergedCount": 1,
-          "mergedTitles": [
-            "OopsieVerse: A Safety Benchmark with Damage-Aware Simulation for Robot Manipulation"
-          ]
-        },
-        {
-          "id": "2606.31494v1",
-          "title": "Robustness of Robotic Manipulation: Foundations and Frontiers",
-          "summary": "Humans and animals exhibit remarkable robustness in physical manipulation, yet robots remain far behind. Progress toward human-level manipulation robustness is hindered by the absence of a unified and systematic understanding: different subfields frame robustness in distinct ways, often leaving the concept ambiguous and limiting deeper a…",
-          "summaryRaw": "Humans and animals exhibit remarkable robustness in physical manipulation, yet robots remain far behind. Progress toward human-level manipulation robustness is hindered by the absence of a unified and systematic understanding: different subfields frame robustness in distinct ways, often leaving the concept ambiguous and limiting deeper analysis as well as communication across research areas. This paper presents a systematic study of manipulation robustness. We begin with a formal definition, characterizing robustness as the degree to which a manipulation system can achieve its goal in the presence of uncertainty and variation. Building on this definition, we introduce general formulations of manipulation robustness from probabilistic and control-theoretic perspectives. We then synthesize the guiding principles and concrete mechanisms of manipulation robustness across perception, planning, control, policy learning, and hardware, illustrating each mechanism through representative works, including foundational and recent studies. In addition, we revisit existing metrics and evaluation methods for quantifying manipulation robustness. Finally, we distill broader lessons for designing robust manipulation systems and discuss open problems and future directions toward achieving human-level robustness in robotic manipulation.",
-          "link": "https://arxiv.org/abs/2606.31494v1",
-          "pdfLink": "https://arxiv.org/pdf/2606.31494v1",
-          "published": "2026-06-30T11:13:03Z",
-          "updated": "2026-06-30T11:13:03Z",
-          "authors": [
-            "Yifei Dong",
-            "Zhanyi Sun",
-            "Lujie Yang",
-            "Manuel Baum",
-            "Kei Ikemura",
-            "Shuran Song",
-            "Florian T. Pokorny",
-            "Xianyi Cheng"
-          ],
-          "categories": [
-            "cs.AI",
-            "cs.RO"
-          ],
-          "score": 74,
-          "importanceLevel": "B",
-          "lane": "Robotics",
-          "dimensionScores": {
-            "relevance": 55,
-            "novelty": 70,
-            "impact": 72,
-            "practicality": 70,
-            "coreAlignment": 45
-          },
-          "oneSentenceSummary": "系统形式化机器人操作鲁棒性，提供概率与控制视角的统一框架。",
-          "summaryCn": "对机器人操作鲁棒性进行系统研究，给出正式定义，从概率和控制论角度建立通用公式，综合感知、规划、控制各层面的鲁棒性机制与评估方法，并讨论当前挑战与前沿，为跨领域交流提供基础。",
-          "whyImportant": "对长期被模糊使用的鲁棒性概念进行了严谨梳理，具有指导意义。",
-          "reasonTags": [
-            "操作鲁棒性",
-            "综述",
-            "形式化框架"
-          ],
-          "innovationPoints": [
-            "鲁棒性的概率与控制论双视角形式化定义",
-            "跨模块（感知-规划-控制）鲁棒性机制综合"
-          ],
-          "noveltyVerdict": "对长期被模糊使用的鲁棒性概念进行了严谨梳理，具有指导意义。",
-          "duplicateRisk": "low",
-          "dedupeNote": "作为综述性工作，全面但非提出具体新算法，服务于领域共识构建。",
-          "retrievalGroups": [
-            "category",
-            "robotics"
-          ],
-          "mergedCount": 1,
-          "mergedTitles": [
-            "Robustness of Robotic Manipulation: Foundations and Frontiers"
-          ]
-        },
-        {
-          "id": "2606.31836v1",
-          "title": "RoboTacDex: A Dexterous Visual-Tactile-Action Dataset for Humanoid Manipulation",
-          "summary": "In the field of robot learning, large-scale and diverse demonstration trajectories provide the fundamental basis for enhancing robotic manipulation ability. We introduce RoboTacDex, a large, multi-modal, and diverse dataset of dexterous manipulation behaviors performed with a humanoid robot.",
-          "summaryRaw": "In the field of robot learning, large-scale and diverse demonstration trajectories provide the fundamental basis for enhancing robotic manipulation ability. We introduce RoboTacDex, a large, multi-modal, and diverse dataset of dexterous manipulation behaviors performed with a humanoid robot. Built on the publicly accessible humanoid robot Unitree G1, RoboTacDex consists of 6k trajectories covering 19 tasks, 23 skills, and interactions with 22 objects. RoboTacDex provides comprehensive records including multi-view RGB and depth information, tactile feedback, and detailed semantic annotations. Furthermore, the dataset features a variety of relatively challenging tasks that can only be completed by dual arms and dexterous hands, aiming to mimic human-like operational logic and simulate real-world manipulation complexity. To ensure data collection quality, we develop an improved multi-camera synchronization system to enable millisecond data synchronization and recording of modalities. In our experiments, we evaluate three representative imitation learning models on our dataset, analyzing their performance as well as their respective strengths and limitations across different task categories. Successful trial results and a moderate level of generalization capabilities across a suite of tasks indicate the effectiveness and diversity of the collected dataset. Our dataset will be open-sourced soon.",
-          "link": "https://arxiv.org/abs/2606.31836v1",
-          "pdfLink": "https://arxiv.org/pdf/2606.31836v1",
-          "published": "2026-06-30T15:39:29Z",
-          "updated": "2026-06-30T15:39:29Z",
-          "authors": [
-            "Xinyi Wang",
-            "Donghan Li",
-            "Zi'Ang Chen",
-            "Chong Yu",
-            "Chen Xin",
-            "Peng Ye",
-            "Yingkai Sun",
-            "Tao Chen"
-          ],
-          "categories": [
-            "cs.RO"
-          ],
-          "score": 68,
-          "importanceLevel": "B",
-          "lane": "Robotics",
-          "dimensionScores": {
-            "relevance": 50,
-            "novelty": 60,
-            "impact": 65,
-            "practicality": 65,
-            "coreAlignment": 40
-          },
-          "oneSentenceSummary": "RoboTacDex提供大规模人形机器人灵巧操作的多模态数据集。",
-          "summaryCn": "推出RoboTacDex数据集，基于Unitree G1人形机器人采集6千条轨迹，覆盖19项任务、23种技能和22类物体，提供多视角RGB-D、触觉反馈与语义标注，包含双机械臂与灵巧手才能完成的挑战性任务。",
-          "whyImportant": "较丰富的人形操作数据，推动灵巧操作学习研究。",
-          "reasonTags": [
-            "灵巧操作数据集",
-            "触觉视觉",
-            "人形机器人"
-          ],
-          "innovationPoints": [
-            "大规模人形机器人灵巧操作数据采集",
-            "多模态同步记录（RGB-D、触觉、语义）"
-          ],
-          "noveltyVerdict": "较丰富的人形操作数据，但核心方法未见突破。",
-          "duplicateRisk": "medium",
-          "dedupeNote": "作为数据集贡献，与算法论文不同，但可能与其他灵巧操作数据集部分重叠。",
-          "retrievalGroups": [
-            "category",
-            "robotics"
-          ],
-          "mergedCount": 1,
-          "mergedTitles": [
-            "RoboTacDex: A Dexterous Visual-Tactile-Action Dataset for Humanoid Manipulation"
-          ]
-        },
-        {
-          "id": "2606.31682v1",
-          "title": "HABIT: Human-Aware Behavior and Interaction Training Dataset for Robot Manipulation",
-          "summary": "Large-scale demonstration datasets have been central to recent progress in general-purpose robot policies. However, existing datasets are collected in human-absent settings, and policies trained on such data may perform tasks competently in isolation but fail to exhibit human-aware behaviors.",
-          "summaryRaw": "Large-scale demonstration datasets have been central to recent progress in general-purpose robot policies. However, existing datasets are collected in human-absent settings, and policies trained on such data may perform tasks competently in isolation but fail to exhibit human-aware behaviors. To address this gap, we introduce HABIT, a large-scale robot demonstration dataset for human-present environments. We organize tasks into three roles capturing distinct modes of human-robot interaction: Collaborator, where human and robot jointly accomplish a task; Coworker, where they pursue separate tasks in a shared space; and Supervisor, where the human directs the robot. The dataset comprises over 10K episodes and over 160 hours across 60 tasks. Our experiments show that training on human-present data elicits human-aware behaviors that robot-only data fails to produce: spatiotemporal synchronization in Collaborator tasks, yielding in Coworker tasks, and gesture grounding in Supervisor tasks. Moreover, training on HABIT enables rapid adaptation to new human-robot interaction tasks. By introducing human presence as a new axis of dataset diversity, HABIT extends robot policies to environments shared with humans.",
-          "link": "https://arxiv.org/abs/2606.31682v1",
-          "pdfLink": "https://arxiv.org/pdf/2606.31682v1",
-          "published": "2026-06-30T13:58:19Z",
-          "updated": "2026-06-30T13:58:19Z",
-          "authors": [
-            "Jaehwi Song",
-            "Suchae Jeong",
-            "Byeongguk Jeon",
-            "Sungdong Kim",
-            "Minjoon Seo",
-            "Hyungmok Son",
-            "Kimin Lee"
-          ],
-          "categories": [
-            "cs.RO"
-          ],
-          "score": 70,
-          "importanceLevel": "B",
-          "lane": "Robotics",
-          "dimensionScores": {
-            "relevance": 55,
-            "novelty": 68,
-            "impact": 72,
-            "practicality": 68,
-            "coreAlignment": 42
-          },
-          "oneSentenceSummary": "HABIT是首个大规模人在环机器人示教数据集，培养人类感知行为。",
-          "summaryCn": "针对现有机器人数据集缺乏人类在场数据的问题，引入HABIT数据集，包含超过1万片段、160小时，在协作、共事、监督三种人机交互角色下采集，训练出的策略表现出时空同步、避让等人类感知行为。",
-          "whyImportant": "系统收集人在场数据以激发社会性行为，具有启发性。",
-          "reasonTags": [
-            "人机协作",
-            "数据集",
-            "人类感知"
-          ],
-          "innovationPoints": [
-            "三种人机交互角色（协作、共事、监督）的任务设计",
-            "大规模采集人在场演示以学习人类感知策略"
-          ],
-          "noveltyVerdict": "系统收集人在场数据以激发社会性行为，具有启发性。",
-          "duplicateRisk": "low",
-          "dedupeNote": "聚焦人类在场的数据收集，与仅包含机器人独自操作的数据集互补。",
-          "retrievalGroups": [
-            "category",
-            "robotics"
-          ],
-          "mergedCount": 1,
-          "mergedTitles": [
-            "HABIT: Human-Aware Behavior and Interaction Training Dataset for Robot Manipulation"
-          ]
-        },
-        {
-          "id": "2606.32027v1",
-          "title": "Freeform Preference Learning for Robotic Manipulation",
-          "summary": "Reward design remains a central bottleneck for autonomous robot policy improvement, especially in long-horizon manipulation tasks where sparse success labels provide too little signal and binary preferences collapse many competing notions of quality into one ambiguous signal. We introduce Freeform Preference Learning (FPL), a method for…",
-          "summaryRaw": "Reward design remains a central bottleneck for autonomous robot policy improvement, especially in long-horizon manipulation tasks where sparse success labels provide too little signal and binary preferences collapse many competing notions of quality into one ambiguous signal. We introduce Freeform Preference Learning (FPL), a method for learning robot policies from freeform human preferences. Rather than asking annotators which of two trajectories is better overall, FPL lets them define natural-language preference axes, such as speed, safety, quality of placement, or carefulness, and provide pairwise preferences along each axis. These annotations are used to learn a language-conditioned reward model that maps a trajectory and preference label to an axis-specific reward. We use this model to train a reward-conditioned policy that optimizes across the multiple human-specified dimensions. Across four real-world and two simulated long-horizon manipulation tasks, FPL improves over sparse-reward and binary-preference methods by 38 percentage points. Beyond improved performance, FPL learns dense progress signals without explicit subtask segmentation, shows compositionality of behavior not present in the data, and allows users to steer the policy towards different behaviors at test time without retraining. Blog post with videos available at https://freeform-pl.github.io/fpl.website/",
-          "link": "https://arxiv.org/abs/2606.32027v1",
-          "pdfLink": "https://arxiv.org/pdf/2606.32027v1",
-          "published": "2026-06-30T17:54:02Z",
-          "updated": "2026-06-30T17:54:02Z",
-          "authors": [
-            "Marcel Torne",
-            "Anubha Mahajan",
-            "Abhijnya Bhat",
-            "Chelsea Finn"
-          ],
-          "categories": [
-            "cs.AI",
-            "cs.LG",
-            "cs.RO"
-          ],
-          "score": 73,
-          "importanceLevel": "B",
-          "lane": "Robotics",
-          "dimensionScores": {
-            "relevance": 58,
-            "novelty": 82,
-            "impact": 70,
-            "practicality": 68,
-            "coreAlignment": 45
-          },
-          "oneSentenceSummary": "自由形式偏好学习（FPL）让人类定义多轴偏好，训练可调奖励策略。",
-          "summaryCn": "FPL不依赖二元全局偏好，而是允许注释者定义如速度、安全等多个语言偏好轴，并给出成对比较，学习语言条件奖励模型，进而训练奖励条件策略，在相同任务上可灵活调整行为侧重，超越传统二元偏好方法。",
-          "whyImportant": "比二元偏好更细粒度地捕捉人类意图，提升策略个性化。",
-          "reasonTags": [
-            "自由偏好",
-            "奖励建模",
-            "多目标RL"
-          ],
-          "innovationPoints": [
-            "自由形式偏好轴定义与收集",
-            "语言条件奖励模型与策略优化"
-          ],
-          "noveltyVerdict": "比二元偏好更细粒度地捕捉人类意图，提升策略个性化。",
-          "duplicateRisk": "low",
-          "dedupeNote": "专注于人类反馈的细粒度建模，区别于仅从成功/失败学习的RL方法。",
-          "retrievalGroups": [
-            "category",
-            "robotics"
-          ],
-          "mergedCount": 1,
-          "mergedTitles": [
-            "Freeform Preference Learning for Robotic Manipulation"
-          ]
-        },
-        {
-          "id": "2606.31382v1",
-          "title": "Revisiting Parameter Redundancy in Vision-Language-Action Models: Insights from VLM-to-VLA Adaptation",
-          "summary": "Vision-Language-Action (VLA) models have made significant strides in embodied intelligence by integrating the powerful representations of pre-trained Vision-Language Models (VLMs). However, the massive parameter scale of VLAs imposes a heavy computational burden, and these models exhibit extreme sensitivity to parameter pruning.",
-          "summaryRaw": "Vision-Language-Action (VLA) models have made significant strides in embodied intelligence by integrating the powerful representations of pre-trained Vision-Language Models (VLMs). However, the massive parameter scale of VLAs imposes a heavy computational burden, and these models exhibit extreme sensitivity to parameter pruning. Current paradigms often treat the resulting performance degradation as inevitable, relying on fine-tuning or low-rank corrections to recover efficacy. We challenge this convention by questioning whether the removed parameters are truly redundant if VLA pruning necessitates performance recovery to be effective, or if this paradigm masks the indiscriminate pruning of critical parameters. We revisit parameter redundancy through the lens of VLM-to-VLA adaptation, first quantifying the spatial distribution of parameter divergence during adaptation to reveal structured patterns across different modules. Subsequently, we introduce controlled pruning as a diagnostic probe: by comparing the direct impact of removing different parameter subsets on VLA performance without any fine-tuning, we establish a causal link between adaptation-induced divergence signals and functional contributions. Based on the discovered modular heterogeneities, we design a multi-module joint pruning scheme. Evaluations on the LIBERO benchmark demonstrate that our approach reduces the parameters of OpenVLA and $π_{0.5}$ by 12\\%--30\\% while maintaining approximately 90\\% of the original performance without any post-pruning recovery. In contrast, existing parameter pruning criteria result in total performance collapse when evaluated under the same recovery-free constraints. Our study reveals the parameter evolution mechanism in VLA adaptation and provides a new path for deploying efficient, robust robotic policies in resource-constrained environments.",
-          "link": "https://arxiv.org/abs/2606.31382v1",
-          "pdfLink": "https://arxiv.org/pdf/2606.31382v1",
-          "published": "2026-06-30T09:10:31Z",
-          "updated": "2026-06-30T09:10:31Z",
-          "authors": [
-            "Fengnian Zhang",
-            "Tao Huang",
-            "Siyu Xu",
-            "Zhong Jin",
-            "Chang Xu"
-          ],
-          "categories": [
-            "cs.RO"
-          ],
-          "score": 65,
-          "importanceLevel": "B",
-          "lane": "VLA",
-          "dimensionScores": {
-            "relevance": 70,
-            "novelty": 65,
-            "impact": 58,
-            "practicality": 70,
-            "coreAlignment": 75
-          },
-          "oneSentenceSummary": "重新审视VLA参数冗余，揭示VLM到VLA适配中的关键参数分布。",
-          "summaryCn": "挑战VLA参数剪枝中“冗余带修复”的常规范式，通过量化VLM到VLA适配过程中的参数发散空间分布，发现关键参数保护区域，分析表明现有剪枝可能误删重要参数，为更高效的VLA压缩提供见解。",
-          "whyImportant": "为VLA高效压缩提供了实证依据，揭示参数敏感性分布规律。",
-          "reasonTags": [
-            "参数冗余",
-            "VLA压缩",
-            "适配分析"
-          ],
-          "innovationPoints": [
-            "量化VLM-to-VLA适配的参数发散分布",
-            "揭示剪枝中需保护的关键参数区域"
-          ],
-          "noveltyVerdict": "对VLA参数敏感性进行了实证分析，但未提出新剪枝方法。",
-          "duplicateRisk": "medium",
-          "dedupeNote": "侧重于分析而非新压缩算法，与直接提出剪枝或蒸馏方法的论文不同。",
-          "retrievalGroups": [
-            "category",
-            "robotics",
-            "vla_core"
-          ],
-          "mergedCount": 1,
-          "mergedTitles": [
-            "Revisiting Parameter Redundancy in Vision-Language-Action Models: Insights from VLM-to-VLA Adaptation"
-          ]
-        },
-        {
-          "id": "2606.31377v1",
-          "title": "Stage-Transition Dense Reward Modeling for Reinforcement Learning",
-          "summary": "Reinforcement learning for long-horizon robotic manipulation is often limited by sparse and delayed rewards, while manually designing dense shaping signals is costly and brittle to changes in environments and object configurations. This work proposes Stage-Transition Dense Reward (STDR), a visual reward-learning framework that converts u…",
-          "summaryRaw": "Reinforcement learning for long-horizon robotic manipulation is often limited by sparse and delayed rewards, while manually designing dense shaping signals is costly and brittle to changes in environments and object configurations. This work proposes Stage-Transition Dense Reward (STDR), a visual reward-learning framework that converts unstructured expert videos into logically grounded dense rewards for training RL agents from scratch. STDR leverages semantic understanding to infer a task's stage structure from demonstrations, and delivers two complementary learning signals during online training: (i) stage-transition feedback that provides goal-directed reward, and (ii) within-stage progress feedback that supplies fine-grained guidance toward completing each stage. Furthermore, an out-of-distribution (OOD) detection mechanism and a grasping regulation module are integrated to enhance robustness and prevent reward hacking. Experiments on 14 manipulation tasks across MetaWorld, ManiSkill, and Franka Kitchen show that STDR consistently improves sample efficiency and success rates over multiple baselines, and matches or surpasses handcrafted dense rewards on several challenging tasks. Real-robot evaluations further indicate that STDR assigns stable, progress-aligned rewards on successful executions while producing appropriately low rewards for failures, suggesting robustness to visual noise and better-calibrated reward assignment across settings.",
-          "link": "https://arxiv.org/abs/2606.31377v1",
-          "pdfLink": "https://arxiv.org/pdf/2606.31377v1",
-          "published": "2026-06-30T09:07:19Z",
-          "updated": "2026-06-30T09:07:19Z",
-          "authors": [
-            "Yang Yang",
-            "Bingjie Chen",
-            "Zihan Wang",
-            "Yizhe Li",
-            "Guoping Pan",
-            "Yi Cheng",
-            "Houde Liu"
-          ],
-          "categories": [
-            "cs.AI",
-            "cs.RO"
-          ],
-          "score": 69,
-          "importanceLevel": "B",
-          "lane": "Robotics",
-          "dimensionScores": {
-            "relevance": 58,
-            "novelty": 72,
-            "impact": 65,
-            "practicality": 72,
-            "coreAlignment": 45
-          },
-          "oneSentenceSummary": "STDR从专家视频推导任务阶段结构，为RL提供密集奖励加速训练。",
-          "summaryCn": "针对长程机器人RL的稀疏奖励问题，提出阶段转换密集奖励（STDR）框架，利用语义理解从演示推断任务阶段，在在线训练时提供阶段转换和阶段内进度双重反馈，并加入OOD检测和抓取调节以提高稳定性。",
-          "whyImportant": "将任务先验结构化为密集奖励，缓解稀疏奖励问题。",
-          "reasonTags": [
-            "密集奖励",
-            "阶段检测",
-            "视频学习"
-          ],
-          "innovationPoints": [
-            "基于语义的阶段结构推断",
-            "阶段转换奖励与阶段内进度奖励结合"
-          ],
-          "noveltyVerdict": "将任务先验结构化为奖励，但方法依赖专家视频和语义理解。",
-          "duplicateRisk": "low",
-          "dedupeNote": "专注于从视频学习奖励函数，与纯RL方法或手动设计奖励不同。",
-          "retrievalGroups": [
-            "category",
-            "robotics"
-          ],
-          "mergedCount": 1,
-          "mergedTitles": [
-            "Stage-Transition Dense Reward Modeling for Reinforcement Learning"
-          ]
-        }
-      ],
-      "paperSets": {
-        "overall": [
-          {
-            "id": "2606.31329v1",
-            "title": "3D HAMSTER: Bridging Planning and Control in Hierarchical Vision Language Action Models through 3D Trajectory Guidance",
-            "summary": "Hierarchical Vision-Language-Action (VLA) models decouple high-level planning from low-level control to improve generalization in robot manipulation. Recent work in this paradigm uses 2D end-effector trajectories predicted by a Vision-Language Model (VLM) as explicit guidance for a downstream policy.",
-            "summaryRaw": "Hierarchical Vision-Language-Action (VLA) models decouple high-level planning from low-level control to improve generalization in robot manipulation. Recent work in this paradigm uses 2D end-effector trajectories predicted by a Vision-Language Model (VLM) as explicit guidance for a downstream policy. However, state-of-the-art low-level policies operate in 3D metric space on point clouds, and feeding them 2D guidance that lacks depth forces each waypoint to be assigned the depth of whatever scene surface lies beneath it, producing geometrically distorted trajectories. We propose 3D HAMSTER, a hierarchical framework that closes this gap by having the planner directly output metrically reliable 3D trajectories. We augment a VLM with a dedicated depth encoder and a dense depth reconstruction objective to predict 3D waypoint sequences, which are directly integrated into a pointcloudbased low-level policy. Across 3D trajectory prediction, simulation, and real-world manipulation, 3D HAMSTER consistently outperforms proprietary VLMs and 2D-guided baselines, with the largest gains under appearance-altering shifts and unseen language, spatial, and visual conditions. The project page is available at https://davian-robotics.github.io/3D_HAMSTER/.",
-            "link": "https://arxiv.org/abs/2606.31329v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31329v1",
-            "published": "2026-06-30T08:31:35Z",
-            "updated": "2026-06-30T08:31:35Z",
-            "authors": [
-              "Dongyoon Hwang",
-              "Byungkun Lee",
-              "Dongjin Kim",
-              "Hyojin Jang",
-              "Hoiyeong Jin",
-              "Jueun Mun",
-              "Minho Park",
-              "Hojoon Lee"
-            ],
-            "categories": [
-              "cs.AI",
-              "cs.RO"
-            ],
-            "score": 95,
-            "importanceLevel": "S",
-            "lane": "VLA",
-            "dimensionScores": {
-              "relevance": 94,
-              "novelty": 85,
-              "impact": 90,
-              "practicality": 85,
-              "coreAlignment": 96
-            },
-            "oneSentenceSummary": "层次VLA中首次用3D轨迹桥接高层规划与低层控制，消除2D几何错位。",
-            "summaryCn": "针对层次VLA中2D轨迹指导缺乏深度导致几何扭曲的问题，提出3D HAMSTER框架，通过专用深度编码器和密集深度重建目标预测3D航点序列，直接集成到点云低层策略，在操作任务上优于2D指导方法。",
-            "whyImportant": "填补了层次VLA中3D规划与控制之间的关键空白，提升几何一致性。",
-            "reasonTags": [
-              "3D轨迹",
-              "层次VLA",
-              "规划控制桥接"
-            ],
-            "innovationPoints": [
-              "深度编码器与密集深度重建预测3D航点",
-              "3D轨迹直接馈入点云低层策略"
-            ],
-            "noveltyVerdict": "通过预测度量准确的3D轨迹，填补了层次VLA的关键空白。",
-            "duplicateRisk": "low",
-            "dedupeNote": "专注于3D轨迹生成，与其他VLA改良方向（如时序推理、触觉）互补。",
-            "retrievalGroups": [
-              "category",
-              "robotics",
-              "vla_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "3D HAMSTER: Bridging Planning and Control in Hierarchical Vision Language Action Models through 3D Trajectory Guidance"
-            ]
-          },
-          {
-            "id": "2606.31723v1",
-            "title": "UniTacVLA: Unified Tactile Understanding and Prediction in Vision Language Action Models",
-            "summary": "Vision-language-action (VLA) models have achieved strong performance in many robotic manipulation tasks, yet remain limited in contact-rich dexterous manipulation. To overcome this limitation, recent vision-tactile-language-action (VTLA) methods incorporate tactile sensing into VLA models to provide direct contact information.",
-            "summaryRaw": "Vision-language-action (VLA) models have achieved strong performance in many robotic manipulation tasks, yet remain limited in contact-rich dexterous manipulation. To overcome this limitation, recent vision-tactile-language-action (VTLA) methods incorporate tactile sensing into VLA models to provide direct contact information. However, they typically treat tactile signals as passive auxiliary inputs, making it difficult to model tactile semantics and future physical interactions. To this end, we propose a unified tactile learning framework for contact-rich manipulation that models tactile signals as dynamic interaction cues for both contact understanding and prediction. Specifically, we construct a unified tactile latent space and jointly model current tactile states and future contact changes through tactile chain-of-thought reasoning and coarse-to-fine future tactile prediction, thereby forming a state-aware and dynamics-aware tactile prior. Based on this prior, we introduce a tactile-action mixed controller that combines real-time and predicted tactile feedback to refine low-frequency action chunks with high-frequency corrections. Real-world experiments on four categories of contact-rich tasks, including adjustment, insertion, wiping, and assembly, under both clean and externally perturbed settings, show that our method improves success rate, manipulation accuracy, and contact robustness over existing methods, demonstrating its effectiveness in dexterous physical interaction.",
-            "link": "https://arxiv.org/abs/2606.31723v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31723v1",
-            "published": "2026-06-30T14:24:00Z",
-            "updated": "2026-06-30T14:24:00Z",
-            "authors": [
-              "Xidong Zhang",
-              "Yichi Zhang",
-              "Jiaxin Shi",
-              "Fucai Zhu",
-              "Siyu Zhu",
-              "Michael Yu Wang",
-              "Xiaojun Wu",
-              "Weihao Yuan"
-            ],
-            "categories": [
-              "cs.RO"
-            ],
-            "score": 93,
-            "importanceLevel": "S",
-            "lane": "VLA",
-            "dimensionScores": {
-              "relevance": 92,
-              "novelty": 90,
-              "impact": 88,
-              "practicality": 80,
-              "coreAlignment": 95
-            },
-            "oneSentenceSummary": "首款统一触觉理解与预测的VLA，以主动触觉链推理提升灵巧操作。",
-            "summaryCn": "针对VLA在接触式灵巧操作中的局限，提出UniTacVLA框架，构建统一触觉潜在空间，联合建模当前触觉状态与未来接触变化，通过触觉链式推理和粗到细预测增强物理交互，在多项接触式任务中取得显著提升。",
-            "whyImportant": "将触觉从被动输入变为可预测的交互线索，拓展VLA感知与规划能力。",
-            "reasonTags": [
-              "统一触觉",
-              "触觉预测",
-              "灵巧操作VLA"
-            ],
-            "innovationPoints": [
-              "统一触觉潜在空间建模",
-              "触觉思维链推理与未来触觉预测"
-            ],
-            "noveltyVerdict": "首次在VLA中联合建模触觉理解与预测，突破被动输入限制。",
-            "duplicateRisk": "low",
-            "dedupeNote": "与仅利用触觉作为辅助输入的VTLA方法不同，强调触觉的动态交互与预测。",
-            "retrievalGroups": [
-              "category",
-              "robotics",
-              "vla_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "UniTacVLA: Unified Tactile Understanding and Prediction in Vision Language Action Models"
-            ]
-          },
-          {
-            "id": "2606.31167v1",
-            "title": "MIRTH: Mutual-Information Reasoning with Temporal Hubs for Vision-Language-Action Agents",
-            "summary": "VLA models have emerged as a powerful paradigm for transferring semantic knowledge from web-scale data to physical robotic control. However, current single-frame architectures suffer from intrinsic limitations: temporal myopia that discards historical dynamics, reasoning gaps between high-level instructions and low-level motor commands,…",
-            "summaryRaw": "VLA models have emerged as a powerful paradigm for transferring semantic knowledge from web-scale data to physical robotic control. However, current single-frame architectures suffer from intrinsic limitations: temporal myopia that discards historical dynamics, reasoning gaps between high-level instructions and low-level motor commands, and inference inefficiency due to autoregressive scalar decoding. In this work, we propose MIRTH, a unified framework designed to address these challenges. MIRTH augments a pretrained VLA backbone with three key innovations: (1) dual-scale temporal memory hubs that compress long-term scene evolution and short-term motion trends into compact embeddings; (2) latent reasoning tokens optimized via a mutual-information objective carving out a semantic plan space to align multimodal context with action trajectories; and (3) a parallel action decoding scheme that replaces autoregressive generation with vector-wise prediction to maximize control throughput. Extensive evaluations on the LIBERO simulation benchmark and a real-world LeRobot platform demonstrate that MIRTH achieves state-of-the-art performance and exhibiting emergent error recovery capabilities. The codes and collected datasets are released at http://github.com/kiva12138/mirth.",
-            "link": "https://arxiv.org/abs/2606.31167v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31167v1",
-            "published": "2026-06-30T05:57:13Z",
-            "updated": "2026-06-30T05:57:13Z",
-            "authors": [
-              "Hao Sun",
-              "Yu Song",
-              "Shiyu Teng",
-              "Ziwei Niu",
-              "Yen-Wei Chen"
-            ],
-            "categories": [
-              "cs.AI",
-              "cs.RO"
-            ],
-            "score": 92,
-            "importanceLevel": "S",
-            "lane": "VLA",
-            "dimensionScores": {
-              "relevance": 88,
-              "novelty": 92,
-              "impact": 90,
-              "practicality": 78,
-              "coreAlignment": 94
-            },
-            "oneSentenceSummary": "MIRTH引入双尺度时间记忆与互信息推理，破解VLA时间短视与推理断层。",
-            "summaryCn": "为解决当前VLA的单帧时间局限和高低层推理鸿沟，提出MIRTH框架，利用双尺度时间记忆中心压缩历史动态，通过互信息目标优化潜推理令牌规划语义空间，并采用并行动作解码加速，在多项基准上表现优异。",
-            "whyImportant": "创新地结合记忆压缩与互信息规划，显著提升VLA时序推理和效率。",
-            "reasonTags": [
-              "时间记忆",
-              "互信息推理",
-              "并行解码"
-            ],
-            "innovationPoints": [
-              "双尺度时间记忆中心压缩长期与短期动态",
-              "互信息驱动的潜推理令牌规划语义",
-              "并行动作解码方案"
-            ],
-            "noveltyVerdict": "创新地结合记忆压缩与互信息规划，显著提升VLA时序推理。",
-            "duplicateRisk": "low",
-            "dedupeNote": "侧重通过时间记忆和推理优化解决VLA内部表征与效率问题，区别于外部轨迹改进。",
-            "retrievalGroups": [
-              "category",
-              "robotics",
-              "vla_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "MIRTH: Mutual-Information Reasoning with Temporal Hubs for Vision-Language-Action Agents"
-            ]
-          },
-          {
-            "id": "2606.31846v1",
-            "title": "Z-1: Efficient Reinforcement Learning for Vision-Language-Action Models",
-            "summary": "Vision-Language-Action (VLA) models offer a promising framework for robotic manipulation by connecting language instructions, visual observations, and continuous control. However, most existing policies remain limited by behavior cloning or supervised fine-tuning (SFT) from fixed demonstrations, which provides limited opportunity to impr…",
-            "summaryRaw": "Vision-Language-Action (VLA) models offer a promising framework for robotic manipulation by connecting language instructions, visual observations, and continuous control. However, most existing policies remain limited by behavior cloning or supervised fine-tuning (SFT) from fixed demonstrations, which provides limited opportunity to improve from the policy's own failures. In this paper, we present Z-1, a reinforcement learning (RL) post-training framework for flow-based VLA models. Built on top of $π_{0.5}$, Z-1 uses only publicly released RoboCasa demonstrations for SFT and then applies a task-wise Group Relative Policy Optimization (GRPO) strategy across $24$ standard RoboCasa tasks. To improve the efficiency and stability of online optimization, Z-1 combines shared-prefix rollout construction, tree-structured trajectory branching, completion-aware reward calibration, and selective joint training of VLM and Action Expert. Across all $24$ RoboCasa tasks, Z-1 achieves an average success rate of $80.6\\%$, improving over its SFT initialization by $13.2\\%$ points and outperforms the published sota models. These results show that systematic GRPO post-training can substantially improve flow-based VLA policies without additional private demonstrations.",
-            "link": "https://arxiv.org/abs/2606.31846v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31846v1",
-            "published": "2026-06-30T15:46:57Z",
-            "updated": "2026-06-30T15:46:57Z",
-            "authors": [
-              "Lang Cao",
-              "Renhong Chen",
-              "Luyi Li",
-              "Peng Wang",
-              "Mofan Peng",
-              "Yitong Li"
-            ],
-            "categories": [
-              "cs.AI",
-              "cs.RO"
-            ],
-            "score": 85,
-            "importanceLevel": "A",
-            "lane": "VLA",
-            "dimensionScores": {
-              "relevance": 80,
-              "novelty": 75,
-              "impact": 82,
-              "practicality": 85,
-              "coreAlignment": 88
-            },
-            "oneSentenceSummary": "Z-1首次将GRPO强化学习用于流匹配VLA的后训练，从失败中自我提升。",
-            "summaryCn": "基于π_0.5的流匹配VLA，Z-1利用公开演示进行监督微调后，采用任务分组GRPO策略在24个标准任务上进行在线优化，结合共享前缀rollout、树形分支和奖励校准等技术，实现高效稳定的强化学习提升。",
-            "whyImportant": "为VLA提供了可行的在线RL微调范式，验证从失败经验中学习的效果。",
-            "reasonTags": [
-              "VLA加固化学习",
-              "GRPO",
-              "后训练"
-            ],
-            "innovationPoints": [
-              "将GRPO应用于流匹配VLA",
-              "共享前缀与树形轨迹分支的探索效率优化"
-            ],
-            "noveltyVerdict": "为VLA提供了高效的在线RL微调范式，但核心技术较成熟。",
-            "duplicateRisk": "medium",
-            "dedupeNote": "聚焦RL后训练，区别于纯架构创新或仿真到真实迁移的VLA工作。",
-            "retrievalGroups": [
-              "category",
-              "robotics",
-              "vla_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "Z-1: Efficient Reinforcement Learning for Vision-Language-Action Models"
-            ]
-          },
-          {
-            "id": "2606.32009v1",
-            "title": "Human-as-Humanoid: Enabling Zero-Shot Humanoid Learning from Ego-Exo Human Videos with Human-Aligned Embodiments",
-            "summary": "Vision-language-action (VLA) models across robot embodiments require high-quality observation--action supervision to learn deployable action distributions, yet scaling such robot data remains difficult, especially for high-DoF humanoids. Teleoperation provides controller-aligned supervision, while human egocentric videos capture diverse…",
-            "summaryRaw": "Vision-language-action (VLA) models across robot embodiments require high-quality observation--action supervision to learn deployable action distributions, yet scaling such robot data remains difficult, especially for high-DoF humanoids. Teleoperation provides controller-aligned supervision, while human egocentric videos capture diverse bimanual manipulation but do not directly provide executable robot actions. We introduce Human-as-Humanoid, a human-to-humanoid supervision framework that enables near-real-time human-centric action generation, making human demonstrations usable for high-DoF humanoid VLA training by jointly aligning the robot embodiment, the sensing setup, and the action-label interface. Built on PrimeU, a human-aligned 60-DoF upper-body humanoid, Human-as-Humanoid uses synchronized ego-exo videos to pair deployment-aligned egocentric observations with exocentric motion recovery, retargets the recovered human motion through staged Inverse Kinematics (IK) into controller-aligned 60-DoF action chunks, and trains the VLA model with Forward Kinematics (FK)-aware supervision to preserve wrist and fingertip task-space geometry. This converts large-scale human demonstrations from visual observations into executable observation--action supervision for the target humanoid. Experiments validate the conversion chain at the motion-recovery, robot-action-space, and real-robot deployment levels. Human-as-Humanoid yields a 4.8--7.2x raw demonstration-throughput gain over humanoid teleoperation in our data-collection analysis, and on several downstream tasks, policies post-trained only with the converted human labels generalize to real-robot deployment without target-task robot demonstrations. The official project website is available at https://zgc-embodyai.github.io/Human-as-Humanoid.",
-            "link": "https://arxiv.org/abs/2606.32009v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.32009v1",
-            "published": "2026-06-30T17:44:16Z",
-            "updated": "2026-06-30T17:44:16Z",
-            "authors": [
-              "Xiaopeng Lin",
-              "Ruoqi Yang",
-              "Shijie Lian",
-              "Zhaolong Shen",
-              "Bin Yu",
-              "Changti Wu",
-              "Haibao Liu",
-              "Yuxiang Zhang"
-            ],
-            "categories": [
-              "cs.RO"
-            ],
-            "score": 88,
-            "importanceLevel": "A",
-            "lane": "VLA",
-            "dimensionScores": {
-              "relevance": 75,
-              "novelty": 88,
-              "impact": 85,
-              "practicality": 70,
-              "coreAlignment": 86
-            },
-            "oneSentenceSummary": "Human-as-Humanoid利用自我-外部视频对齐，实现人形机器人VLA零样本学习。",
-            "summaryCn": "针对人形机器人VLA训练数据稀缺问题，提出Human-as-Humanoid框架，通过同步的自我-外部视频流，将对齐的感知与动作实现在人形机器人上，无需遥操作即可利用人类演示视频训练VLA，实现零样本策略迁移。",
-            "whyImportant": "打通人类视频到人形机器人动作的直连通路，降低VLA数据获取门槛。",
-            "reasonTags": [
-              "人形机器人",
-              "零样本VLA",
-              "自我-外部对齐"
-            ],
-            "innovationPoints": [
-              "人-人形具身对齐框架，生成可直接执行的机器人动作",
-              "利用自我-外部视频流确保感知-动作一致性"
-            ],
-            "noveltyVerdict": "巧妙利用人类视频生成可直接执行的动作，推动人形VLA发展。",
-            "duplicateRisk": "low",
-            "dedupeNote": "专攻人形机器人VLA训练数据生成，与其他通用VLA架构改进互补。",
-            "retrievalGroups": [
-              "category",
-              "robotics",
-              "vla_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "Human-as-Humanoid: Enabling Zero-Shot Humanoid Learning from Ego-Exo Human Videos with Human-Aligned Embodiments"
-            ]
-          },
-          {
-            "id": "2606.31958v1",
-            "title": "Adapting Generalist Robot Policies with Semantic Reinforcement Learning",
-            "summary": "Generalist robot policies learn a diverse repertoire of behaviors from large-scale pretraining. In principle, this makes them excellent priors for downstream adaptation via reinforcement learning (RL).",
-            "summaryRaw": "Generalist robot policies learn a diverse repertoire of behaviors from large-scale pretraining. In principle, this makes them excellent priors for downstream adaptation via reinforcement learning (RL). In practice, however, standard RL methods leveraging this prior optimize directly over robot actions, requiring the base policy's action distribution to be close to that of a performant policy from the start. This assumption breaks down for complex or long-horizon tasks that fall outside the pretraining distribution. Our key insight is that, for sufficiently expressive generalist policies, language prompts are an effective alternative space for learning to solve such tasks: modulating language inputs elicits skills already within the policy's repertoire, which can be composed to solve tasks beyond its zero-shot capabilities. We propose Semantic Action Reinforcement Learning (SARL), which learns to optimize this prompt space through online interaction, treating the generalist policy as a controllable skill prior. Importantly, leveraging pretrained skills rather than learning new ones from scratch yields structured, semantically meaningful exploration and highly efficient online improvement, and learning to modulate prompts through experience grounds them in induced real-world behaviors for robust task-solving. Across real-world settings and simulated benchmarks, we show SARL unlocks fundamentally new capabilities -- adapting VLA behavior to solve complex, long-horizon tasks -- and significantly outperforms existing approaches for improving robot behavior in deployment.",
-            "link": "https://arxiv.org/abs/2606.31958v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31958v1",
-            "published": "2026-06-30T17:00:33Z",
-            "updated": "2026-06-30T17:00:33Z",
-            "authors": [
-              "Jagdeep Singh Bhatia",
-              "Andrew Wagenmaker",
-              "William Chen",
-              "Sergey Levine"
-            ],
-            "categories": [
-              "cs.RO"
-            ],
-            "score": 86,
-            "importanceLevel": "A",
-            "lane": "VLA",
-            "dimensionScores": {
-              "relevance": 82,
-              "novelty": 90,
-              "impact": 84,
-              "practicality": 82,
-              "coreAlignment": 87
-            },
-            "oneSentenceSummary": "语义强化学习在语言提示空间优化通用策略，组合技能解决长程任务。",
-            "summaryCn": "提出语义动作强化学习（SARL），不直接优化动作参数，而是在语言提示空间进行策略搜索。通过调制语言输入激发策略内部已有技能，组合技能以完成超越零样本能力的复杂长程任务，在多个基准上验证了有效性。",
-            "whyImportant": "将RL动作空间从低级控制提升到语言提示，为通用策略适应开辟新途径。",
-            "reasonTags": [
-              "语义强化学习",
-              "通用策略适应",
-              "语言提示优化"
-            ],
-            "innovationPoints": [
-              "在语言提示空间执行强化学习",
-              "技能组合通过语义动作搜索实现"
-            ],
-            "noveltyVerdict": "将RL动作空间从低级控制提升到语言提示，为通用策略适应开辟新途径。",
-            "duplicateRisk": "low",
-            "dedupeNote": "专注于通过语义操作适应已有通用策略，与从零训练VLA的方法不同。",
-            "retrievalGroups": [
-              "category",
-              "robotics",
-              "vla_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "Adapting Generalist Robot Policies with Semantic Reinforcement Learning"
-            ]
-          },
-          {
-            "id": "2606.32028v1",
-            "title": "DVG-WM: Disentangled Video Generation Enables Efficient Embodied World Model for Robotic Manipulation",
-            "summary": "Video-based embodied world models provide an appealing substrate for robotic manipulation by predicting future states, yet current approaches remain limited by a fundamental entanglement: accurately modeling dynamics typically requires low-level temporal reasoning, while producing high-resolution frames demands expansive visual synthesis…",
-            "summaryRaw": "Video-based embodied world models provide an appealing substrate for robotic manipulation by predicting future states, yet current approaches remain limited by a fundamental entanglement: accurately modeling dynamics typically requires low-level temporal reasoning, while producing high-resolution frames demands expansive visual synthesis according to high-level semantics. This entanglement results in slow inference speed for iterative planning or too coarse predictions to retain contact-rich details. To solve this dilemma, we present Disentangled Video Generation World Model (DVG-WM), an efficient framework that explicitly decomposes world modeling into dynamics learning and visual synthesis. Conditioned on an initial observation and a language instruction, our model first generates a plausible sequence of intermediate visual states to preview the physical interaction and refines them to obtain high-fidelity videos. Furthermore, an efficient cascading mechanism is proposed, where DVG-WM uses flow matching to directly map the dynamics to video latents, and introduces a latent degradation mechanism to regenerate contact-rich details. Experiments on LIBERO and real-world platforms demonstrate improved video quality with up to 3.97 times acceleration, validating that disentangled video generation can be an efficient embodied world model for robotic manipulation.",
-            "link": "https://arxiv.org/abs/2606.32028v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.32028v1",
-            "published": "2026-06-30T17:54:32Z",
-            "updated": "2026-06-30T17:54:32Z",
-            "authors": [
-              "Ziyu Shan",
-              "Zhenyu Wu",
-              "Xiaofeng Wang",
-              "Zheng Zhu",
-              "Ziwei Wang"
-            ],
-            "categories": [
-              "cs.RO"
-            ],
-            "score": 84,
-            "importanceLevel": "A",
-            "lane": "WAM",
-            "dimensionScores": {
-              "relevance": 78,
-              "novelty": 86,
-              "impact": 80,
-              "practicality": 80,
-              "coreAlignment": 92
-            },
-            "oneSentenceSummary": "DVG-WM解耦动态学习与视觉合成，高效生成操作任务的精细未来帧。",
-            "summaryCn": "针对视频世界模型中动态建模与高分辨率合成的纠缠，提出解耦框架DVG-WM。先基于初始观测和指令生成中间视觉状态序列预测物理交互，再逐级细化生成高保真帧，在机器人操作预测上实现速度与精度平衡。",
-            "whyImportant": "有效解决视频世界模型中精细度与效率的冲突，设计简洁实用。",
-            "reasonTags": [
-              "解耦世界模型",
-              "视频生成",
-              "操作预测"
-            ],
-            "innovationPoints": [
-              "动态学习与视觉合成的显式分离",
-              "先预测物理交互状态再生成高分辨率细节"
-            ],
-            "noveltyVerdict": "有效解决视频世界模型中精细度与效率的冲突，设计简洁。",
-            "duplicateRisk": "low",
-            "dedupeNote": "专注于解耦设计，与端到端生成世界模型或基于扩散的方法路径不同。",
-            "retrievalGroups": [
-              "category",
-              "robotics",
-              "wam_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "DVG-WM: Disentangled Video Generation Enables Efficient Embodied World Model for Robotic Manipulation"
-            ]
-          },
-          {
-            "id": "2606.31209v1",
-            "title": "Long-term Traffic Simulation via Structured Autoregressive Modeling",
-            "summary": "Interactive traffic simulation is a vital world model for autonomous driving. A central challenge in long-horizon simulation is modeling sustained multi-agent interactions, which is further exacerbated by dynamic token cardinality as agents continuously enter and exit the scene.",
-            "summaryRaw": "Interactive traffic simulation is a vital world model for autonomous driving. A central challenge in long-horizon simulation is modeling sustained multi-agent interactions, which is further exacerbated by dynamic token cardinality as agents continuously enter and exit the scene. In this work, we propose that the solution lies in the synergy between the architectural inductive biases and statistical priors of large-scale sequence models, e.g., Large Language Models (LLMs). Our probing experiments reveal that the transferability of attention mechanisms and the distributional consistency between motion tokens and natural language enable small-scale, heavily frozen LLMs to rapidly adapt to traffic modeling. Building on this insight, we introduce RosettaSim, a unified framework that projects scene topology, agent states, and spawning intents into a structured autoregressive stream with variable length, achieving both strong short-term accuracy and stable long-horizon simulation fidelity. Furthermore, evaluating extended rollouts presents yet another hurdle, as one-to-one agent correspondence inevitably fades over time. To address this, we introduce Retrieval-based Traffic Evaluation (RTE), which retrieves semantically similar real-world scenarios as context-aware reference anchors. Experiments on the Waymo Open Sim Agent Challenge (WOSAC) demonstrate that RosettaSim achieves state-of-the-art performance in both short- and long-term simulation. Furthermore, RTE exhibits a stronger correlation with standard metrics ($r=0.83$) than existing approaches ($r=0.74$), indicating improved alignment with long-horizon simulation fidelity.",
-            "link": "https://arxiv.org/abs/2606.31209v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31209v1",
-            "published": "2026-06-30T06:41:28Z",
-            "updated": "2026-06-30T06:41:28Z",
-            "authors": [
-              "Lingyu Xiao",
-              "Zexin Feng",
-              "Xintao Yan"
-            ],
-            "categories": [
-              "cs.AI",
-              "cs.RO"
-            ],
-            "score": 82,
-            "importanceLevel": "A",
-            "lane": "WAM",
-            "dimensionScores": {
-              "relevance": 72,
-              "novelty": 88,
-              "impact": 85,
-              "practicality": 70,
-              "coreAlignment": 85
-            },
-            "oneSentenceSummary": "RosettaSim借助LLM结构先验进行长程交通仿真，处理动态实体进出。",
-            "summaryCn": "提出RosettaSim框架，将场景拓扑、智能体状态和生成意图投影为结构化自回归流，利用小规模冻结LLM快速适配交通建模，实现具有动态实体进出的长期交互式交通仿真，在多个数据集上验证了领先性能。",
-            "whyImportant": "创新地借助LLM序列建模能力突破交通仿真长程交互难题。",
-            "reasonTags": [
-              "LLM交通仿真",
-              "结构化自回归",
-              "长程交互"
-            ],
-            "innovationPoints": [
-              "投影场景拓扑为结构化自回归流",
-              "冻结LLM适配交通建模，保持零样本泛化"
-            ],
-            "noveltyVerdict": "创新地借助LLM序列建模能力突破交通仿真长程交互难题。",
-            "duplicateRisk": "low",
-            "dedupeNote": "着重用LLM进行交通场景的长期预测，不同于端到端驱动策略生成。",
-            "retrievalGroups": [
-              "category",
-              "driving",
-              "wam_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "Long-term Traffic Simulation via Structured Autoregressive Modeling"
-            ]
-          },
-          {
-            "id": "2606.31101v1",
-            "title": "Efficient Sim-to-Real Transfer of World-Action Models from Synthetic Priors",
-            "summary": "Bridging the sim-to-real gap is a core challenge in deploying learned manipulation policies. Sim-to-real learning is attractive because it can replace expensive real robot demonstrations with scalable synthetic data, yet world-action models have not previously been shown to transfer from simulation to real robotic manipulation.",
-            "summaryRaw": "Bridging the sim-to-real gap is a core challenge in deploying learned manipulation policies. Sim-to-real learning is attractive because it can replace expensive real robot demonstrations with scalable synthetic data, yet world-action models have not previously been shown to transfer from simulation to real robotic manipulation. We study whether a world-action model can be trained from synthetic priors and deployed zero-shot in the real world. To this end, we build upon Cosmos Policy, a video diffusion model adapted for visuomotor control. We construct simulation environments with extensive domain randomization and generate demonstrations using the AnyTask motion planning pipeline. We evaluate our approach across object lifting, drawer opening, and pick-and-place tasks using ${\\sim}800$ synthetic demonstrations per task and no real demonstrations. When deployed zero-shot on a Franka Robot, our policy attains a 35\\% average success rate. To our knowledge, this represents the first successful sim-to-real transfer of a world-action model for robotic manipulation.",
-            "link": "https://arxiv.org/abs/2606.31101v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31101v1",
-            "published": "2026-06-30T03:49:31Z",
-            "updated": "2026-06-30T03:49:31Z",
-            "authors": [
-              "Zixing Wang",
-              "Kausik Sivakumar",
-              "Jinghuan Shang",
-              "Yafei Hu",
-              "Zhaoming Xie",
-              "Ran Gong",
-              "Xiaohan Zhang",
-              "Karl Schmeckpeper"
-            ],
-            "categories": [
-              "cs.RO"
-            ],
-            "score": 83,
-            "importanceLevel": "A",
-            "lane": "WAM",
-            "dimensionScores": {
-              "relevance": 80,
-              "novelty": 82,
-              "impact": 82,
-              "practicality": 88,
-              "coreAlignment": 90
-            },
-            "oneSentenceSummary": "首次实现世界-动作模型从合成数据到真实机器人的零样本迁移。",
-            "summaryCn": "基于Cosmos Policy视频扩散模型，利用域随机化仿真和AnyTask运动规划生成演示，训练世界-动作模型，在没有真实机器人演示的情况下，零样本部署于Franka机器人完成物体搬运、抽屉开启和拾放任务，验证了合成先验的有效性。",
-            "whyImportant": "证明世界-动作模型可脱离真实数据部署，具有重要实用价值。",
-            "reasonTags": [
-              "仿真到真实",
-              "世界动作模型",
-              "零样本迁移"
-            ],
-            "innovationPoints": [
-              "合成先验训练世界-动作模型",
-              "域随机化与AnyTask规划生成多样化演示"
-            ],
-            "noveltyVerdict": "证明世界-动作模型可脱离真实数据部署，具有重要实用价值。",
-            "duplicateRisk": "low",
-            "dedupeNote": "关注视觉运动控制的世界模型迁移，与纯预测或规划世界模型不同。",
-            "retrievalGroups": [
-              "category",
-              "robotics",
-              "wam_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "Efficient Sim-to-Real Transfer of World-Action Models from Synthetic Priors"
-            ]
-          },
-          {
-            "id": "2606.31734v1",
-            "title": "MemLearner: Learning to Query Context memory for Video World Models",
-            "summary": "Video World Models are interactive video generation models that predict future world states based on user actions and history video frames. A critical challenge in video world models is the lack of memory, causing inconsistent generated scenes over extended durations.",
-            "summaryRaw": "Video World Models are interactive video generation models that predict future world states based on user actions and history video frames. A critical challenge in video world models is the lack of memory, causing inconsistent generated scenes over extended durations. Previous methods explored rule-based context frame retrieval as memory, but they fail to generalize in scenarios with scene occlusions and dynamic objects. We propose MemLearner, a learning-based adaptive context query method using query tokens to bridge context and predicted tokens. By leveraging the video generation model itself for context querying, MemLearner exploits pre-trained visual priors without training additional modules from scratch, and incorporates efficient strategies for training and inference. We collect a dataset of long videos with scene occlusions and dynamic objects, paired with camera pose annotations, and propose a multi-dataset training strategy leveraging both annotated rendered and unannotated real-world videos. Extensive experiments demonstrate that MemLearner significantly outperforms prior video world models in terms of scene consistency and memory, particularly under challenging occlusion and dynamic scenarios.",
-            "link": "https://arxiv.org/abs/2606.31734v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31734v1",
-            "published": "2026-06-30T14:31:32Z",
-            "updated": "2026-06-30T14:31:32Z",
-            "authors": [
-              "Jiwen Yu",
-              "Jianxiong Gao",
-              "Jianhong Bai",
-              "Yiran Qin",
-              "Kaiyi Huang",
-              "Quande Liu",
-              "Xintao Wang",
-              "Pengfei Wan"
-            ],
-            "categories": [
-              "cs.CV"
-            ],
-            "score": 75,
-            "importanceLevel": "B",
-            "lane": "WAM",
-            "dimensionScores": {
-              "relevance": 70,
-              "novelty": 78,
-              "impact": 70,
-              "practicality": 68,
-              "coreAlignment": 82
-            },
-            "oneSentenceSummary": "MemLearner学习查询上下文记忆，增强视频世界模型的长期生成一致性。",
-            "summaryCn": "针对视频世界模型长视频生成不一致的问题，提出MemLearner，利用视频生成模型本身的先验学习自适应上下文查询，通过查询令牌连接预测帧与上下文帧，在遮挡和动态物体场景中维持场景一致性，优于基于规则的检索方法。",
-            "whyImportant": "将上下文检索与生成模型融合，提升了视频世界模型的长期一致性。",
-            "reasonTags": [
-              "记忆学习",
-              "视频世界模型",
-              "上下文查询"
-            ],
-            "innovationPoints": [
-              "学习型自适应上下文查询方法",
-              "利用生成模型自身视觉先验无需额外训练模块"
-            ],
-            "noveltyVerdict": "将上下文检索与生成模型融合，提升了视频世界模型的长期一致性。",
-            "duplicateRisk": "medium",
-            "dedupeNote": "专攻记忆机制，与解耦或动作敏感世界模型不同，但可能与其他记忆方法重叠。",
-            "retrievalGroups": [
-              "category",
-              "wam_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "MemLearner: Learning to Query Context memory for Video World Models"
-            ]
-          },
-          {
-            "id": "2606.31232v1",
-            "title": "Delta-JEPA: Learning Action-Sensitive World Models via Latent Difference Decoding",
-            "summary": "Learning visual world models for planning requires compact latent dynamics that remain sensitive to actions, yet reconstruction-free joint-embedding objectives can collapse to action-insensitive representations. We propose Delta-JEPA, an end-to-end reconstruction-free world model that augments latent forward prediction with a Latent Diff…",
-            "summaryRaw": "Learning visual world models for planning requires compact latent dynamics that remain sensitive to actions, yet reconstruction-free joint-embedding objectives can collapse to action-insensitive representations. We propose Delta-JEPA, an end-to-end reconstruction-free world model that augments latent forward prediction with a Latent Difference Action Decoder (LDAD). Unlike inverse decoders that infer actions from concatenated endpoint embeddings, LDAD reconstructs the executed action from the latent displacement between consecutive observations. This displacement-level supervision directly regularizes transition geometry: adjacent embeddings cannot collapse without losing action information, and different actions are encouraged to induce distinguishable latent changes for rollout-based planning. Delta-JEPA uses only latent prediction and action reconstruction, avoiding pixel reconstruction and distribution-matching regularizers. Across four visual continuous-control tasks, Delta-JEPA improves planning over JEPA-based and representation-learning world model baselines. Ablations show that displacement-based action decoding is consistently more effective than endpoint concatenation, and action-sensitivity analyses show clearer action-conditioned latent responses. These results indicate that supervising latent differences is a simple and effective mechanism for collapse-resistant and action-sensitive world model learning.",
-            "link": "https://arxiv.org/abs/2606.31232v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31232v1",
-            "published": "2026-06-30T07:08:24Z",
-            "updated": "2026-06-30T07:08:24Z",
-            "authors": [
-              "Zhenghao Zhang",
-              "Yuanxiang Wang",
-              "Zhenyu Guan",
-              "Yujia Yang",
-              "Bingkang Shi",
-              "Tianyu Zong",
-              "Hongzhu Yi",
-              "Guoqing Chao"
-            ],
-            "categories": [
-              "cs.AI"
-            ],
-            "score": 70,
-            "importanceLevel": "B",
-            "lane": "WAM",
-            "dimensionScores": {
-              "relevance": 65,
-              "novelty": 80,
-              "impact": 65,
-              "practicality": 60,
-              "coreAlignment": 80
-            },
-            "oneSentenceSummary": "Delta-JEPA用潜位移解码替代重建，学习动作敏感的世界模型。",
-            "summaryCn": "针对重建式世界模型的高成本，提出Delta-JEPA，通过潜差异动作解码器从相邻观测的潜位移重建动作，约束特征空间几何，避免表示坍缩，在无需像素重建的情况下学习动作敏感表征用于规划，在DeepMind Control等上有效。",
-            "whyImportant": "用简洁的位移约束替代重建，为无重建世界模型提供了新思路。",
-            "reasonTags": [
-              "免重建世界模型",
-              "动作敏感表征",
-              "位移监督"
-            ],
-            "innovationPoints": [
-              "潜差异动作解码器以位移级监督约束特征空间",
-              "避免使用像素重建目标，提高训练效率"
-            ],
-            "noveltyVerdict": "用简洁的位移约束替代重建，为无重建世界模型提供了新思路。",
-            "duplicateRisk": "low",
-            "dedupeNote": "专注于免重建的动作敏感学习，与生成式世界模型（如视频扩散）方向不同。",
-            "retrievalGroups": [
-              "wam_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "Delta-JEPA: Learning Action-Sensitive World Models via Latent Difference Decoding"
-            ]
-          },
-          {
-            "id": "2606.31132v1",
-            "title": "ELASTIC: Efficiently Learning to Adaptively Scale Test-Time Compute for Generative Control Policies",
-            "summary": "Generative control policies (GCPs), such as diffusion policies and flow-based vision-language-action models, enable test-time scaling in robot control. Test-time compute can be allocated along two axes: sequential scaling, which increases denoising steps to refine actions, and parallel scaling, which samples multiple candidate actions to…",
-            "summaryRaw": "Generative control policies (GCPs), such as diffusion policies and flow-based vision-language-action models, enable test-time scaling in robot control. Test-time compute can be allocated along two axes: sequential scaling, which increases denoising steps to refine actions, and parallel scaling, which samples multiple candidate actions to search across modes of the policy distribution. However, the optimal allocation of sequential and parallel compute is hard to know a priori as it is state-, task-, and policy-dependent. For example, early stages of a grasp may benefit from broader parallel exploration, while near-contact phases may require more sequential refinement for precision. We present ELASTIC, an algorithm that learns state-dependent test-time compute schedules for GCPs. We formulate compute allocation as a meta-Markov Decision Process in which a meta-policy interacts with a frozen pretrained robot policy and selects sequential steps and parallel samples at each denoising iteration to maximize task success while minimizing compute. Using reinforcement learning, this meta-policy also learns adaptive compute schedules without access to the GCP's training data. Across simulated manipulation benchmarks with diffusion policies, ELASTIC Pareto-dominates fixed and single-axis scaling baselines at matched compute budgets. On real-world robot manipulation with the $π_{0.5}$ vision-language-action model, ELASTIC matches best-of-$10$ success while reducing wall-clock latency by 34%.",
-            "link": "https://arxiv.org/abs/2606.31132v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31132v1",
-            "published": "2026-06-30T05:00:32Z",
-            "updated": "2026-06-30T05:00:32Z",
-            "authors": [
-              "Andrew Zou Li",
-              "Gokul Swamy",
-              "Yonatan Bisk",
-              "Andrea Bajcsy"
-            ],
-            "categories": [
-              "cs.RO"
-            ],
-            "score": 78,
-            "importanceLevel": "B",
-            "lane": "VLA",
-            "dimensionScores": {
-              "relevance": 70,
-              "novelty": 85,
-              "impact": 75,
-              "practicality": 78,
-              "coreAlignment": 75
-            },
-            "oneSentenceSummary": "ELASTIC学习自适应调度测试时计算，动态平衡生成策略的探索与精炼。",
-            "summaryCn": "针对生成控制策略（如扩散策略、VLA）测试时计算分配问题，ELASTIC将分配建模为元MDP，学习状态相关的调度策略，动态决定并行采样数或去噪步数，在机器人操作任务中实现更优的性能-计算权衡。",
-            "whyImportant": "从元学习视角优化生成策略的推断计算，提升效率与性能。",
-            "reasonTags": [
-              "测试时计算",
-              "生成控制策略",
-              "元决策"
-            ],
-            "innovationPoints": [
-              "将计算分配问题形式化为元MDP",
-              "学习状态依赖的自适应调度策略"
-            ],
-            "noveltyVerdict": "从元学习视角优化生成策略的推断计算，提升效率与性能。",
-            "duplicateRisk": "medium",
-            "dedupeNote": "适用于包括VLA在内的多种生成策略，但与特定VLA架构改进无直接重叠。",
-            "retrievalGroups": [
-              "category",
-              "robotics",
-              "vla_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "ELASTIC: Efficiently Learning to Adaptively Scale Test-Time Compute for Generative Control Policies"
-            ]
-          },
-          {
-            "id": "2606.31160v1",
-            "title": "Reasoning-aware Speculative Decoding for Efficient Vision-Language-Action Models in Autonomous Driving",
-            "summary": "Modern Vision-Language-Action (VLA) planners for autonomous driving emit a chain-of-causation (CoC) reasoning step \\emph{before} producing a trajectory. The reasoning is autoregressive and dominates inference latency, while the trajectory head is parallel and cheap.",
-            "summaryRaw": "Modern Vision-Language-Action (VLA) planners for autonomous driving emit a chain-of-causation (CoC) reasoning step \\emph{before} producing a trajectory. The reasoning is autoregressive and dominates inference latency, while the trajectory head is parallel and cheap. Latency is an operational constraint in autonomous driving, so accelerating the reasoning step is the central problem we address. We observe that CoC reasoning has two qualitatively different needs: most tokens continue routine setup that follows naturally from the ego-trajectory history, and a small fraction encode commitments that require fresh visual evidence about an unexpected situation. We split this reasoning into two specialized paths: a \\emph{routine reasoner} that handles the predictable continuation by attending to trajectory history, and a \\emph{deliberative reasoner} (the unmodified VLA target) that handles novel cases by attending to current visual evidence, using the speculative decoding framework as the architectural template for how the two paths cooperate. Unlike standard speculative decoding, our routine reasoner is not a smaller replica of the target; the two reasoners are deliberately specialized to read different parts of the prompt. We propose two techniques to realize this. First, we introduce \\textbf{FlatRoPE}, a 1D rotary positional embedding in the draft that breaks the rotational symmetry of the target's 3D M-RoPE, redirecting attention away from visual tokens and onto trajectory-history tokens. Second, we introduce \\textbf{Action-aware RL (AARL)}, a post-training stage that uses an action-quality reward together with a static-reference KL anchor. Together, our two-reasoner system reduces the reasoning-step running time by approximately $4\\times$ relative to the original Alpamayo planner.",
-            "link": "https://arxiv.org/abs/2606.31160v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31160v1",
-            "published": "2026-06-30T05:41:25Z",
-            "updated": "2026-06-30T05:41:25Z",
-            "authors": [
-              "Anh Dung Dinh",
-              "Simon Khan",
-              "Flora Salim"
-            ],
-            "categories": [
-              "cs.CV"
-            ],
-            "score": 72,
-            "importanceLevel": "B",
-            "lane": "VLA",
-            "dimensionScores": {
-              "relevance": 68,
-              "novelty": 75,
-              "impact": 65,
-              "practicality": 82,
-              "coreAlignment": 80
-            },
-            "oneSentenceSummary": "推理感知的推测解码加速自动驾驶VLA，将推理拆分为常规与审慎路径。",
-            "summaryCn": "针对自动驾驶VLA中CoC推理延迟问题，提出将推理分离为常规推理（基于轨迹历史）和审慎推理（处理新视觉证据），并应用推测解码加速，在保持规划质量的同时显著降低推断时间，利于实时部署。",
-            "whyImportant": "针对自动驾驶VLA的推断延迟问题，提出务实的推测加速方案。",
-            "reasonTags": [
-              "推测解码",
-              "VLA加速",
-              "自动驾驶"
-            ],
-            "innovationPoints": [
-              "双路推理分流：常规推理与审慎推理",
-              "推理感知的推测解码策略"
-            ],
-            "noveltyVerdict": "针对自动驾驶VLA的推断延迟问题，提出务实的推测加速方案。",
-            "duplicateRisk": "low",
-            "dedupeNote": "专攻自动驾驶场景下的VLA推断加速，与通用VLA架构改进互补。",
-            "retrievalGroups": [
-              "driving",
-              "vla_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "Reasoning-aware Speculative Decoding for Efficient Vision-Language-Action Models in Autonomous Driving"
-            ]
-          },
-          {
-            "id": "2606.31993v1",
-            "title": "OopsieVerse: A Safety Benchmark with Damage-Aware Simulation for Robot Manipulation",
-            "summary": "While robotic manipulation capabilities have advanced rapidly, physical safety remains a major barrier to deploying household robots: task success is insufficient if the robot damages itself or its surroundings. Simulation offers a harm-free alternative to costly and dangerous real-world training and evaluation, yet existing simulators l…",
-            "summaryRaw": "While robotic manipulation capabilities have advanced rapidly, physical safety remains a major barrier to deploying household robots: task success is insufficient if the robot damages itself or its surroundings. Simulation offers a harm-free alternative to costly and dangerous real-world training and evaluation, yet existing simulators lack general mechanisms to detect, quantify, and represent damage. To address this gap, we introduce OOPSIEVERSE, a unified simulation framework and benchmark for damage-aware household manipulation. OOPSIEVERSE provides damage as an explicit, physically-grounded, and taskagnostic signal by converting sources such as contact forces, temperature changes, and liquid interactions into corresponding mechanical, thermal or fluid damage. OOPSIEVERSE comprises two core elements: (1) DAMAGESIM, a simulator-agnostic framework for detecting and quantifying damage during navigation and manipulation, and (2) a suite of household tasks designed to evaluate common damage modes and distinguish between task completion and safe execution. We demonstrate the generality of our framework by instantiating DAMAGESIM in two simulators with different physics backends, OmniGibson (Nvidia Omniverse) and RoboCasa (MuJoCo). We further showcase the utility of OOPSIEVERSE across multiple use cases, including (1) guiding safer demonstration collection via real-time damage feedback, (2) learning safer manipulation policies through damage-conditioned imitation learning and reinforcement learning, (3) benchmarking the safety of state-of-the-art Vision Language Action policies, and (4) improving real-world safety of sim-to-real transferred policies. Together, our results highlight the potential of OOPSIEVERSE as an open-source foundation for systematic, scalable research on safe robot manipulation. For code and more information, please refer to https://robin-lab.cs.utexas.edu/oopsieverse/",
-            "link": "https://arxiv.org/abs/2606.31993v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31993v1",
-            "published": "2026-06-30T17:30:05Z",
-            "updated": "2026-06-30T17:30:05Z",
-            "authors": [
-              "Arnav Balaji",
-              "Arpit Bahety",
-              "Sriniket Ambatipudi",
-              "Daniel Lam",
-              "Junhong Xu",
-              "Roberto Martín-Martín"
-            ],
-            "categories": [
-              "cs.RO"
-            ],
-            "score": 76,
-            "importanceLevel": "B",
-            "lane": "Robotics",
-            "dimensionScores": {
-              "relevance": 60,
-              "novelty": 82,
-              "impact": 78,
-              "practicality": 75,
-              "coreAlignment": 50
-            },
-            "oneSentenceSummary": "OopsieVerse在仿真中引入损伤感知机制，构建家庭机器人安全基准。",
-            "summaryCn": "针对机器人操作安全性评估缺失，推出OOPSIEVERSE框架及基准，其中DamageSim检测并量化接触力、温度、液体等导致的机械、热、流体损伤，与多种仿真器兼容，为安全策略训练与评估提供显式物理损伤信号。",
-            "whyImportant": "将物理安全性作为显式信号引入机器人仿真，填补关键空白。",
-            "reasonTags": [
-              "安全基准",
-              "损伤仿真",
-              "机器人操作"
-            ],
-            "innovationPoints": [
-              "不限仿真器的损伤检测与量化框架",
-              "融合多物理源（力、热、液）的损伤表示"
-            ],
-            "noveltyVerdict": "将物理安全性作为显式信号引入机器人仿真，填补关键空白。",
-            "duplicateRisk": "low",
-            "dedupeNote": "专注于安全评估的仿真环境，非策略学习本身，与其他基准互补。",
-            "retrievalGroups": [
-              "category",
-              "robotics",
-              "vla_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "OopsieVerse: A Safety Benchmark with Damage-Aware Simulation for Robot Manipulation"
-            ]
-          },
-          {
-            "id": "2606.31494v1",
-            "title": "Robustness of Robotic Manipulation: Foundations and Frontiers",
-            "summary": "Humans and animals exhibit remarkable robustness in physical manipulation, yet robots remain far behind. Progress toward human-level manipulation robustness is hindered by the absence of a unified and systematic understanding: different subfields frame robustness in distinct ways, often leaving the concept ambiguous and limiting deeper a…",
-            "summaryRaw": "Humans and animals exhibit remarkable robustness in physical manipulation, yet robots remain far behind. Progress toward human-level manipulation robustness is hindered by the absence of a unified and systematic understanding: different subfields frame robustness in distinct ways, often leaving the concept ambiguous and limiting deeper analysis as well as communication across research areas. This paper presents a systematic study of manipulation robustness. We begin with a formal definition, characterizing robustness as the degree to which a manipulation system can achieve its goal in the presence of uncertainty and variation. Building on this definition, we introduce general formulations of manipulation robustness from probabilistic and control-theoretic perspectives. We then synthesize the guiding principles and concrete mechanisms of manipulation robustness across perception, planning, control, policy learning, and hardware, illustrating each mechanism through representative works, including foundational and recent studies. In addition, we revisit existing metrics and evaluation methods for quantifying manipulation robustness. Finally, we distill broader lessons for designing robust manipulation systems and discuss open problems and future directions toward achieving human-level robustness in robotic manipulation.",
-            "link": "https://arxiv.org/abs/2606.31494v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31494v1",
-            "published": "2026-06-30T11:13:03Z",
-            "updated": "2026-06-30T11:13:03Z",
-            "authors": [
-              "Yifei Dong",
-              "Zhanyi Sun",
-              "Lujie Yang",
-              "Manuel Baum",
-              "Kei Ikemura",
-              "Shuran Song",
-              "Florian T. Pokorny",
-              "Xianyi Cheng"
-            ],
-            "categories": [
-              "cs.AI",
-              "cs.RO"
-            ],
-            "score": 74,
-            "importanceLevel": "B",
-            "lane": "Robotics",
-            "dimensionScores": {
-              "relevance": 55,
-              "novelty": 70,
-              "impact": 72,
-              "practicality": 70,
-              "coreAlignment": 45
-            },
-            "oneSentenceSummary": "系统形式化机器人操作鲁棒性，提供概率与控制视角的统一框架。",
-            "summaryCn": "对机器人操作鲁棒性进行系统研究，给出正式定义，从概率和控制论角度建立通用公式，综合感知、规划、控制各层面的鲁棒性机制与评估方法，并讨论当前挑战与前沿，为跨领域交流提供基础。",
-            "whyImportant": "对长期被模糊使用的鲁棒性概念进行了严谨梳理，具有指导意义。",
-            "reasonTags": [
-              "操作鲁棒性",
-              "综述",
-              "形式化框架"
-            ],
-            "innovationPoints": [
-              "鲁棒性的概率与控制论双视角形式化定义",
-              "跨模块（感知-规划-控制）鲁棒性机制综合"
-            ],
-            "noveltyVerdict": "对长期被模糊使用的鲁棒性概念进行了严谨梳理，具有指导意义。",
-            "duplicateRisk": "low",
-            "dedupeNote": "作为综述性工作，全面但非提出具体新算法，服务于领域共识构建。",
-            "retrievalGroups": [
-              "category",
-              "robotics"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "Robustness of Robotic Manipulation: Foundations and Frontiers"
-            ]
-          },
-          {
-            "id": "2606.31836v1",
-            "title": "RoboTacDex: A Dexterous Visual-Tactile-Action Dataset for Humanoid Manipulation",
-            "summary": "In the field of robot learning, large-scale and diverse demonstration trajectories provide the fundamental basis for enhancing robotic manipulation ability. We introduce RoboTacDex, a large, multi-modal, and diverse dataset of dexterous manipulation behaviors performed with a humanoid robot.",
-            "summaryRaw": "In the field of robot learning, large-scale and diverse demonstration trajectories provide the fundamental basis for enhancing robotic manipulation ability. We introduce RoboTacDex, a large, multi-modal, and diverse dataset of dexterous manipulation behaviors performed with a humanoid robot. Built on the publicly accessible humanoid robot Unitree G1, RoboTacDex consists of 6k trajectories covering 19 tasks, 23 skills, and interactions with 22 objects. RoboTacDex provides comprehensive records including multi-view RGB and depth information, tactile feedback, and detailed semantic annotations. Furthermore, the dataset features a variety of relatively challenging tasks that can only be completed by dual arms and dexterous hands, aiming to mimic human-like operational logic and simulate real-world manipulation complexity. To ensure data collection quality, we develop an improved multi-camera synchronization system to enable millisecond data synchronization and recording of modalities. In our experiments, we evaluate three representative imitation learning models on our dataset, analyzing their performance as well as their respective strengths and limitations across different task categories. Successful trial results and a moderate level of generalization capabilities across a suite of tasks indicate the effectiveness and diversity of the collected dataset. Our dataset will be open-sourced soon.",
-            "link": "https://arxiv.org/abs/2606.31836v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31836v1",
-            "published": "2026-06-30T15:39:29Z",
-            "updated": "2026-06-30T15:39:29Z",
-            "authors": [
-              "Xinyi Wang",
-              "Donghan Li",
-              "Zi'Ang Chen",
-              "Chong Yu",
-              "Chen Xin",
-              "Peng Ye",
-              "Yingkai Sun",
-              "Tao Chen"
-            ],
-            "categories": [
-              "cs.RO"
-            ],
-            "score": 68,
-            "importanceLevel": "B",
-            "lane": "Robotics",
-            "dimensionScores": {
-              "relevance": 50,
-              "novelty": 60,
-              "impact": 65,
-              "practicality": 65,
-              "coreAlignment": 40
-            },
-            "oneSentenceSummary": "RoboTacDex提供大规模人形机器人灵巧操作的多模态数据集。",
-            "summaryCn": "推出RoboTacDex数据集，基于Unitree G1人形机器人采集6千条轨迹，覆盖19项任务、23种技能和22类物体，提供多视角RGB-D、触觉反馈与语义标注，包含双机械臂与灵巧手才能完成的挑战性任务。",
-            "whyImportant": "较丰富的人形操作数据，推动灵巧操作学习研究。",
-            "reasonTags": [
-              "灵巧操作数据集",
-              "触觉视觉",
-              "人形机器人"
-            ],
-            "innovationPoints": [
-              "大规模人形机器人灵巧操作数据采集",
-              "多模态同步记录（RGB-D、触觉、语义）"
-            ],
-            "noveltyVerdict": "较丰富的人形操作数据，但核心方法未见突破。",
-            "duplicateRisk": "medium",
-            "dedupeNote": "作为数据集贡献，与算法论文不同，但可能与其他灵巧操作数据集部分重叠。",
-            "retrievalGroups": [
-              "category",
-              "robotics"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "RoboTacDex: A Dexterous Visual-Tactile-Action Dataset for Humanoid Manipulation"
-            ]
-          },
-          {
-            "id": "2606.31682v1",
-            "title": "HABIT: Human-Aware Behavior and Interaction Training Dataset for Robot Manipulation",
-            "summary": "Large-scale demonstration datasets have been central to recent progress in general-purpose robot policies. However, existing datasets are collected in human-absent settings, and policies trained on such data may perform tasks competently in isolation but fail to exhibit human-aware behaviors.",
-            "summaryRaw": "Large-scale demonstration datasets have been central to recent progress in general-purpose robot policies. However, existing datasets are collected in human-absent settings, and policies trained on such data may perform tasks competently in isolation but fail to exhibit human-aware behaviors. To address this gap, we introduce HABIT, a large-scale robot demonstration dataset for human-present environments. We organize tasks into three roles capturing distinct modes of human-robot interaction: Collaborator, where human and robot jointly accomplish a task; Coworker, where they pursue separate tasks in a shared space; and Supervisor, where the human directs the robot. The dataset comprises over 10K episodes and over 160 hours across 60 tasks. Our experiments show that training on human-present data elicits human-aware behaviors that robot-only data fails to produce: spatiotemporal synchronization in Collaborator tasks, yielding in Coworker tasks, and gesture grounding in Supervisor tasks. Moreover, training on HABIT enables rapid adaptation to new human-robot interaction tasks. By introducing human presence as a new axis of dataset diversity, HABIT extends robot policies to environments shared with humans.",
-            "link": "https://arxiv.org/abs/2606.31682v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31682v1",
-            "published": "2026-06-30T13:58:19Z",
-            "updated": "2026-06-30T13:58:19Z",
-            "authors": [
-              "Jaehwi Song",
-              "Suchae Jeong",
-              "Byeongguk Jeon",
-              "Sungdong Kim",
-              "Minjoon Seo",
-              "Hyungmok Son",
-              "Kimin Lee"
-            ],
-            "categories": [
-              "cs.RO"
-            ],
-            "score": 70,
-            "importanceLevel": "B",
-            "lane": "Robotics",
-            "dimensionScores": {
-              "relevance": 55,
-              "novelty": 68,
-              "impact": 72,
-              "practicality": 68,
-              "coreAlignment": 42
-            },
-            "oneSentenceSummary": "HABIT是首个大规模人在环机器人示教数据集，培养人类感知行为。",
-            "summaryCn": "针对现有机器人数据集缺乏人类在场数据的问题，引入HABIT数据集，包含超过1万片段、160小时，在协作、共事、监督三种人机交互角色下采集，训练出的策略表现出时空同步、避让等人类感知行为。",
-            "whyImportant": "系统收集人在场数据以激发社会性行为，具有启发性。",
-            "reasonTags": [
-              "人机协作",
-              "数据集",
-              "人类感知"
-            ],
-            "innovationPoints": [
-              "三种人机交互角色（协作、共事、监督）的任务设计",
-              "大规模采集人在场演示以学习人类感知策略"
-            ],
-            "noveltyVerdict": "系统收集人在场数据以激发社会性行为，具有启发性。",
-            "duplicateRisk": "low",
-            "dedupeNote": "聚焦人类在场的数据收集，与仅包含机器人独自操作的数据集互补。",
-            "retrievalGroups": [
-              "category",
-              "robotics"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "HABIT: Human-Aware Behavior and Interaction Training Dataset for Robot Manipulation"
-            ]
-          },
-          {
-            "id": "2606.32027v1",
-            "title": "Freeform Preference Learning for Robotic Manipulation",
-            "summary": "Reward design remains a central bottleneck for autonomous robot policy improvement, especially in long-horizon manipulation tasks where sparse success labels provide too little signal and binary preferences collapse many competing notions of quality into one ambiguous signal. We introduce Freeform Preference Learning (FPL), a method for…",
-            "summaryRaw": "Reward design remains a central bottleneck for autonomous robot policy improvement, especially in long-horizon manipulation tasks where sparse success labels provide too little signal and binary preferences collapse many competing notions of quality into one ambiguous signal. We introduce Freeform Preference Learning (FPL), a method for learning robot policies from freeform human preferences. Rather than asking annotators which of two trajectories is better overall, FPL lets them define natural-language preference axes, such as speed, safety, quality of placement, or carefulness, and provide pairwise preferences along each axis. These annotations are used to learn a language-conditioned reward model that maps a trajectory and preference label to an axis-specific reward. We use this model to train a reward-conditioned policy that optimizes across the multiple human-specified dimensions. Across four real-world and two simulated long-horizon manipulation tasks, FPL improves over sparse-reward and binary-preference methods by 38 percentage points. Beyond improved performance, FPL learns dense progress signals without explicit subtask segmentation, shows compositionality of behavior not present in the data, and allows users to steer the policy towards different behaviors at test time without retraining. Blog post with videos available at https://freeform-pl.github.io/fpl.website/",
-            "link": "https://arxiv.org/abs/2606.32027v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.32027v1",
-            "published": "2026-06-30T17:54:02Z",
-            "updated": "2026-06-30T17:54:02Z",
-            "authors": [
-              "Marcel Torne",
-              "Anubha Mahajan",
-              "Abhijnya Bhat",
-              "Chelsea Finn"
-            ],
-            "categories": [
-              "cs.AI",
-              "cs.LG",
-              "cs.RO"
-            ],
-            "score": 73,
-            "importanceLevel": "B",
-            "lane": "Robotics",
-            "dimensionScores": {
-              "relevance": 58,
-              "novelty": 82,
-              "impact": 70,
-              "practicality": 68,
-              "coreAlignment": 45
-            },
-            "oneSentenceSummary": "自由形式偏好学习（FPL）让人类定义多轴偏好，训练可调奖励策略。",
-            "summaryCn": "FPL不依赖二元全局偏好，而是允许注释者定义如速度、安全等多个语言偏好轴，并给出成对比较，学习语言条件奖励模型，进而训练奖励条件策略，在相同任务上可灵活调整行为侧重，超越传统二元偏好方法。",
-            "whyImportant": "比二元偏好更细粒度地捕捉人类意图，提升策略个性化。",
-            "reasonTags": [
-              "自由偏好",
-              "奖励建模",
-              "多目标RL"
-            ],
-            "innovationPoints": [
-              "自由形式偏好轴定义与收集",
-              "语言条件奖励模型与策略优化"
-            ],
-            "noveltyVerdict": "比二元偏好更细粒度地捕捉人类意图，提升策略个性化。",
-            "duplicateRisk": "low",
-            "dedupeNote": "专注于人类反馈的细粒度建模，区别于仅从成功/失败学习的RL方法。",
-            "retrievalGroups": [
-              "category",
-              "robotics"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "Freeform Preference Learning for Robotic Manipulation"
-            ]
-          },
-          {
-            "id": "2606.31382v1",
-            "title": "Revisiting Parameter Redundancy in Vision-Language-Action Models: Insights from VLM-to-VLA Adaptation",
-            "summary": "Vision-Language-Action (VLA) models have made significant strides in embodied intelligence by integrating the powerful representations of pre-trained Vision-Language Models (VLMs). However, the massive parameter scale of VLAs imposes a heavy computational burden, and these models exhibit extreme sensitivity to parameter pruning.",
-            "summaryRaw": "Vision-Language-Action (VLA) models have made significant strides in embodied intelligence by integrating the powerful representations of pre-trained Vision-Language Models (VLMs). However, the massive parameter scale of VLAs imposes a heavy computational burden, and these models exhibit extreme sensitivity to parameter pruning. Current paradigms often treat the resulting performance degradation as inevitable, relying on fine-tuning or low-rank corrections to recover efficacy. We challenge this convention by questioning whether the removed parameters are truly redundant if VLA pruning necessitates performance recovery to be effective, or if this paradigm masks the indiscriminate pruning of critical parameters. We revisit parameter redundancy through the lens of VLM-to-VLA adaptation, first quantifying the spatial distribution of parameter divergence during adaptation to reveal structured patterns across different modules. Subsequently, we introduce controlled pruning as a diagnostic probe: by comparing the direct impact of removing different parameter subsets on VLA performance without any fine-tuning, we establish a causal link between adaptation-induced divergence signals and functional contributions. Based on the discovered modular heterogeneities, we design a multi-module joint pruning scheme. Evaluations on the LIBERO benchmark demonstrate that our approach reduces the parameters of OpenVLA and $π_{0.5}$ by 12\\%--30\\% while maintaining approximately 90\\% of the original performance without any post-pruning recovery. In contrast, existing parameter pruning criteria result in total performance collapse when evaluated under the same recovery-free constraints. Our study reveals the parameter evolution mechanism in VLA adaptation and provides a new path for deploying efficient, robust robotic policies in resource-constrained environments.",
-            "link": "https://arxiv.org/abs/2606.31382v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31382v1",
-            "published": "2026-06-30T09:10:31Z",
-            "updated": "2026-06-30T09:10:31Z",
-            "authors": [
-              "Fengnian Zhang",
-              "Tao Huang",
-              "Siyu Xu",
-              "Zhong Jin",
-              "Chang Xu"
-            ],
-            "categories": [
-              "cs.RO"
-            ],
-            "score": 65,
-            "importanceLevel": "B",
-            "lane": "VLA",
-            "dimensionScores": {
-              "relevance": 70,
-              "novelty": 65,
-              "impact": 58,
-              "practicality": 70,
-              "coreAlignment": 75
-            },
-            "oneSentenceSummary": "重新审视VLA参数冗余，揭示VLM到VLA适配中的关键参数分布。",
-            "summaryCn": "挑战VLA参数剪枝中“冗余带修复”的常规范式，通过量化VLM到VLA适配过程中的参数发散空间分布，发现关键参数保护区域，分析表明现有剪枝可能误删重要参数，为更高效的VLA压缩提供见解。",
-            "whyImportant": "为VLA高效压缩提供了实证依据，揭示参数敏感性分布规律。",
-            "reasonTags": [
-              "参数冗余",
-              "VLA压缩",
-              "适配分析"
-            ],
-            "innovationPoints": [
-              "量化VLM-to-VLA适配的参数发散分布",
-              "揭示剪枝中需保护的关键参数区域"
-            ],
-            "noveltyVerdict": "对VLA参数敏感性进行了实证分析，但未提出新剪枝方法。",
-            "duplicateRisk": "medium",
-            "dedupeNote": "侧重于分析而非新压缩算法，与直接提出剪枝或蒸馏方法的论文不同。",
-            "retrievalGroups": [
-              "category",
-              "robotics",
-              "vla_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "Revisiting Parameter Redundancy in Vision-Language-Action Models: Insights from VLM-to-VLA Adaptation"
-            ]
-          },
-          {
-            "id": "2606.31377v1",
-            "title": "Stage-Transition Dense Reward Modeling for Reinforcement Learning",
-            "summary": "Reinforcement learning for long-horizon robotic manipulation is often limited by sparse and delayed rewards, while manually designing dense shaping signals is costly and brittle to changes in environments and object configurations. This work proposes Stage-Transition Dense Reward (STDR), a visual reward-learning framework that converts u…",
-            "summaryRaw": "Reinforcement learning for long-horizon robotic manipulation is often limited by sparse and delayed rewards, while manually designing dense shaping signals is costly and brittle to changes in environments and object configurations. This work proposes Stage-Transition Dense Reward (STDR), a visual reward-learning framework that converts unstructured expert videos into logically grounded dense rewards for training RL agents from scratch. STDR leverages semantic understanding to infer a task's stage structure from demonstrations, and delivers two complementary learning signals during online training: (i) stage-transition feedback that provides goal-directed reward, and (ii) within-stage progress feedback that supplies fine-grained guidance toward completing each stage. Furthermore, an out-of-distribution (OOD) detection mechanism and a grasping regulation module are integrated to enhance robustness and prevent reward hacking. Experiments on 14 manipulation tasks across MetaWorld, ManiSkill, and Franka Kitchen show that STDR consistently improves sample efficiency and success rates over multiple baselines, and matches or surpasses handcrafted dense rewards on several challenging tasks. Real-robot evaluations further indicate that STDR assigns stable, progress-aligned rewards on successful executions while producing appropriately low rewards for failures, suggesting robustness to visual noise and better-calibrated reward assignment across settings.",
-            "link": "https://arxiv.org/abs/2606.31377v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31377v1",
-            "published": "2026-06-30T09:07:19Z",
-            "updated": "2026-06-30T09:07:19Z",
-            "authors": [
-              "Yang Yang",
-              "Bingjie Chen",
-              "Zihan Wang",
-              "Yizhe Li",
-              "Guoping Pan",
-              "Yi Cheng",
-              "Houde Liu"
-            ],
-            "categories": [
-              "cs.AI",
-              "cs.RO"
-            ],
-            "score": 69,
-            "importanceLevel": "B",
-            "lane": "Robotics",
-            "dimensionScores": {
-              "relevance": 58,
-              "novelty": 72,
-              "impact": 65,
-              "practicality": 72,
-              "coreAlignment": 45
-            },
-            "oneSentenceSummary": "STDR从专家视频推导任务阶段结构，为RL提供密集奖励加速训练。",
-            "summaryCn": "针对长程机器人RL的稀疏奖励问题，提出阶段转换密集奖励（STDR）框架，利用语义理解从演示推断任务阶段，在在线训练时提供阶段转换和阶段内进度双重反馈，并加入OOD检测和抓取调节以提高稳定性。",
-            "whyImportant": "将任务先验结构化为密集奖励，缓解稀疏奖励问题。",
-            "reasonTags": [
-              "密集奖励",
-              "阶段检测",
-              "视频学习"
-            ],
-            "innovationPoints": [
-              "基于语义的阶段结构推断",
-              "阶段转换奖励与阶段内进度奖励结合"
-            ],
-            "noveltyVerdict": "将任务先验结构化为奖励，但方法依赖专家视频和语义理解。",
-            "duplicateRisk": "low",
-            "dedupeNote": "专注于从视频学习奖励函数，与纯RL方法或手动设计奖励不同。",
-            "retrievalGroups": [
-              "category",
-              "robotics"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "Stage-Transition Dense Reward Modeling for Reinforcement Learning"
-            ]
-          }
-        ],
-        "vla": [
-          {
-            "id": "2606.31329v1",
-            "title": "3D HAMSTER: Bridging Planning and Control in Hierarchical Vision Language Action Models through 3D Trajectory Guidance",
-            "summary": "Hierarchical Vision-Language-Action (VLA) models decouple high-level planning from low-level control to improve generalization in robot manipulation. Recent work in this paradigm uses 2D end-effector trajectories predicted by a Vision-Language Model (VLM) as explicit guidance for a downstream policy.",
-            "summaryRaw": "Hierarchical Vision-Language-Action (VLA) models decouple high-level planning from low-level control to improve generalization in robot manipulation. Recent work in this paradigm uses 2D end-effector trajectories predicted by a Vision-Language Model (VLM) as explicit guidance for a downstream policy. However, state-of-the-art low-level policies operate in 3D metric space on point clouds, and feeding them 2D guidance that lacks depth forces each waypoint to be assigned the depth of whatever scene surface lies beneath it, producing geometrically distorted trajectories. We propose 3D HAMSTER, a hierarchical framework that closes this gap by having the planner directly output metrically reliable 3D trajectories. We augment a VLM with a dedicated depth encoder and a dense depth reconstruction objective to predict 3D waypoint sequences, which are directly integrated into a pointcloudbased low-level policy. Across 3D trajectory prediction, simulation, and real-world manipulation, 3D HAMSTER consistently outperforms proprietary VLMs and 2D-guided baselines, with the largest gains under appearance-altering shifts and unseen language, spatial, and visual conditions. The project page is available at https://davian-robotics.github.io/3D_HAMSTER/.",
-            "link": "https://arxiv.org/abs/2606.31329v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31329v1",
-            "published": "2026-06-30T08:31:35Z",
-            "updated": "2026-06-30T08:31:35Z",
-            "authors": [
-              "Dongyoon Hwang",
-              "Byungkun Lee",
-              "Dongjin Kim",
-              "Hyojin Jang",
-              "Hoiyeong Jin",
-              "Jueun Mun",
-              "Minho Park",
-              "Hojoon Lee"
-            ],
-            "categories": [
-              "cs.AI",
-              "cs.RO"
-            ],
-            "score": 95,
-            "importanceLevel": "S",
-            "lane": "VLA",
-            "dimensionScores": {
-              "relevance": 94,
-              "novelty": 85,
-              "impact": 90,
-              "practicality": 85,
-              "coreAlignment": 96
-            },
-            "oneSentenceSummary": "层次VLA中首次用3D轨迹桥接高层规划与低层控制，消除2D几何错位。",
-            "summaryCn": "针对层次VLA中2D轨迹指导缺乏深度导致几何扭曲的问题，提出3D HAMSTER框架，通过专用深度编码器和密集深度重建目标预测3D航点序列，直接集成到点云低层策略，在操作任务上优于2D指导方法。",
-            "whyImportant": "填补了层次VLA中3D规划与控制之间的关键空白，提升几何一致性。",
-            "reasonTags": [
-              "3D轨迹",
-              "层次VLA",
-              "规划控制桥接"
-            ],
-            "innovationPoints": [
-              "深度编码器与密集深度重建预测3D航点",
-              "3D轨迹直接馈入点云低层策略"
-            ],
-            "noveltyVerdict": "通过预测度量准确的3D轨迹，填补了层次VLA的关键空白。",
-            "duplicateRisk": "low",
-            "dedupeNote": "专注于3D轨迹生成，与其他VLA改良方向（如时序推理、触觉）互补。",
-            "retrievalGroups": [
-              "category",
-              "robotics",
-              "vla_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "3D HAMSTER: Bridging Planning and Control in Hierarchical Vision Language Action Models through 3D Trajectory Guidance"
-            ]
-          },
-          {
-            "id": "2606.31723v1",
-            "title": "UniTacVLA: Unified Tactile Understanding and Prediction in Vision Language Action Models",
-            "summary": "Vision-language-action (VLA) models have achieved strong performance in many robotic manipulation tasks, yet remain limited in contact-rich dexterous manipulation. To overcome this limitation, recent vision-tactile-language-action (VTLA) methods incorporate tactile sensing into VLA models to provide direct contact information.",
-            "summaryRaw": "Vision-language-action (VLA) models have achieved strong performance in many robotic manipulation tasks, yet remain limited in contact-rich dexterous manipulation. To overcome this limitation, recent vision-tactile-language-action (VTLA) methods incorporate tactile sensing into VLA models to provide direct contact information. However, they typically treat tactile signals as passive auxiliary inputs, making it difficult to model tactile semantics and future physical interactions. To this end, we propose a unified tactile learning framework for contact-rich manipulation that models tactile signals as dynamic interaction cues for both contact understanding and prediction. Specifically, we construct a unified tactile latent space and jointly model current tactile states and future contact changes through tactile chain-of-thought reasoning and coarse-to-fine future tactile prediction, thereby forming a state-aware and dynamics-aware tactile prior. Based on this prior, we introduce a tactile-action mixed controller that combines real-time and predicted tactile feedback to refine low-frequency action chunks with high-frequency corrections. Real-world experiments on four categories of contact-rich tasks, including adjustment, insertion, wiping, and assembly, under both clean and externally perturbed settings, show that our method improves success rate, manipulation accuracy, and contact robustness over existing methods, demonstrating its effectiveness in dexterous physical interaction.",
-            "link": "https://arxiv.org/abs/2606.31723v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31723v1",
-            "published": "2026-06-30T14:24:00Z",
-            "updated": "2026-06-30T14:24:00Z",
-            "authors": [
-              "Xidong Zhang",
-              "Yichi Zhang",
-              "Jiaxin Shi",
-              "Fucai Zhu",
-              "Siyu Zhu",
-              "Michael Yu Wang",
-              "Xiaojun Wu",
-              "Weihao Yuan"
-            ],
-            "categories": [
-              "cs.RO"
-            ],
-            "score": 93,
-            "importanceLevel": "S",
-            "lane": "VLA",
-            "dimensionScores": {
-              "relevance": 92,
-              "novelty": 90,
-              "impact": 88,
-              "practicality": 80,
-              "coreAlignment": 95
-            },
-            "oneSentenceSummary": "首款统一触觉理解与预测的VLA，以主动触觉链推理提升灵巧操作。",
-            "summaryCn": "针对VLA在接触式灵巧操作中的局限，提出UniTacVLA框架，构建统一触觉潜在空间，联合建模当前触觉状态与未来接触变化，通过触觉链式推理和粗到细预测增强物理交互，在多项接触式任务中取得显著提升。",
-            "whyImportant": "将触觉从被动输入变为可预测的交互线索，拓展VLA感知与规划能力。",
-            "reasonTags": [
-              "统一触觉",
-              "触觉预测",
-              "灵巧操作VLA"
-            ],
-            "innovationPoints": [
-              "统一触觉潜在空间建模",
-              "触觉思维链推理与未来触觉预测"
-            ],
-            "noveltyVerdict": "首次在VLA中联合建模触觉理解与预测，突破被动输入限制。",
-            "duplicateRisk": "low",
-            "dedupeNote": "与仅利用触觉作为辅助输入的VTLA方法不同，强调触觉的动态交互与预测。",
-            "retrievalGroups": [
-              "category",
-              "robotics",
-              "vla_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "UniTacVLA: Unified Tactile Understanding and Prediction in Vision Language Action Models"
-            ]
-          },
-          {
-            "id": "2606.31167v1",
-            "title": "MIRTH: Mutual-Information Reasoning with Temporal Hubs for Vision-Language-Action Agents",
-            "summary": "VLA models have emerged as a powerful paradigm for transferring semantic knowledge from web-scale data to physical robotic control. However, current single-frame architectures suffer from intrinsic limitations: temporal myopia that discards historical dynamics, reasoning gaps between high-level instructions and low-level motor commands,…",
-            "summaryRaw": "VLA models have emerged as a powerful paradigm for transferring semantic knowledge from web-scale data to physical robotic control. However, current single-frame architectures suffer from intrinsic limitations: temporal myopia that discards historical dynamics, reasoning gaps between high-level instructions and low-level motor commands, and inference inefficiency due to autoregressive scalar decoding. In this work, we propose MIRTH, a unified framework designed to address these challenges. MIRTH augments a pretrained VLA backbone with three key innovations: (1) dual-scale temporal memory hubs that compress long-term scene evolution and short-term motion trends into compact embeddings; (2) latent reasoning tokens optimized via a mutual-information objective carving out a semantic plan space to align multimodal context with action trajectories; and (3) a parallel action decoding scheme that replaces autoregressive generation with vector-wise prediction to maximize control throughput. Extensive evaluations on the LIBERO simulation benchmark and a real-world LeRobot platform demonstrate that MIRTH achieves state-of-the-art performance and exhibiting emergent error recovery capabilities. The codes and collected datasets are released at http://github.com/kiva12138/mirth.",
-            "link": "https://arxiv.org/abs/2606.31167v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31167v1",
-            "published": "2026-06-30T05:57:13Z",
-            "updated": "2026-06-30T05:57:13Z",
-            "authors": [
-              "Hao Sun",
-              "Yu Song",
-              "Shiyu Teng",
-              "Ziwei Niu",
-              "Yen-Wei Chen"
-            ],
-            "categories": [
-              "cs.AI",
-              "cs.RO"
-            ],
-            "score": 92,
-            "importanceLevel": "S",
-            "lane": "VLA",
-            "dimensionScores": {
-              "relevance": 88,
-              "novelty": 92,
-              "impact": 90,
-              "practicality": 78,
-              "coreAlignment": 94
-            },
-            "oneSentenceSummary": "MIRTH引入双尺度时间记忆与互信息推理，破解VLA时间短视与推理断层。",
-            "summaryCn": "为解决当前VLA的单帧时间局限和高低层推理鸿沟，提出MIRTH框架，利用双尺度时间记忆中心压缩历史动态，通过互信息目标优化潜推理令牌规划语义空间，并采用并行动作解码加速，在多项基准上表现优异。",
-            "whyImportant": "创新地结合记忆压缩与互信息规划，显著提升VLA时序推理和效率。",
-            "reasonTags": [
-              "时间记忆",
-              "互信息推理",
-              "并行解码"
-            ],
-            "innovationPoints": [
-              "双尺度时间记忆中心压缩长期与短期动态",
-              "互信息驱动的潜推理令牌规划语义",
-              "并行动作解码方案"
-            ],
-            "noveltyVerdict": "创新地结合记忆压缩与互信息规划，显著提升VLA时序推理。",
-            "duplicateRisk": "low",
-            "dedupeNote": "侧重通过时间记忆和推理优化解决VLA内部表征与效率问题，区别于外部轨迹改进。",
-            "retrievalGroups": [
-              "category",
-              "robotics",
-              "vla_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "MIRTH: Mutual-Information Reasoning with Temporal Hubs for Vision-Language-Action Agents"
-            ]
-          },
-          {
-            "id": "2606.31846v1",
-            "title": "Z-1: Efficient Reinforcement Learning for Vision-Language-Action Models",
-            "summary": "Vision-Language-Action (VLA) models offer a promising framework for robotic manipulation by connecting language instructions, visual observations, and continuous control. However, most existing policies remain limited by behavior cloning or supervised fine-tuning (SFT) from fixed demonstrations, which provides limited opportunity to impr…",
-            "summaryRaw": "Vision-Language-Action (VLA) models offer a promising framework for robotic manipulation by connecting language instructions, visual observations, and continuous control. However, most existing policies remain limited by behavior cloning or supervised fine-tuning (SFT) from fixed demonstrations, which provides limited opportunity to improve from the policy's own failures. In this paper, we present Z-1, a reinforcement learning (RL) post-training framework for flow-based VLA models. Built on top of $π_{0.5}$, Z-1 uses only publicly released RoboCasa demonstrations for SFT and then applies a task-wise Group Relative Policy Optimization (GRPO) strategy across $24$ standard RoboCasa tasks. To improve the efficiency and stability of online optimization, Z-1 combines shared-prefix rollout construction, tree-structured trajectory branching, completion-aware reward calibration, and selective joint training of VLM and Action Expert. Across all $24$ RoboCasa tasks, Z-1 achieves an average success rate of $80.6\\%$, improving over its SFT initialization by $13.2\\%$ points and outperforms the published sota models. These results show that systematic GRPO post-training can substantially improve flow-based VLA policies without additional private demonstrations.",
-            "link": "https://arxiv.org/abs/2606.31846v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31846v1",
-            "published": "2026-06-30T15:46:57Z",
-            "updated": "2026-06-30T15:46:57Z",
-            "authors": [
-              "Lang Cao",
-              "Renhong Chen",
-              "Luyi Li",
-              "Peng Wang",
-              "Mofan Peng",
-              "Yitong Li"
-            ],
-            "categories": [
-              "cs.AI",
-              "cs.RO"
-            ],
-            "score": 85,
-            "importanceLevel": "A",
-            "lane": "VLA",
-            "dimensionScores": {
-              "relevance": 80,
-              "novelty": 75,
-              "impact": 82,
-              "practicality": 85,
-              "coreAlignment": 88
-            },
-            "oneSentenceSummary": "Z-1首次将GRPO强化学习用于流匹配VLA的后训练，从失败中自我提升。",
-            "summaryCn": "基于π_0.5的流匹配VLA，Z-1利用公开演示进行监督微调后，采用任务分组GRPO策略在24个标准任务上进行在线优化，结合共享前缀rollout、树形分支和奖励校准等技术，实现高效稳定的强化学习提升。",
-            "whyImportant": "为VLA提供了可行的在线RL微调范式，验证从失败经验中学习的效果。",
-            "reasonTags": [
-              "VLA加固化学习",
-              "GRPO",
-              "后训练"
-            ],
-            "innovationPoints": [
-              "将GRPO应用于流匹配VLA",
-              "共享前缀与树形轨迹分支的探索效率优化"
-            ],
-            "noveltyVerdict": "为VLA提供了高效的在线RL微调范式，但核心技术较成熟。",
-            "duplicateRisk": "medium",
-            "dedupeNote": "聚焦RL后训练，区别于纯架构创新或仿真到真实迁移的VLA工作。",
-            "retrievalGroups": [
-              "category",
-              "robotics",
-              "vla_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "Z-1: Efficient Reinforcement Learning for Vision-Language-Action Models"
-            ]
-          },
-          {
-            "id": "2606.32009v1",
-            "title": "Human-as-Humanoid: Enabling Zero-Shot Humanoid Learning from Ego-Exo Human Videos with Human-Aligned Embodiments",
-            "summary": "Vision-language-action (VLA) models across robot embodiments require high-quality observation--action supervision to learn deployable action distributions, yet scaling such robot data remains difficult, especially for high-DoF humanoids. Teleoperation provides controller-aligned supervision, while human egocentric videos capture diverse…",
-            "summaryRaw": "Vision-language-action (VLA) models across robot embodiments require high-quality observation--action supervision to learn deployable action distributions, yet scaling such robot data remains difficult, especially for high-DoF humanoids. Teleoperation provides controller-aligned supervision, while human egocentric videos capture diverse bimanual manipulation but do not directly provide executable robot actions. We introduce Human-as-Humanoid, a human-to-humanoid supervision framework that enables near-real-time human-centric action generation, making human demonstrations usable for high-DoF humanoid VLA training by jointly aligning the robot embodiment, the sensing setup, and the action-label interface. Built on PrimeU, a human-aligned 60-DoF upper-body humanoid, Human-as-Humanoid uses synchronized ego-exo videos to pair deployment-aligned egocentric observations with exocentric motion recovery, retargets the recovered human motion through staged Inverse Kinematics (IK) into controller-aligned 60-DoF action chunks, and trains the VLA model with Forward Kinematics (FK)-aware supervision to preserve wrist and fingertip task-space geometry. This converts large-scale human demonstrations from visual observations into executable observation--action supervision for the target humanoid. Experiments validate the conversion chain at the motion-recovery, robot-action-space, and real-robot deployment levels. Human-as-Humanoid yields a 4.8--7.2x raw demonstration-throughput gain over humanoid teleoperation in our data-collection analysis, and on several downstream tasks, policies post-trained only with the converted human labels generalize to real-robot deployment without target-task robot demonstrations. The official project website is available at https://zgc-embodyai.github.io/Human-as-Humanoid.",
-            "link": "https://arxiv.org/abs/2606.32009v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.32009v1",
-            "published": "2026-06-30T17:44:16Z",
-            "updated": "2026-06-30T17:44:16Z",
-            "authors": [
-              "Xiaopeng Lin",
-              "Ruoqi Yang",
-              "Shijie Lian",
-              "Zhaolong Shen",
-              "Bin Yu",
-              "Changti Wu",
-              "Haibao Liu",
-              "Yuxiang Zhang"
-            ],
-            "categories": [
-              "cs.RO"
-            ],
-            "score": 88,
-            "importanceLevel": "A",
-            "lane": "VLA",
-            "dimensionScores": {
-              "relevance": 75,
-              "novelty": 88,
-              "impact": 85,
-              "practicality": 70,
-              "coreAlignment": 86
-            },
-            "oneSentenceSummary": "Human-as-Humanoid利用自我-外部视频对齐，实现人形机器人VLA零样本学习。",
-            "summaryCn": "针对人形机器人VLA训练数据稀缺问题，提出Human-as-Humanoid框架，通过同步的自我-外部视频流，将对齐的感知与动作实现在人形机器人上，无需遥操作即可利用人类演示视频训练VLA，实现零样本策略迁移。",
-            "whyImportant": "打通人类视频到人形机器人动作的直连通路，降低VLA数据获取门槛。",
-            "reasonTags": [
-              "人形机器人",
-              "零样本VLA",
-              "自我-外部对齐"
-            ],
-            "innovationPoints": [
-              "人-人形具身对齐框架，生成可直接执行的机器人动作",
-              "利用自我-外部视频流确保感知-动作一致性"
-            ],
-            "noveltyVerdict": "巧妙利用人类视频生成可直接执行的动作，推动人形VLA发展。",
-            "duplicateRisk": "low",
-            "dedupeNote": "专攻人形机器人VLA训练数据生成，与其他通用VLA架构改进互补。",
-            "retrievalGroups": [
-              "category",
-              "robotics",
-              "vla_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "Human-as-Humanoid: Enabling Zero-Shot Humanoid Learning from Ego-Exo Human Videos with Human-Aligned Embodiments"
-            ]
-          },
-          {
-            "id": "2606.31958v1",
-            "title": "Adapting Generalist Robot Policies with Semantic Reinforcement Learning",
-            "summary": "Generalist robot policies learn a diverse repertoire of behaviors from large-scale pretraining. In principle, this makes them excellent priors for downstream adaptation via reinforcement learning (RL).",
-            "summaryRaw": "Generalist robot policies learn a diverse repertoire of behaviors from large-scale pretraining. In principle, this makes them excellent priors for downstream adaptation via reinforcement learning (RL). In practice, however, standard RL methods leveraging this prior optimize directly over robot actions, requiring the base policy's action distribution to be close to that of a performant policy from the start. This assumption breaks down for complex or long-horizon tasks that fall outside the pretraining distribution. Our key insight is that, for sufficiently expressive generalist policies, language prompts are an effective alternative space for learning to solve such tasks: modulating language inputs elicits skills already within the policy's repertoire, which can be composed to solve tasks beyond its zero-shot capabilities. We propose Semantic Action Reinforcement Learning (SARL), which learns to optimize this prompt space through online interaction, treating the generalist policy as a controllable skill prior. Importantly, leveraging pretrained skills rather than learning new ones from scratch yields structured, semantically meaningful exploration and highly efficient online improvement, and learning to modulate prompts through experience grounds them in induced real-world behaviors for robust task-solving. Across real-world settings and simulated benchmarks, we show SARL unlocks fundamentally new capabilities -- adapting VLA behavior to solve complex, long-horizon tasks -- and significantly outperforms existing approaches for improving robot behavior in deployment.",
-            "link": "https://arxiv.org/abs/2606.31958v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31958v1",
-            "published": "2026-06-30T17:00:33Z",
-            "updated": "2026-06-30T17:00:33Z",
-            "authors": [
-              "Jagdeep Singh Bhatia",
-              "Andrew Wagenmaker",
-              "William Chen",
-              "Sergey Levine"
-            ],
-            "categories": [
-              "cs.RO"
-            ],
-            "score": 86,
-            "importanceLevel": "A",
-            "lane": "VLA",
-            "dimensionScores": {
-              "relevance": 82,
-              "novelty": 90,
-              "impact": 84,
-              "practicality": 82,
-              "coreAlignment": 87
-            },
-            "oneSentenceSummary": "语义强化学习在语言提示空间优化通用策略，组合技能解决长程任务。",
-            "summaryCn": "提出语义动作强化学习（SARL），不直接优化动作参数，而是在语言提示空间进行策略搜索。通过调制语言输入激发策略内部已有技能，组合技能以完成超越零样本能力的复杂长程任务，在多个基准上验证了有效性。",
-            "whyImportant": "将RL动作空间从低级控制提升到语言提示，为通用策略适应开辟新途径。",
-            "reasonTags": [
-              "语义强化学习",
-              "通用策略适应",
-              "语言提示优化"
-            ],
-            "innovationPoints": [
-              "在语言提示空间执行强化学习",
-              "技能组合通过语义动作搜索实现"
-            ],
-            "noveltyVerdict": "将RL动作空间从低级控制提升到语言提示，为通用策略适应开辟新途径。",
-            "duplicateRisk": "low",
-            "dedupeNote": "专注于通过语义操作适应已有通用策略，与从零训练VLA的方法不同。",
-            "retrievalGroups": [
-              "category",
-              "robotics",
-              "vla_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "Adapting Generalist Robot Policies with Semantic Reinforcement Learning"
-            ]
-          }
-        ],
-        "wam": [
-          {
-            "id": "2606.32028v1",
-            "title": "DVG-WM: Disentangled Video Generation Enables Efficient Embodied World Model for Robotic Manipulation",
-            "summary": "Video-based embodied world models provide an appealing substrate for robotic manipulation by predicting future states, yet current approaches remain limited by a fundamental entanglement: accurately modeling dynamics typically requires low-level temporal reasoning, while producing high-resolution frames demands expansive visual synthesis…",
-            "summaryRaw": "Video-based embodied world models provide an appealing substrate for robotic manipulation by predicting future states, yet current approaches remain limited by a fundamental entanglement: accurately modeling dynamics typically requires low-level temporal reasoning, while producing high-resolution frames demands expansive visual synthesis according to high-level semantics. This entanglement results in slow inference speed for iterative planning or too coarse predictions to retain contact-rich details. To solve this dilemma, we present Disentangled Video Generation World Model (DVG-WM), an efficient framework that explicitly decomposes world modeling into dynamics learning and visual synthesis. Conditioned on an initial observation and a language instruction, our model first generates a plausible sequence of intermediate visual states to preview the physical interaction and refines them to obtain high-fidelity videos. Furthermore, an efficient cascading mechanism is proposed, where DVG-WM uses flow matching to directly map the dynamics to video latents, and introduces a latent degradation mechanism to regenerate contact-rich details. Experiments on LIBERO and real-world platforms demonstrate improved video quality with up to 3.97 times acceleration, validating that disentangled video generation can be an efficient embodied world model for robotic manipulation.",
-            "link": "https://arxiv.org/abs/2606.32028v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.32028v1",
-            "published": "2026-06-30T17:54:32Z",
-            "updated": "2026-06-30T17:54:32Z",
-            "authors": [
-              "Ziyu Shan",
-              "Zhenyu Wu",
-              "Xiaofeng Wang",
-              "Zheng Zhu",
-              "Ziwei Wang"
-            ],
-            "categories": [
-              "cs.RO"
-            ],
-            "score": 84,
-            "importanceLevel": "A",
-            "lane": "WAM",
-            "dimensionScores": {
-              "relevance": 78,
-              "novelty": 86,
-              "impact": 80,
-              "practicality": 80,
-              "coreAlignment": 92
-            },
-            "oneSentenceSummary": "DVG-WM解耦动态学习与视觉合成，高效生成操作任务的精细未来帧。",
-            "summaryCn": "针对视频世界模型中动态建模与高分辨率合成的纠缠，提出解耦框架DVG-WM。先基于初始观测和指令生成中间视觉状态序列预测物理交互，再逐级细化生成高保真帧，在机器人操作预测上实现速度与精度平衡。",
-            "whyImportant": "有效解决视频世界模型中精细度与效率的冲突，设计简洁实用。",
-            "reasonTags": [
-              "解耦世界模型",
-              "视频生成",
-              "操作预测"
-            ],
-            "innovationPoints": [
-              "动态学习与视觉合成的显式分离",
-              "先预测物理交互状态再生成高分辨率细节"
-            ],
-            "noveltyVerdict": "有效解决视频世界模型中精细度与效率的冲突，设计简洁。",
-            "duplicateRisk": "low",
-            "dedupeNote": "专注于解耦设计，与端到端生成世界模型或基于扩散的方法路径不同。",
-            "retrievalGroups": [
-              "category",
-              "robotics",
-              "wam_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "DVG-WM: Disentangled Video Generation Enables Efficient Embodied World Model for Robotic Manipulation"
-            ]
-          },
-          {
-            "id": "2606.31209v1",
-            "title": "Long-term Traffic Simulation via Structured Autoregressive Modeling",
-            "summary": "Interactive traffic simulation is a vital world model for autonomous driving. A central challenge in long-horizon simulation is modeling sustained multi-agent interactions, which is further exacerbated by dynamic token cardinality as agents continuously enter and exit the scene.",
-            "summaryRaw": "Interactive traffic simulation is a vital world model for autonomous driving. A central challenge in long-horizon simulation is modeling sustained multi-agent interactions, which is further exacerbated by dynamic token cardinality as agents continuously enter and exit the scene. In this work, we propose that the solution lies in the synergy between the architectural inductive biases and statistical priors of large-scale sequence models, e.g., Large Language Models (LLMs). Our probing experiments reveal that the transferability of attention mechanisms and the distributional consistency between motion tokens and natural language enable small-scale, heavily frozen LLMs to rapidly adapt to traffic modeling. Building on this insight, we introduce RosettaSim, a unified framework that projects scene topology, agent states, and spawning intents into a structured autoregressive stream with variable length, achieving both strong short-term accuracy and stable long-horizon simulation fidelity. Furthermore, evaluating extended rollouts presents yet another hurdle, as one-to-one agent correspondence inevitably fades over time. To address this, we introduce Retrieval-based Traffic Evaluation (RTE), which retrieves semantically similar real-world scenarios as context-aware reference anchors. Experiments on the Waymo Open Sim Agent Challenge (WOSAC) demonstrate that RosettaSim achieves state-of-the-art performance in both short- and long-term simulation. Furthermore, RTE exhibits a stronger correlation with standard metrics ($r=0.83$) than existing approaches ($r=0.74$), indicating improved alignment with long-horizon simulation fidelity.",
-            "link": "https://arxiv.org/abs/2606.31209v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31209v1",
-            "published": "2026-06-30T06:41:28Z",
-            "updated": "2026-06-30T06:41:28Z",
-            "authors": [
-              "Lingyu Xiao",
-              "Zexin Feng",
-              "Xintao Yan"
-            ],
-            "categories": [
-              "cs.AI",
-              "cs.RO"
-            ],
-            "score": 82,
-            "importanceLevel": "A",
-            "lane": "WAM",
-            "dimensionScores": {
-              "relevance": 72,
-              "novelty": 88,
-              "impact": 85,
-              "practicality": 70,
-              "coreAlignment": 85
-            },
-            "oneSentenceSummary": "RosettaSim借助LLM结构先验进行长程交通仿真，处理动态实体进出。",
-            "summaryCn": "提出RosettaSim框架，将场景拓扑、智能体状态和生成意图投影为结构化自回归流，利用小规模冻结LLM快速适配交通建模，实现具有动态实体进出的长期交互式交通仿真，在多个数据集上验证了领先性能。",
-            "whyImportant": "创新地借助LLM序列建模能力突破交通仿真长程交互难题。",
-            "reasonTags": [
-              "LLM交通仿真",
-              "结构化自回归",
-              "长程交互"
-            ],
-            "innovationPoints": [
-              "投影场景拓扑为结构化自回归流",
-              "冻结LLM适配交通建模，保持零样本泛化"
-            ],
-            "noveltyVerdict": "创新地借助LLM序列建模能力突破交通仿真长程交互难题。",
-            "duplicateRisk": "low",
-            "dedupeNote": "着重用LLM进行交通场景的长期预测，不同于端到端驱动策略生成。",
-            "retrievalGroups": [
-              "category",
-              "driving",
-              "wam_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "Long-term Traffic Simulation via Structured Autoregressive Modeling"
-            ]
-          },
-          {
-            "id": "2606.31101v1",
-            "title": "Efficient Sim-to-Real Transfer of World-Action Models from Synthetic Priors",
-            "summary": "Bridging the sim-to-real gap is a core challenge in deploying learned manipulation policies. Sim-to-real learning is attractive because it can replace expensive real robot demonstrations with scalable synthetic data, yet world-action models have not previously been shown to transfer from simulation to real robotic manipulation.",
-            "summaryRaw": "Bridging the sim-to-real gap is a core challenge in deploying learned manipulation policies. Sim-to-real learning is attractive because it can replace expensive real robot demonstrations with scalable synthetic data, yet world-action models have not previously been shown to transfer from simulation to real robotic manipulation. We study whether a world-action model can be trained from synthetic priors and deployed zero-shot in the real world. To this end, we build upon Cosmos Policy, a video diffusion model adapted for visuomotor control. We construct simulation environments with extensive domain randomization and generate demonstrations using the AnyTask motion planning pipeline. We evaluate our approach across object lifting, drawer opening, and pick-and-place tasks using ${\\sim}800$ synthetic demonstrations per task and no real demonstrations. When deployed zero-shot on a Franka Robot, our policy attains a 35\\% average success rate. To our knowledge, this represents the first successful sim-to-real transfer of a world-action model for robotic manipulation.",
-            "link": "https://arxiv.org/abs/2606.31101v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31101v1",
-            "published": "2026-06-30T03:49:31Z",
-            "updated": "2026-06-30T03:49:31Z",
-            "authors": [
-              "Zixing Wang",
-              "Kausik Sivakumar",
-              "Jinghuan Shang",
-              "Yafei Hu",
-              "Zhaoming Xie",
-              "Ran Gong",
-              "Xiaohan Zhang",
-              "Karl Schmeckpeper"
-            ],
-            "categories": [
-              "cs.RO"
-            ],
-            "score": 83,
-            "importanceLevel": "A",
-            "lane": "WAM",
-            "dimensionScores": {
-              "relevance": 80,
-              "novelty": 82,
-              "impact": 82,
-              "practicality": 88,
-              "coreAlignment": 90
-            },
-            "oneSentenceSummary": "首次实现世界-动作模型从合成数据到真实机器人的零样本迁移。",
-            "summaryCn": "基于Cosmos Policy视频扩散模型，利用域随机化仿真和AnyTask运动规划生成演示，训练世界-动作模型，在没有真实机器人演示的情况下，零样本部署于Franka机器人完成物体搬运、抽屉开启和拾放任务，验证了合成先验的有效性。",
-            "whyImportant": "证明世界-动作模型可脱离真实数据部署，具有重要实用价值。",
-            "reasonTags": [
-              "仿真到真实",
-              "世界动作模型",
-              "零样本迁移"
-            ],
-            "innovationPoints": [
-              "合成先验训练世界-动作模型",
-              "域随机化与AnyTask规划生成多样化演示"
-            ],
-            "noveltyVerdict": "证明世界-动作模型可脱离真实数据部署，具有重要实用价值。",
-            "duplicateRisk": "low",
-            "dedupeNote": "关注视觉运动控制的世界模型迁移，与纯预测或规划世界模型不同。",
-            "retrievalGroups": [
-              "category",
-              "robotics",
-              "wam_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "Efficient Sim-to-Real Transfer of World-Action Models from Synthetic Priors"
-            ]
-          },
-          {
-            "id": "2606.31734v1",
-            "title": "MemLearner: Learning to Query Context memory for Video World Models",
-            "summary": "Video World Models are interactive video generation models that predict future world states based on user actions and history video frames. A critical challenge in video world models is the lack of memory, causing inconsistent generated scenes over extended durations.",
-            "summaryRaw": "Video World Models are interactive video generation models that predict future world states based on user actions and history video frames. A critical challenge in video world models is the lack of memory, causing inconsistent generated scenes over extended durations. Previous methods explored rule-based context frame retrieval as memory, but they fail to generalize in scenarios with scene occlusions and dynamic objects. We propose MemLearner, a learning-based adaptive context query method using query tokens to bridge context and predicted tokens. By leveraging the video generation model itself for context querying, MemLearner exploits pre-trained visual priors without training additional modules from scratch, and incorporates efficient strategies for training and inference. We collect a dataset of long videos with scene occlusions and dynamic objects, paired with camera pose annotations, and propose a multi-dataset training strategy leveraging both annotated rendered and unannotated real-world videos. Extensive experiments demonstrate that MemLearner significantly outperforms prior video world models in terms of scene consistency and memory, particularly under challenging occlusion and dynamic scenarios.",
-            "link": "https://arxiv.org/abs/2606.31734v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31734v1",
-            "published": "2026-06-30T14:31:32Z",
-            "updated": "2026-06-30T14:31:32Z",
-            "authors": [
-              "Jiwen Yu",
-              "Jianxiong Gao",
-              "Jianhong Bai",
-              "Yiran Qin",
-              "Kaiyi Huang",
-              "Quande Liu",
-              "Xintao Wang",
-              "Pengfei Wan"
-            ],
-            "categories": [
-              "cs.CV"
-            ],
-            "score": 75,
-            "importanceLevel": "B",
-            "lane": "WAM",
-            "dimensionScores": {
-              "relevance": 70,
-              "novelty": 78,
-              "impact": 70,
-              "practicality": 68,
-              "coreAlignment": 82
-            },
-            "oneSentenceSummary": "MemLearner学习查询上下文记忆，增强视频世界模型的长期生成一致性。",
-            "summaryCn": "针对视频世界模型长视频生成不一致的问题，提出MemLearner，利用视频生成模型本身的先验学习自适应上下文查询，通过查询令牌连接预测帧与上下文帧，在遮挡和动态物体场景中维持场景一致性，优于基于规则的检索方法。",
-            "whyImportant": "将上下文检索与生成模型融合，提升了视频世界模型的长期一致性。",
-            "reasonTags": [
-              "记忆学习",
-              "视频世界模型",
-              "上下文查询"
-            ],
-            "innovationPoints": [
-              "学习型自适应上下文查询方法",
-              "利用生成模型自身视觉先验无需额外训练模块"
-            ],
-            "noveltyVerdict": "将上下文检索与生成模型融合，提升了视频世界模型的长期一致性。",
-            "duplicateRisk": "medium",
-            "dedupeNote": "专攻记忆机制，与解耦或动作敏感世界模型不同，但可能与其他记忆方法重叠。",
-            "retrievalGroups": [
-              "category",
-              "wam_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "MemLearner: Learning to Query Context memory for Video World Models"
-            ]
-          },
-          {
-            "id": "2606.31232v1",
-            "title": "Delta-JEPA: Learning Action-Sensitive World Models via Latent Difference Decoding",
-            "summary": "Learning visual world models for planning requires compact latent dynamics that remain sensitive to actions, yet reconstruction-free joint-embedding objectives can collapse to action-insensitive representations. We propose Delta-JEPA, an end-to-end reconstruction-free world model that augments latent forward prediction with a Latent Diff…",
-            "summaryRaw": "Learning visual world models for planning requires compact latent dynamics that remain sensitive to actions, yet reconstruction-free joint-embedding objectives can collapse to action-insensitive representations. We propose Delta-JEPA, an end-to-end reconstruction-free world model that augments latent forward prediction with a Latent Difference Action Decoder (LDAD). Unlike inverse decoders that infer actions from concatenated endpoint embeddings, LDAD reconstructs the executed action from the latent displacement between consecutive observations. This displacement-level supervision directly regularizes transition geometry: adjacent embeddings cannot collapse without losing action information, and different actions are encouraged to induce distinguishable latent changes for rollout-based planning. Delta-JEPA uses only latent prediction and action reconstruction, avoiding pixel reconstruction and distribution-matching regularizers. Across four visual continuous-control tasks, Delta-JEPA improves planning over JEPA-based and representation-learning world model baselines. Ablations show that displacement-based action decoding is consistently more effective than endpoint concatenation, and action-sensitivity analyses show clearer action-conditioned latent responses. These results indicate that supervising latent differences is a simple and effective mechanism for collapse-resistant and action-sensitive world model learning.",
-            "link": "https://arxiv.org/abs/2606.31232v1",
-            "pdfLink": "https://arxiv.org/pdf/2606.31232v1",
-            "published": "2026-06-30T07:08:24Z",
-            "updated": "2026-06-30T07:08:24Z",
-            "authors": [
-              "Zhenghao Zhang",
-              "Yuanxiang Wang",
-              "Zhenyu Guan",
-              "Yujia Yang",
-              "Bingkang Shi",
-              "Tianyu Zong",
-              "Hongzhu Yi",
-              "Guoqing Chao"
-            ],
-            "categories": [
-              "cs.AI"
-            ],
-            "score": 70,
-            "importanceLevel": "B",
-            "lane": "WAM",
-            "dimensionScores": {
-              "relevance": 65,
-              "novelty": 80,
-              "impact": 65,
-              "practicality": 60,
-              "coreAlignment": 80
-            },
-            "oneSentenceSummary": "Delta-JEPA用潜位移解码替代重建，学习动作敏感的世界模型。",
-            "summaryCn": "针对重建式世界模型的高成本，提出Delta-JEPA，通过潜差异动作解码器从相邻观测的潜位移重建动作，约束特征空间几何，避免表示坍缩，在无需像素重建的情况下学习动作敏感表征用于规划，在DeepMind Control等上有效。",
-            "whyImportant": "用简洁的位移约束替代重建，为无重建世界模型提供了新思路。",
-            "reasonTags": [
-              "免重建世界模型",
-              "动作敏感表征",
-              "位移监督"
-            ],
-            "innovationPoints": [
-              "潜差异动作解码器以位移级监督约束特征空间",
-              "避免使用像素重建目标，提高训练效率"
-            ],
-            "noveltyVerdict": "用简洁的位移约束替代重建，为无重建世界模型提供了新思路。",
-            "duplicateRisk": "low",
-            "dedupeNote": "专注于免重建的动作敏感学习，与生成式世界模型（如视频扩散）方向不同。",
-            "retrievalGroups": [
-              "wam_core"
-            ],
-            "mergedCount": 1,
-            "mergedTitles": [
-              "Delta-JEPA: Learning Action-Sensitive World Models via Latent Difference Decoding"
-            ]
-          }
-        ]
-      },
-      "dailyBrief": {
-        "overall": "今日收录论文聚焦VLA与WAM核心方向，VLA在3D几何对齐、触觉统一、时序推理等方面取得显著进展，WAM在解耦生成、长程仿真和免重建世界模型上呈现新思路。同时，安全仿真、人机交互数据集及偏好学习等外围工作也值得关注。",
-        "vla": "VLA方面，3D HAMSTER实现规划到控制的3D轨迹桥接，UniTacVLA统一触觉理解与预测，MIRTH通过双尺度记忆和互信息提升时序推理，Z-1探索RL后训练，Human-as-Humanoid利用对齐实现人形零样本学习，语义强化学习为通用策略适应开辟新路径。",
-        "wam": "WAM方面，DVG-WM解耦动态与视觉合成提升效率精度，RosettaSim借助LLM进行长程交互交通仿真，世界-动作模型首次实现仿真到真实零样本迁移，MemLearner学习上下文查询记忆以增强长视频一致性，Delta-JEPA用潜位移解码构建动作敏感世界模型。",
-        "retrieval": "检索采用宽泛语义匹配，优先高影响力新作，覆盖VLA、WAM及重要机器人学论文，避免近似重复，确保核心贡献独特性。"
       }
     }
   ]
